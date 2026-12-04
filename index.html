@@ -7,7 +7,6 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-D3F3M72F1H');
 
     function trackEvent(eventName, params) {
@@ -21,15 +20,15 @@
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="apple-touch-icon" href="favicon.ico">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Universe Admissions — Online Degrees, Executive Education, IIMs, IITs, SPJIMR &amp; KJSIM</title>
-  <meta name="description" content="Compare UGC-DEB online degrees and executive education programs—certificates, diplomas, PGDM, and executive degrees from IIMs, IITs, SPJIMR, KJSIM, and top universities.">
-  <meta name="keywords" content="executive education programs India, IIM online executive courses, IIT online executive program, SPJIMR PGDM online, KJSIM executive MBA, online MBA admissions India, UGC DEB universities">
+  <title>Universe Admissions — Online Degrees & Premier Executive Education (IIM, IIT, SPJIMR)</title>
+  <meta name="description" content="Compare UGC-DEB online degrees, executive diplomas, certificates, and EMBA from IIMs, IITs, SPJIMR, NMIMS, Amity, Manipal, and top accredited Indian universities.">
+  <meta name="keywords" content="online MBA India, IIM executive education, IIT online certification, SPJIMR blended PGDM, online degrees UGC DEB, admission counselling">
   <meta name="author" content="Universe Admissions">
   <meta name="robots" content="index, follow">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Universe Admissions — Online Degrees &amp; Executive Education">
-  <meta property="og:description" content="Explore online degrees plus executive certificates, diplomas, and executive degrees from IIMs, IITs, SPJIMR, KJSIM, and partner universities.">
+  <meta property="og:title" content="Universe Admissions — Online Degrees & Premier Executive Education">
+  <meta property="og:description" content="Explore online degrees and premier executive education from IIMs, IITs, SPJIMR, and UGC-DEB universities.">
   <meta property="og:url" content="https://universeadmissions.com">
   <meta property="og:type" content="website">
   <link rel="canonical" href="https://universeadmissions.com">
@@ -42,46 +41,13 @@
     "name": "Universe Admissions",
     "url": "https://universeadmissions.com",
     "logo": "https://universeadmissions.com/logo.png.png",
-    "description": "Free counselling for online degrees and executive education programs across Indian universities and premier institutes.",
+    "description": "Free counselling for online degrees and premier executive education programs across India.",
     "telephone": "+91-8595462696",
     "email": "connect@universeadmissions.com",
     "sameAs": [
       "https://www.linkedin.com/company/universeadmissions/",
       "https://www.instagram.com/universeadmissions/",
       "https://www.facebook.com/profile.php?id=61589392483003"
-    ]
-  }
-  </script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Are online degrees valid in India?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. UGC-DEB approved online degrees are equivalent to regular campus degrees as per UGC regulations and NEP 2020."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Do you offer guidance for executive certificates, diplomas, and executive degrees from IIMs, IITs, SPJIMR, and KJSIM?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. You can explore executive education tracks including certificates, executive diplomas/PGDM, and executive degree programs across working-professional formats."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Is counselling at Universe Admissions completely free?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes, counselling is free with zero hidden charges."
-        }
-      }
     ]
   }
   </script>
@@ -95,1882 +61,1345 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --primary-orange: #FF6801;
-      --primary-hover: #E55800;
-      --orange-light: #FFF4EC;
-      --orange-border: #FFD9C0;
-      --accent-coral: #FF4A22;
+      /* Palette: Trust Blue + Balanced Warm Tangerine/Gold (Higher trust, softer than neon orange) */
+      --primary-navy: #0A2540;
+      --navy-deep: #051626;
+      --navy-light: #1A365D;
+      --brand-blue: #0056B3;
+      --brand-blue-soft: #EBF4FE;
 
-      --navy-dark: #0F172A;
-      --slate-text: #1E293B;
-      --slate-muted: #64748B;
-      --card-bg: #FFFFFF;
-      --page-bg: #FAFBFC;
-      --section-alt: #F8FAFC;
+      --accent-warm: #E66A1F;
+      --accent-warm-hover: #CF560E;
+      --accent-light: #FFF6F0;
+      --accent-border: #FFDEC9;
+
+      --text-main: #1E293B;
+      --text-muted: #64748B;
+      --bg-white: #FFFFFF;
+      --bg-cream: #F8FAFC;
+      --bg-surface: #F1F5F9;
       --border-color: #E2E8F0;
-      --border-subtle: #F1F5F9;
 
-      --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
-      --shadow-md: 0 4px 14px rgba(0,0,0,0.07);
-      --shadow-lg: 0 10px 28px rgba(255,104,1,0.12);
+      --status-open-bg: #E8F7ED;
+      --status-open-text: #0D8244;
+      --status-soon-bg: #FFF3E5;
+      --status-soon-text: #D96A00;
+      --status-trend-bg: #EAF2FD;
+      --status-trend-text: #1967D2;
+      --status-popular-bg: #F4EBFD;
+      --status-popular-text: #7E22CE;
+
+      --shadow-subtle: 0 2px 8px rgba(10,37,64,0.05);
+      --shadow-hover: 0 10px 24px rgba(10,37,64,0.12);
       --radius-sm: 8px;
-      --radius-md: 14px;
-      --radius-lg: 20px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
     }
 
     html { scroll-behavior: smooth; }
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
-      color: var(--slate-text);
-      background: var(--page-bg);
-      overflow-x: hidden;
+      color: var(--text-main);
+      background: #FFFFFF;
       line-height: 1.6;
+      overflow-x: hidden;
     }
 
     /* TOP ANNOUNCEMENT BAR */
     .top-bar {
-      background: var(--navy-dark);
+      background: var(--navy-deep);
       color: #E2E8F0;
-      font-size: 12.5px;
-      padding: 9px 5%;
+      font-size: 12px;
+      padding: 8px 5%;
       display: flex;
       justify-content: space-between;
       align-items: center;
       font-weight: 500;
     }
-    .top-bar a { color: #FFA366; text-decoration: none; font-weight: 700; }
-    .top-bar a:hover { text-decoration: underline; }
-    .top-bar-left { display: flex; gap: 18px; align-items: center; }
-    .top-badge { background: var(--primary-orange); color: #fff; padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: 700; text-transform: uppercase; }
+    .top-bar a { color: #FFA366; text-decoration: none; font-weight: 700; margin-left: 6px; }
+    .top-pill { background: var(--accent-warm); color: #fff; padding: 2px 8px; border-radius: 4px; font-weight: 700; font-size: 10px; margin-right: 8px; }
 
     /* NAVBAR */
     nav {
       position: sticky;
       top: 0;
-      z-index: 100;
-      background: rgba(255,255,255,0.98);
-      backdrop-filter: blur(14px);
-      padding: 0 5%;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-color);
+      height: 76px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 80px;
-      border-bottom: 1px solid var(--border-color);
-      box-shadow: var(--shadow-sm);
+      padding: 0 5%;
     }
-    .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-    .logo img { height: 54px; width: auto; object-fit: contain; }
-    nav ul { list-style: none; display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
-    nav ul a {
-      text-decoration: none;
-      color: var(--slate-text);
-      font-size: 13.5px;
-      font-weight: 600;
-      transition: color 0.2s;
-    }
-    nav ul a:hover { color: var(--primary-orange); }
-    .nav-badge-tool {
-      background: var(--orange-light);
-      color: var(--primary-orange);
-      padding: 2px 7px;
-      font-size: 10px;
-      border-radius: 12px;
-      margin-left: 4px;
-      font-weight: 800;
-      border: 1px solid var(--orange-border);
-    }
-    .nav-cta {
-      background: var(--primary-orange);
-      color: #ffffff !important;
-      padding: 10px 20px;
-      border-radius: 8px;
+    .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .nav-brand img { height: 48px; width: auto; object-fit: contain; }
+    .nav-links { list-style: none; display: flex; align-items: center; gap: 20px; }
+    .nav-links a { text-decoration: none; font-size: 13.5px; font-weight: 600; color: var(--primary-navy); transition: color 0.2s; }
+    .nav-links a:hover { color: var(--accent-warm); }
+    .nav-btn {
+      background: var(--accent-warm);
+      color: #fff !important;
+      padding: 9px 18px;
+      border-radius: 6px;
       font-weight: 700 !important;
       font-size: 13px !important;
-      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
-      box-shadow: 0 4px 14px rgba(255,104,1,0.3);
+      transition: background 0.2s, transform 0.15s;
     }
-    .nav-cta:hover {
-      background: var(--primary-hover);
-      transform: translateY(-1px);
-    }
+    .nav-btn:hover { background: var(--accent-warm-hover); transform: translateY(-1px); }
 
-    /* HERO SECTION */
-    .hero {
-      background: radial-gradient(circle at top right, #FFF4EC 0%, #FFFFFF 65%);
-      padding: 60px 5% 70px;
-      position: relative;
+    /* HERO SECTION (SPLIT: VALUE PROP LEFT, TOOLS CAROUSEL RIGHT) */
+    .hero-section {
+      background: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%);
+      padding: 48px 5% 56px;
       border-bottom: 1px solid var(--border-color);
     }
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 50px;
-      align-items: center;
+    .hero-container {
       max-width: 1240px;
       margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
     }
-    .hero-badge-pill {
+    .hero-badge {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      background: #FFF1E6;
-      border: 1px solid #FFD6BC;
-      color: var(--primary-orange);
-      font-size: 12.5px;
+      gap: 6px;
+      background: var(--brand-blue-soft);
+      border: 1px solid #C7DFFE;
+      color: var(--brand-blue);
+      font-size: 12px;
       font-weight: 700;
-      padding: 6px 16px;
+      padding: 5px 14px;
       border-radius: 30px;
-      margin-bottom: 22px;
+      margin-bottom: 18px;
     }
-    h1 {
+    .hero-title {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(34px, 4.4vw, 54px);
-      color: var(--navy-dark);
-      line-height: 1.16;
-      margin-bottom: 20px;
+      font-size: clamp(32px, 3.8vw, 48px);
+      color: var(--primary-navy);
+      line-height: 1.18;
       font-weight: 700;
-      letter-spacing: -0.8px;
+      margin-bottom: 18px;
     }
-    h1 span.highlight { color: var(--primary-orange); }
-    .hero-sub {
-      font-size: 17px;
-      color: var(--slate-muted);
-      line-height: 1.7;
-      margin-bottom: 32px;
-      max-width: 560px;
+    .hero-title span { color: var(--accent-warm); }
+    .hero-desc {
+      font-size: 16px;
+      color: var(--text-muted);
+      line-height: 1.65;
+      margin-bottom: 26px;
+      max-width: 520px;
     }
-    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 36px; }
-    .btn-orange-lg {
-      background: var(--primary-orange);
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 30px; }
+    .btn-main {
+      background: var(--accent-warm);
       color: white;
-      padding: 15px 28px;
-      border-radius: 10px;
-      font-size: 15px;
+      padding: 13px 26px;
+      border-radius: 8px;
+      font-size: 14.5px;
       font-weight: 700;
       text-decoration: none;
       display: inline-flex;
       align-items: center;
       gap: 8px;
       transition: all 0.2s;
-      box-shadow: 0 4px 18px rgba(255,104,1,0.35);
     }
-    .btn-orange-lg:hover {
-      background: var(--primary-hover);
-      transform: translateY(-2px);
-    }
-    .btn-outline-dark {
+    .btn-main:hover { background: var(--accent-warm-hover); transform: translateY(-2px); }
+    .btn-secondary {
       background: #FFFFFF;
       border: 1.5px solid var(--border-color);
-      color: var(--navy-dark);
-      padding: 14px 24px;
-      border-radius: 10px;
-      font-size: 15px;
+      color: var(--primary-navy);
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-size: 14.5px;
       font-weight: 700;
       text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
       transition: all 0.2s;
     }
-    .btn-outline-dark:hover {
-      border-color: var(--primary-orange);
-      color: var(--primary-orange);
-      background: var(--orange-light);
-    }
+    .btn-secondary:hover { border-color: var(--brand-blue); color: var(--brand-blue); background: var(--brand-blue-soft); }
 
-    .hero-stats-row {
+    .hero-metrics {
       display: flex;
-      gap: 36px;
-      padding-top: 28px;
+      gap: 28px;
+      padding-top: 22px;
       border-top: 1px solid var(--border-color);
     }
-    .h-stat-num {
-      font-size: 28px;
-      font-weight: 800;
-      color: var(--navy-dark);
-      line-height: 1;
-      font-family: 'Space Grotesk', sans-serif;
-    }
-    .h-stat-num span { color: var(--primary-orange); }
-    .h-stat-label { font-size: 12px; color: var(--slate-muted); font-weight: 600; text-transform: uppercase; margin-top: 5px; }
+    .metric-val { font-size: 24px; font-weight: 800; color: var(--primary-navy); font-family: 'Space Grotesk', sans-serif; }
+    .metric-val span { color: var(--accent-warm); }
+    .metric-lbl { font-size: 11.5px; color: var(--text-muted); font-weight: 600; text-transform: uppercase; margin-top: 2px; }
 
-    /* Hero Right Card */
-    .hero-interactive-card {
-      background: #ffffff;
+    /* RUNNING BANNER / TOOLS CAROUSEL (LEARNING ROUTES STYLE REPLACING RIGID CAROUSEL) */
+    .tools-carousel-card {
+      background: #FFFFFF;
       border: 1.5px solid var(--border-color);
       border-radius: var(--radius-lg);
-      padding: 30px;
-      box-shadow: var(--shadow-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-subtle);
       position: relative;
     }
-    .hic-badge {
-      position: absolute;
-      top: -14px;
-      right: 24px;
-      background: var(--navy-dark);
-      color: #fff;
-      font-size: 11px;
-      font-weight: 800;
-      padding: 5px 14px;
-      border-radius: 20px;
-      letter-spacing: 0.5px;
+    .tcc-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-color);
     }
-    .hic-title { font-size: 18px; font-weight: 800; color: var(--navy-dark); margin-bottom: 6px; }
-    .hic-sub { font-size: 13px; color: var(--slate-muted); margin-bottom: 20px; }
+    .tcc-title { font-size: 15px; font-weight: 800; color: var(--primary-navy); }
+    .tcc-badge { background: #E8F7ED; color: #0D8244; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 4px; }
 
-    .quick-uni-list { display: flex; flex-direction: column; gap: 11px; margin-bottom: 20px; }
-    .q-uni-item {
+    .feature-strip {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .feature-row {
       display: flex;
       align-items: center;
       gap: 12px;
-      background: #FAFBFC;
-      border: 1px solid var(--border-color);
+      padding: 10px 12px;
+      background: var(--bg-cream);
       border-radius: var(--radius-sm);
-      padding: 10px 14px;
+      border: 1px solid var(--border-color);
+      text-decoration: none;
+      color: inherit;
       transition: all 0.2s;
     }
-    .q-uni-item:hover { border-color: var(--primary-orange); background: #FFF9F5; }
-    .q-logo {
-      width: 40px;
-      height: 40px;
-      border-radius: 6px;
-      background: #fff;
-      border: 1px solid var(--border-color);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 3px;
-      flex-shrink: 0;
-    }
-    .q-logo img { max-width: 100%; max-height: 100%; object-fit: contain; }
-    .q-info { flex: 1; }
-    .q-name { font-size: 13.5px; font-weight: 700; color: var(--navy-dark); line-height: 1.2; }
-    .q-courses { font-size: 11.5px; color: var(--slate-muted); }
-    .q-tag {
-      background: #ECFDF5;
-      color: #047857;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 3px 8px;
-      border-radius: 4px;
-      border: 1px solid #A7F3D0;
-    }
-    .hic-action {
-      background: var(--orange-light);
-      border: 1.5px dashed var(--primary-orange);
-      border-radius: var(--radius-sm);
-      padding: 12px;
-      text-align: center;
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--primary-orange);
-      display: block;
-      text-decoration: none;
-      transition: background 0.2s;
-    }
-    .hic-action:hover { background: #FFE8D6; }
+    .feature-row:hover { background: #FFFFFF; border-color: var(--brand-blue); transform: translateX(3px); }
+    .f-icon { width: 34px; height: 34px; border-radius: 8px; background: var(--brand-blue-soft); color: var(--brand-blue); display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0; }
+    .f-title { font-size: 13.5px; font-weight: 700; color: var(--primary-navy); }
+    .f-sub { font-size: 11.5px; color: var(--text-muted); }
 
-    /* TRUST BAR */
-    .trust-bar {
-      background: #ffffff;
-      padding: 24px 5%;
-      border-bottom: 1px solid var(--border-color);
-    }
-    .trust-bar-grid {
-      max-width: 1200px;
-      margin: 0 auto;
+    /* SECTION 1: PARTNER UNIVERSITIES GRID WITH HIGHLIGHTERS */
+    .section-wrap { padding: 60px 5%; }
+    .sec-header { text-align: center; max-width: 720px; margin: 0 auto 36px; }
+    .sec-tag { font-size: 11.5px; font-weight: 800; text-transform: uppercase; color: var(--brand-blue); letter-spacing: 1px; margin-bottom: 6px; display: block; }
+    .sec-title { font-family: 'Space Grotesk', sans-serif; font-size: clamp(24px, 2.8vw, 34px); color: var(--primary-navy); font-weight: 700; margin-bottom: 8px; }
+    .sec-desc { font-size: 14.5px; color: var(--text-muted); }
+
+    .uni-showcase-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 16px;
+      max-width: 1240px;
+      margin: 0 auto;
     }
-    .trust-item { display: flex; align-items: center; gap: 12px; }
-    .trust-icon {
-      width: 42px;
-      height: 42px;
-      border-radius: 10px;
-      background: var(--orange-light);
-      color: var(--primary-orange);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 20px;
-      flex-shrink: 0;
-    }
-    .trust-text h4 { font-size: 13.5px; font-weight: 700; color: var(--navy-dark); }
-    .trust-text p { font-size: 12px; color: var(--slate-muted); }
-
-    /* SECTION BASICS */
-    section { padding: 80px 5%; }
-    .section-title-wrap {
-      text-align: center;
-      max-width: 760px;
-      margin: 0 auto 46px;
-    }
-    .section-tag {
-      font-size: 12px;
-      font-weight: 800;
-      color: var(--primary-orange);
-      text-transform: uppercase;
-      letter-spacing: 1.5px;
-      margin-bottom: 8px;
-      display: inline-block;
-    }
-    .section-heading {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(26px, 3.2vw, 38px);
-      color: var(--navy-dark);
-      font-weight: 700;
-      line-height: 1.25;
-      margin-bottom: 12px;
-    }
-    .section-desc { font-size: 15.5px; color: var(--slate-muted); }
-
-    /* EXECUTIVE EDUCATION (TIMESPRO STYLE: CERTIFICATES, DIPLOMAS, DEGREES + IIM, IIT, SPJIMR, KJSIM) */
-    .exec-section {
+    .uni-showcase-card {
       background: #FFFFFF;
-      border-bottom: 1px solid var(--border-color);
-    }
-    .exec-format-strip {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-      max-width: 1200px;
-      margin: 0 auto 36px;
-    }
-    .exec-format-card {
-      background: #FFF9F5;
-      border: 1.5px solid var(--orange-border);
+      border: 1px solid var(--border-color);
       border-radius: var(--radius-md);
-      padding: 20px;
-    }
-    .exec-format-badge {
-      display: inline-block;
-      background: var(--primary-orange);
-      color: #fff;
-      font-size: 11px;
-      font-weight: 800;
-      padding: 3px 10px;
-      border-radius: 20px;
-      margin-bottom: 8px;
-      text-transform: uppercase;
-    }
-    .exec-format-card h3 { font-size: 17px; font-weight: 800; color: var(--navy-dark); margin-bottom: 6px; }
-    .exec-format-card p { font-size: 13px; color: var(--slate-muted); }
-
-    .institute-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
-      gap: 22px;
-      max-width: 1200px;
-      margin: 0 auto;
-    }
-    .inst-card {
-      background: #FAFBFC;
-      border: 1.5px solid var(--border-color);
-      border-radius: var(--radius-md);
-      padding: 24px;
+      padding: 16px 14px;
+      text-align: center;
+      position: relative;
+      text-decoration: none;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       transition: all 0.2s ease;
+      box-shadow: var(--shadow-subtle);
     }
-    .inst-card:hover {
-      border-color: var(--primary-orange);
-      background: #FFFFFF;
-      box-shadow: var(--shadow-lg);
+    .uni-showcase-card:hover {
+      border-color: var(--brand-blue);
+      box-shadow: var(--shadow-hover);
       transform: translateY(-4px);
     }
-    .inst-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
-    .inst-tag {
-      background: var(--orange-light);
-      color: var(--primary-orange);
-      font-size: 11px;
+    .status-badge {
+      display: inline-block;
+      font-size: 10px;
       font-weight: 800;
-      padding: 3px 10px;
-      border-radius: 14px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 12px;
+      margin-bottom: 10px;
+      align-self: center;
     }
-    .inst-mode { font-size: 11.5px; font-weight: 700; color: var(--slate-muted); }
-    .inst-title { font-size: 18px; font-weight: 800; color: var(--navy-dark); margin-bottom: 8px; }
-    .inst-desc { font-size: 13.5px; color: var(--slate-muted); margin-bottom: 14px; }
-    .inst-tracks {
-      list-style: none;
-      font-size: 12.5px;
-      color: var(--slate-text);
-      font-weight: 600;
-      margin-bottom: 18px;
+    .status-open { background: var(--status-open-bg); color: var(--status-open-text); }
+    .status-soon { background: var(--status-soon-bg); color: var(--status-soon-text); }
+    .status-trending { background: var(--status-trend-bg); color: var(--status-trend-text); }
+    .status-popular { background: var(--status-popular-bg); color: var(--status-popular-text); }
+
+    .uni-logo-frame {
+      width: 72px;
+      height: 52px;
+      margin: 0 auto 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #FAFBFC;
+      border-radius: 6px;
+      padding: 4px;
+    }
+    .uni-logo-frame img { max-width: 100%; max-height: 100%; object-fit: contain; }
+    .uni-card-name { font-size: 13.5px; font-weight: 700; color: var(--primary-navy); margin-bottom: 4px; line-height: 1.3; }
+    .uni-card-loc { font-size: 11px; color: var(--text-muted); margin-bottom: 10px; }
+    .uni-card-btn {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--brand-blue);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+    }
+
+    /* SECTION 2: TIMESPRO STYLE CATEGORY & PROGRAM SEGMENTATION */
+    .timespro-section { background: var(--bg-cream); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); }
+    .timespro-layout {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 28px;
+    }
+    .tp-sidebar {
+      background: #FFFFFF;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      height: fit-content;
+    }
+    .tp-sidebar h4 { font-size: 13px; font-weight: 800; color: var(--text-muted); text-transform: uppercase; margin-bottom: 12px; padding-left: 8px; }
+    .tp-cat-list { list-style: none; display: flex; flex-direction: column; gap: 4px; }
+    .tp-cat-btn {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      padding: 10px 12px;
+      border-radius: 6px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: all 0.2s;
+    }
+    .tp-cat-btn:hover { background: var(--brand-blue-soft); color: var(--brand-blue); }
+    .tp-cat-btn.active { background: var(--brand-blue); color: #fff; }
+    .tp-cat-btn.active span { background: rgba(255,255,255,0.2); color: #fff; }
+    .tp-cat-btn span { font-size: 11px; padding: 2px 6px; border-radius: 10px; background: var(--bg-surface); color: var(--text-muted); }
+
+    .tp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 18px;
+    }
+    .tp-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 20px;
       display: flex;
       flex-direction: column;
-      gap: 5px;
+      justify-content: space-between;
+      transition: all 0.2s ease;
+      box-shadow: var(--shadow-subtle);
     }
-    .inst-tracks li::before { content: "• "; color: var(--primary-orange); font-weight: 800; }
-    .inst-btn {
-      display: inline-block;
+    .tp-card:hover { border-color: var(--brand-blue); box-shadow: var(--shadow-hover); transform: translateY(-3px); }
+    .tp-card-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; }
+    .tp-inst-badge { font-size: 11px; font-weight: 800; color: var(--brand-blue); background: var(--brand-blue-soft); padding: 3px 8px; border-radius: 4px; }
+    .tp-dur { font-size: 11.5px; color: var(--text-muted); font-weight: 600; }
+    .tp-title { font-size: 16px; font-weight: 800; color: var(--primary-navy); margin-bottom: 6px; line-height: 1.35; }
+    .tp-partner { font-size: 12.5px; color: var(--text-muted); margin-bottom: 12px; font-weight: 600; }
+    .tp-meta {
+      background: var(--bg-cream);
+      border-radius: 6px;
+      padding: 8px 12px;
+      font-size: 12px;
+      color: var(--text-main);
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .tp-meta div { display: flex; justify-content: space-between; margin-bottom: 3px; }
+    .tp-meta div:last-child { margin-bottom: 0; }
+    .tp-actions { display: flex; gap: 8px; }
+    .tp-btn-primary {
+      flex: 1;
       text-align: center;
-      background: var(--navy-dark);
+      background: var(--accent-warm);
       color: #fff;
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 700;
-      padding: 10px 14px;
-      border-radius: 8px;
+      padding: 8px 10px;
+      border-radius: 6px;
       text-decoration: none;
       transition: background 0.2s;
     }
-    .inst-btn:hover { background: var(--primary-orange); }
-
-    /* INTERACTIVE MATCHER TOOL SECTION */
-    .matcher-section {
-      background: var(--section-alt);
-      border-bottom: 1px solid var(--border-color);
-      padding: 80px 5%;
-    }
-    .matcher-box {
-      max-width: 1050px;
-      margin: 0 auto;
-      background: radial-gradient(circle at top left, #FFF9F5 0%, #FFFFFF 100%);
-      border: 2px solid var(--orange-border);
-      border-radius: var(--radius-lg);
-      padding: 40px;
-      box-shadow: var(--shadow-md);
-    }
-    .matcher-steps-nav {
-      display: flex;
-      justify-content: space-between;
-      margin-bottom: 30px;
-      border-bottom: 1px solid var(--border-color);
-      padding-bottom: 16px;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-    .m-step-indicator {
-      font-size: 13px;
+    .tp-btn-primary:hover { background: var(--accent-warm-hover); }
+    .tp-btn-secondary {
+      background: #FFFFFF;
+      border: 1px solid var(--border-color);
+      color: var(--primary-navy);
+      font-size: 12.5px;
       font-weight: 700;
-      color: var(--slate-muted);
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .m-step-indicator.active { color: var(--primary-orange); }
-    .m-step-num {
-      width: 24px;
-      height: 24px;
-      border-radius: 50%;
-      background: var(--border-color);
-      color: var(--slate-text);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 12px;
-    }
-    .m-step-indicator.active .m-step-num { background: var(--primary-orange); color: #fff; }
-
-    .matcher-inputs-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-      margin-bottom: 28px;
-    }
-    .matcher-field label {
-      display: block;
-      font-size: 13.5px;
-      font-weight: 700;
-      color: var(--navy-dark);
-      margin-bottom: 8px;
-    }
-    .matcher-select {
-      width: 100%;
-      padding: 13px 15px;
-      border-radius: 8px;
-      border: 1.5px solid var(--border-color);
-      background: #fff;
-      font-family: inherit;
-      font-size: 14.5px;
-      color: var(--slate-text);
-      font-weight: 600;
-      outline: none;
-      transition: border-color 0.2s;
-    }
-    .matcher-select:focus { border-color: var(--primary-orange); box-shadow: 0 0 0 3px rgba(255,104,1,0.12); }
-    .matcher-btn {
-      width: 100%;
-      background: var(--primary-orange);
-      color: #fff;
-      border: none;
-      border-radius: 8px;
-      padding: 15px;
-      font-weight: 800;
-      font-size: 15px;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      transition: all 0.2s;
-    }
-    .matcher-btn:hover { background: var(--primary-hover); transform: translateY(-1px); }
-
-    .matcher-results {
-      margin-top: 30px;
-      padding-top: 30px;
-      border-top: 1px dashed var(--border-color);
-      display: none;
-    }
-    .matcher-results.show { display: block; animation: fadeIn 0.4s ease; }
-    .m-results-title { font-size: 17px; font-weight: 800; color: var(--navy-dark); margin-bottom: 16px; }
-    .m-results-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 16px;
-    }
-    .m-result-card {
-      background: #fff;
-      border: 1.5px solid var(--orange-border);
-      border-radius: 12px;
-      padding: 20px;
-      box-shadow: var(--shadow-sm);
-    }
-    .m-res-badge {
-      background: var(--orange-light);
-      color: var(--primary-orange);
-      font-size: 11px;
-      font-weight: 800;
-      padding: 3px 8px;
-      border-radius: 4px;
-      text-transform: uppercase;
-    }
-    .m-res-name { font-size: 16px; font-weight: 800; color: var(--navy-dark); margin: 8px 0 4px; }
-    .m-res-fee { font-size: 13.5px; color: var(--slate-muted); margin-bottom: 14px; }
-    .m-res-cta {
-      display: inline-block;
-      width: 100%;
-      text-align: center;
-      background: var(--navy-dark);
-      color: #fff;
-      font-size: 13px;
-      font-weight: 700;
-      padding: 9px;
+      padding: 8px 12px;
       border-radius: 6px;
       text-decoration: none;
     }
-    .m-res-cta:hover { background: var(--primary-orange); }
+    .tp-btn-secondary:hover { border-color: var(--brand-blue); color: var(--brand-blue); }
 
-    /* PROGRAM & CATEGORY TABS */
-    .programs-section { background: #FFFFFF; border-bottom: 1px solid var(--border-color); }
-    .filter-tabs {
-      display: flex;
-      justify-content: center;
-      gap: 10px;
-      margin-bottom: 36px;
-      flex-wrap: wrap;
-    }
-    .tab-btn {
-      background: #ffffff;
-      border: 1.5px solid var(--border-color);
-      color: var(--slate-text);
-      padding: 10px 20px;
-      border-radius: 30px;
-      font-size: 13.5px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.2s;
-    }
-    .tab-btn:hover { border-color: var(--primary-orange); color: var(--primary-orange); }
-    .tab-btn.active {
-      background: var(--primary-orange);
-      color: #ffffff;
-      border-color: var(--primary-orange);
-      box-shadow: 0 4px 12px rgba(255,104,1,0.25);
-    }
-
-    .programs-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-      gap: 22px;
-      max-width: 1200px;
-      margin: 0 auto;
-    }
-    .prog-card {
-      background: #ffffff;
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius-md);
-      padding: 24px;
-      box-shadow: var(--shadow-sm);
-      transition: all 0.25s ease;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .prog-card:hover {
-      transform: translateY(-5px);
-      border-color: var(--primary-orange);
-      box-shadow: var(--shadow-lg);
-    }
-    .prog-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 12px; }
-    .prog-tag {
-      background: var(--orange-light);
-      color: var(--primary-orange);
-      font-size: 11px;
-      font-weight: 800;
-      padding: 3px 10px;
-      border-radius: 14px;
-    }
-    .prog-dur { font-size: 12px; color: var(--slate-muted); font-weight: 600; }
-    .prog-title { font-size: 18px; font-weight: 800; color: var(--navy-dark); margin-bottom: 6px; }
-    .prog-desc { font-size: 13.5px; color: var(--slate-muted); line-height: 1.6; margin-bottom: 16px; }
-    .prog-specs {
-      background: #FAFBFC;
-      border-radius: 8px;
-      padding: 10px 14px;
-      font-size: 12px;
-      color: var(--navy-dark);
-      font-weight: 600;
-      margin-bottom: 18px;
-      border: 1px solid var(--border-subtle);
-    }
-    .prog-link {
-      color: var(--primary-orange);
-      font-size: 13.5px;
-      font-weight: 700;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-    }
-    .prog-link:hover { text-decoration: underline; color: var(--primary-hover); }
-
-    /* INTERACTIVE EMI CALCULATOR */
-    .calculator-section {
-      background: #FFF9F5;
-      border-top: 1px solid var(--orange-border);
-      border-bottom: 1px solid var(--orange-border);
-      padding: 70px 5%;
-    }
-    .calc-card {
-      max-width: 900px;
-      margin: 0 auto;
-      background: #ffffff;
-      border-radius: var(--radius-lg);
-      padding: 40px;
-      border: 1.5px solid var(--orange-border);
-      box-shadow: var(--shadow-md);
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 40px;
-      align-items: center;
-    }
-    .calc-slider-box { display: flex; flex-direction: column; gap: 14px; }
-    .calc-val-display { font-size: 32px; font-weight: 800; color: var(--primary-orange); font-family: 'Space Grotesk', sans-serif; }
-    .slider {
-      width: 100%;
-      height: 8px;
-      border-radius: 5px;
-      background: #E2E8F0;
-      outline: none;
-      accent-color: var(--primary-orange);
-    }
-    .calc-right {
-      background: var(--navy-dark);
-      color: #fff;
-      border-radius: var(--radius-md);
-      padding: 28px;
-      text-align: center;
-    }
-    .calc-emi-num {
-      font-size: 36px;
-      font-weight: 800;
-      color: #FFA366;
-      font-family: 'Space Grotesk', sans-serif;
-      margin: 8px 0;
-    }
-
-    /* PARTNER UNIVERSITIES DIRECTORY */
-    .universities-section { background: #FFFFFF; }
-    .uni-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
-      gap: 20px;
-      max-width: 1200px;
-      margin: 0 auto;
-    }
-    .uni-card {
-      display: block;
-      text-decoration: none;
-      background: #FFFFFF;
-      border: 1.5px solid var(--border-color);
-      border-radius: var(--radius-md);
-      padding: 24px 18px;
-      text-align: center;
-      transition: all 0.2s ease;
-      box-shadow: var(--shadow-sm);
-    }
-    .uni-card:hover {
-      border-color: var(--primary-orange);
-      transform: translateY(-5px);
-      box-shadow: var(--shadow-lg);
-    }
-    .uni-logo-box {
-      width: 80px;
-      height: 60px;
-      margin: 0 auto 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: #FAFBFC;
-      border: 1px solid var(--border-subtle);
-      border-radius: 8px;
-      padding: 6px;
-    }
-    .uni-logo-box img { max-width: 100%; max-height: 100%; object-fit: contain; }
-    .uni-name { font-size: 15px; font-weight: 800; color: var(--navy-dark); margin-bottom: 4px; }
-    .uni-city { font-size: 12px; color: var(--slate-muted); margin-bottom: 10px; }
-    .uni-pill {
-      display: inline-block;
-      background: var(--orange-light);
-      color: var(--primary-orange);
-      font-size: 11px;
-      padding: 4px 10px;
-      border-radius: 20px;
-      font-weight: 700;
-    }
-
-    /* POPULAR ADMISSION GUIDES */
-    .guides-section { background: var(--section-alt); border-bottom: 1px solid var(--border-color); }
-    .guides-grid {
+    /* SECTION 3: PREMIER INSTITUTES SHOWCASE (IIMs, IITs, SPJIMR) */
+    .premier-section { background: #FFFFFF; border-bottom: 1px solid var(--border-color); }
+    .premier-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 20px;
-      max-width: 1200px;
+      max-width: 1240px;
       margin: 0 auto;
     }
-    .guide-card {
-      background: #ffffff;
-      padding: 24px;
-      border-radius: var(--radius-sm);
+    .premier-card {
       border: 1.5px solid var(--border-color);
-      box-shadow: var(--shadow-sm);
-      min-height: 175px;
+      border-radius: var(--radius-md);
+      padding: 22px;
+      background: #FFFFFF;
+      box-shadow: var(--shadow-subtle);
+      transition: all 0.2s;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .premier-card:hover { border-color: var(--brand-blue); transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+    .prem-header { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+    .prem-logo-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 8px;
+      background: var(--bg-cream);
+      border: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      color: var(--primary-navy);
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+    .prem-title { font-size: 16px; font-weight: 800; color: var(--primary-navy); }
+    .prem-subtitle { font-size: 11.5px; color: var(--text-muted); font-weight: 600; }
+    .prem-desc { font-size: 13px; color: var(--text-muted); line-height: 1.6; margin-bottom: 14px; }
+    .prem-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+    .prem-pill { background: var(--bg-cream); border: 1px solid var(--border-color); font-size: 11px; padding: 3px 8px; border-radius: 4px; font-weight: 600; color: var(--primary-navy); }
+
+    /* SECTION 4: RUNNING STUDENT REVIEWS STRIP (MARQUEE / BANNER) */
+    .reviews-section {
+      background: var(--bg-cream);
+      padding: 50px 0;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .reviews-wrap {
+      display: flex;
+      gap: 20px;
+      width: max-content;
+      animation: scrollReviews 38s linear infinite;
+    }
+    .reviews-wrap:hover { animation-play-state: paused; }
+    @keyframes scrollReviews {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .rev-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      width: 320px;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-subtle);
+    }
+    .rev-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+    .rev-user { display: flex; align-items: center; gap: 10px; }
+    .rev-avatar { width: 34px; height: 34px; border-radius: 50%; background: var(--brand-blue-soft); color: var(--brand-blue); font-weight: 800; display: flex; align-items: center; justify-content: center; font-size: 12px; }
+    .rev-name { font-size: 13.5px; font-weight: 700; color: var(--primary-navy); }
+    .rev-role { font-size: 11px; color: var(--text-muted); }
+    .rev-badge { font-size: 11px; color: #0A66C2; font-weight: 700; }
+    .rev-stars { color: #F59E0B; font-size: 13px; margin-bottom: 6px; }
+    .rev-text { font-size: 12.5px; color: var(--text-main); line-height: 1.55; }
+
+    /* SECTION 5: LATEST NEWS & EVENTS */
+    .news-section { background: #FFFFFF; border-bottom: 1px solid var(--border-color); }
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+    .news-card {
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      background: #FFFFFF;
+      overflow: hidden;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       transition: all 0.2s;
     }
-    .guide-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--primary-orange);
-      box-shadow: var(--shadow-lg);
+    .news-card:hover { border-color: var(--brand-blue); box-shadow: var(--shadow-hover); transform: translateY(-3px); }
+    .news-img-holder {
+      height: 140px;
+      background: linear-gradient(135deg, #0A2540 0%, #1A365D 100%);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: #FFFFFF;
     }
-    .guide-card h3 { color: var(--navy-dark); font-size: 17px; margin-bottom: 8px; font-weight: 800; line-height: 1.35; }
-    .guide-card p { color: var(--slate-muted); font-size: 13.5px; margin-bottom: 12px; }
-    .guide-card strong { color: var(--primary-orange); font-size: 13.5px; font-weight: 700; }
+    .news-tag { background: rgba(255,255,255,0.2); font-size: 10.5px; padding: 2px 8px; border-radius: 4px; align-self: flex-start; font-weight: 700; }
+    .news-img-title { font-size: 15px; font-weight: 700; line-height: 1.35; }
+    .news-content { padding: 18px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+    .news-date { font-size: 11.5px; color: var(--text-muted); margin-bottom: 8px; }
+    .news-body { font-size: 13px; color: var(--text-muted); line-height: 1.6; margin-bottom: 14px; }
+    .news-link { font-size: 13px; font-weight: 700; color: var(--brand-blue); text-decoration: none; }
 
-    /* HOW IT WORKS */
-    .how-section { background: #FFFFFF; }
-    .steps-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 24px;
-      max-width: 1160px;
+    /* CONTACT / FREE COUNSELLING SECTION */
+    .counselling-section { background: var(--bg-cream); border-bottom: 1px solid var(--border-color); }
+    .counselling-grid {
+      max-width: 1100px;
       margin: 0 auto;
-    }
-    .step-card {
-      background: #FAFBFC;
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius-md);
-      padding: 30px 22px;
-      text-align: center;
-    }
-    .step-badge-num {
-      width: 50px;
-      height: 50px;
-      border-radius: 50%;
-      background: var(--primary-orange);
-      color: #fff;
-      font-size: 20px;
-      font-weight: 800;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 18px;
-      font-family: 'Space Grotesk', sans-serif;
-      box-shadow: 0 4px 12px rgba(255,104,1,0.3);
-    }
-    .step-title { font-size: 16.5px; font-weight: 800; color: var(--navy-dark); margin-bottom: 8px; }
-    .step-desc { font-size: 13.5px; color: var(--slate-muted); }
-
-    /* STUDENT STORIES */
-    .stories-section { background: var(--section-alt); border-bottom: 1px solid var(--border-color); }
-    .stories-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-      max-width: 1200px;
-      margin: 0 auto;
-    }
-    .story-card {
-      background: #ffffff;
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius-md);
-      padding: 30px 24px;
-      box-shadow: var(--shadow-sm);
-    }
-    .story-pill {
-      background: var(--orange-light);
-      color: var(--primary-orange);
-      font-size: 11px;
-      font-weight: 800;
-      padding: 4px 10px;
-      border-radius: 20px;
-      display: inline-block;
-      margin-bottom: 12px;
-    }
-    .story-name { font-size: 16px; font-weight: 800; color: var(--navy-dark); }
-    .story-course { font-size: 12.5px; color: var(--slate-muted); margin-bottom: 12px; font-weight: 600; }
-    .story-body { font-size: 13.5px; color: var(--slate-text); line-height: 1.65; }
-
-    /* CONTACT & BOOKING FORM */
-    .contact-section { background: #FFFFFF; }
-    .contact-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 50px;
-      max-width: 1160px;
-      margin: 0 auto;
-      align-items: start;
-    }
-    .contact-info-panel h2 { font-family: 'Space Grotesk', sans-serif; font-size: 34px; color: var(--navy-dark); margin-bottom: 12px; }
-    .contact-info-panel p { color: var(--slate-muted); font-size: 15.5px; margin-bottom: 30px; }
-
-    .c-detail-item { display: flex; gap: 14px; margin-bottom: 22px; align-items: flex-start; }
-    .c-detail-icon {
-      width: 44px;
-      height: 44px;
-      border-radius: 10px;
-      background: var(--orange-light);
-      color: var(--primary-orange);
-      display: flex;
+      gap: 40px;
       align-items: center;
-      justify-content: center;
-      font-size: 18px;
-      flex-shrink: 0;
     }
-    .c-detail-title { font-size: 12.5px; color: var(--slate-muted); font-weight: 700; text-transform: uppercase; }
-    .c-detail-val { font-size: 15px; font-weight: 700; color: var(--navy-dark); }
-    .c-detail-val a { color: var(--navy-dark); text-decoration: none; }
-    .c-detail-val a:hover { color: var(--primary-orange); }
-
-    .form-box {
+    .cs-box {
       background: #FFFFFF;
       border: 1.5px solid var(--border-color);
       border-radius: var(--radius-lg);
-      padding: 36px;
-      box-shadow: var(--shadow-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-subtle);
     }
-    .form-heading { font-size: 22px; font-weight: 800; color: var(--navy-dark); margin-bottom: 4px; font-family: 'Space Grotesk', sans-serif; }
-    .form-sub { font-size: 13.5px; color: var(--slate-muted); margin-bottom: 22px; }
-
-    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
-    .form-group { margin-bottom: 14px; }
-    .form-group label { display: block; font-size: 13px; font-weight: 700; color: var(--navy-dark); margin-bottom: 6px; }
-    .form-group input, .form-group select, .form-group textarea {
+    .cs-title { font-size: 20px; font-weight: 800; color: var(--primary-navy); margin-bottom: 4px; font-family: 'Space Grotesk', sans-serif; }
+    .cs-sub { font-size: 13px; color: var(--text-muted); margin-bottom: 20px; }
+    .cs-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+    .cs-group { margin-bottom: 12px; }
+    .cs-group label { display: block; font-size: 12.5px; font-weight: 700; color: var(--primary-navy); margin-bottom: 4px; }
+    .cs-group input, .cs-group select, .cs-group textarea {
       width: 100%;
-      padding: 12px 14px;
-      border-radius: 8px;
+      padding: 10px 12px;
+      border-radius: 6px;
       border: 1.5px solid var(--border-color);
       font-family: inherit;
-      font-size: 14px;
-      color: var(--slate-text);
+      font-size: 13.5px;
       outline: none;
-      transition: all 0.2s;
+      transition: border-color 0.2s;
     }
-    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
-      border-color: var(--primary-orange);
-      box-shadow: 0 0 0 3px rgba(255,104,1,0.12);
-    }
-    .form-submit-btn {
+    .cs-group input:focus, .cs-group select:focus, .cs-group textarea:focus { border-color: var(--brand-blue); }
+    .cs-btn {
       width: 100%;
-      background: var(--primary-orange);
+      background: var(--accent-warm);
       color: #fff;
       border: none;
-      border-radius: 8px;
-      padding: 15px;
+      padding: 13px;
       font-weight: 800;
-      font-size: 15.5px;
+      font-size: 14.5px;
+      border-radius: 6px;
       cursor: pointer;
-      box-shadow: 0 4px 16px rgba(255,104,1,0.35);
-      transition: all 0.2s;
+      transition: background 0.2s;
     }
-    .form-submit-btn:hover { background: var(--primary-hover); transform: translateY(-1px); }
-    .form-submit-btn:disabled { opacity: 0.7; cursor: not-allowed; }
-    .form-privacy-note { font-size: 12px; color: var(--slate-muted); text-align: center; margin-top: 12px; }
+    .cs-btn:hover { background: var(--accent-warm-hover); }
 
-    /* FAQ SECTION */
-    .faq-section { background: var(--section-alt); border-top: 1px solid var(--border-color); }
-    .faq-container { max-width: 820px; margin: 0 auto; }
-    .faq-item {
-      background: #FFFFFF;
-      border: 1px solid var(--border-color);
-      border-radius: 10px;
-      margin-bottom: 12px;
-      overflow: hidden;
-    }
-    .faq-question {
-      padding: 18px 22px;
-      font-size: 15.5px;
-      font-weight: 700;
-      color: var(--navy-dark);
-      cursor: pointer;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      user-select: none;
-    }
-    .faq-question:hover { background: #FFF9F5; }
-    .faq-question span { font-size: 20px; color: var(--primary-orange); font-weight: 700; }
-    .faq-answer { display: none; padding: 0 22px 20px; font-size: 14px; color: var(--slate-muted); line-height: 1.7; }
-    .faq-answer.open { display: block; }
-
-    /* FOOTER */
+    /* FOOTER WITH MULTI-COLUMN SEO DEEP LINKS */
     footer {
-      background: var(--navy-dark);
+      background: var(--navy-deep);
       color: #E2E8F0;
-      padding: 60px 5% 30px;
-      border-top: 1px solid #1E293B;
+      padding: 56px 5% 28px;
     }
     .footer-grid {
+      max-width: 1240px;
+      margin: 0 auto 40px;
       display: grid;
-      grid-template-columns: 2fr 1fr 1fr 1.2fr;
-      gap: 40px;
-      max-width: 1200px;
-      margin: 0 auto 50px;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr 1fr;
+      gap: 28px;
     }
-    .footer-brand p { color: #94A3B8; font-size: 13.5px; line-height: 1.7; margin-top: 14px; }
-    .footer-logo img { height: 50px; width: auto; object-fit: contain; }
-    .footer-col h4 {
-      font-size: 13px;
-      font-weight: 800;
-      color: #FFA366;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      margin-bottom: 18px;
-    }
-    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
-    .footer-col ul a { color: #CBD5E1; text-decoration: none; font-size: 13.5px; transition: color 0.2s; }
-    .footer-col ul a:hover { color: var(--primary-orange); }
+    .f-col h4 { font-size: 13px; font-weight: 800; color: #FFA366; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 14px; }
+    .f-col ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .f-col ul a { color: #CBD5E1; text-decoration: none; font-size: 13px; transition: color 0.2s; }
+    .f-col ul a:hover { color: #FFA366; }
     .footer-bottom {
-      border-top: 1px solid #1E293B;
-      padding-top: 24px;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255,255,255,0.1);
       display: flex;
       justify-content: space-between;
       align-items: center;
-      max-width: 1200px;
-      margin: 0 auto;
-      font-size: 13px;
+      font-size: 12.5px;
       color: #94A3B8;
     }
 
     /* FLOATING BUTTONS */
-    .eligibility-float {
+    .fl-whatsapp {
       position: fixed;
-      bottom: 24px;
-      left: 24px;
-      z-index: 200;
-      background: var(--primary-orange);
-      color: #fff;
-      font-weight: 800;
-      font-size: 13.5px;
-      padding: 12px 20px;
-      border-radius: 30px;
-      text-decoration: none;
-      box-shadow: 0 6px 20px rgba(255,104,1,0.4);
-      transition: all 0.2s;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .eligibility-float:hover { transform: translateY(-2px); background: var(--primary-hover); }
-
-    .whatsapp-float {
-      position: fixed;
-      bottom: 24px;
-      right: 24px;
-      z-index: 200;
-      width: 52px;
-      height: 52px;
+      bottom: 22px;
+      right: 22px;
+      width: 50px;
+      height: 50px;
       background: #25D366;
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 6px 20px rgba(37,211,102,0.4);
+      box-shadow: 0 4px 14px rgba(37,211,102,0.4);
+      z-index: 1000;
       text-decoration: none;
-      transition: all 0.2s;
     }
-    .whatsapp-float:hover { transform: scale(1.08); }
+    .fl-eligibility {
+      position: fixed;
+      bottom: 22px;
+      left: 22px;
+      background: var(--accent-warm);
+      color: #fff;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 10px 18px;
+      border-radius: 30px;
+      text-decoration: none;
+      box-shadow: 0 4px 14px rgba(230,106,31,0.35);
+      z-index: 1000;
+    }
 
-    .hamburger { display: none; background: none; border: none; cursor: pointer; padding: 6px; }
-    .hamburger span { display: block; width: 24px; height: 2.5px; background: var(--navy-dark); margin: 4px 0; transition: 0.3s; }
-
-    @media (max-width: 1024px) {
-      .exec-format-strip { grid-template-columns: 1fr; }
+    @media (max-width: 992px) {
+      .hero-container { grid-template-columns: 1fr; }
+      .timespro-layout { grid-template-columns: 1fr; }
+      .counselling-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
     }
-    @media (max-width: 960px) {
-      .hero-grid { grid-template-columns: 1fr; }
-      .steps-grid { grid-template-columns: 1fr 1fr; }
-      .calc-card { grid-template-columns: 1fr; }
-      .stories-grid { grid-template-columns: 1fr; }
-      .contact-grid { grid-template-columns: 1fr; }
-      .footer-grid { grid-template-columns: 1fr 1fr; gap: 30px; }
-      .matcher-inputs-grid { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 768px) {
+    @media (max-width: 600px) {
       .top-bar { display: none; }
-      nav ul {
-        display: none;
-        position: absolute;
-        top: 80px;
-        left: 0;
-        right: 0;
-        background: #fff;
-        flex-direction: column;
-        padding: 20px;
-        box-shadow: var(--shadow-lg);
-        gap: 14px;
-        border-bottom: 1px solid var(--border-color);
-      }
-      nav ul.open { display: flex; }
-      .hamburger { display: block; }
-      .trust-bar-grid { grid-template-columns: 1fr 1fr; }
-      .eligibility-float { left: 14px; bottom: 14px; padding: 10px 14px; font-size: 12px; }
-      .whatsapp-float { right: 14px; bottom: 14px; width: 46px; height: 46px; }
-    }
-    @media (max-width: 480px) {
-      .trust-bar-grid { grid-template-columns: 1fr; }
-      .steps-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
       .footer-grid { grid-template-columns: 1fr; }
-      .footer-bottom { flex-direction: column; gap: 10px; text-align: center; }
+      .footer-bottom { flex-direction: column; gap: 8px; text-align: center; }
     }
-
-    @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
   </style>
 </head>
 <body>
 
-<!-- TOP UTILITY / HELPLINE BAR -->
+<!-- TOP UTILITY BAR -->
 <div class="top-bar">
-  <div class="top-bar-left">
-    <span><span class="top-badge">2026–27</span> Online Degrees &amp; Executive Education (Certificates · Diplomas · Degrees)</span>
+  <div>
+    <span class="top-pill">2026–27 ADMISSIONS</span>
+    <span>Compare UGC-DEB Online Degrees &amp; Premier Executive Programs</span>
   </div>
   <div>
-    <span>Helpline: <a href="tel:+918595462696">+91 85954 62696</a></span>
+    <span>Direct Helpline: <a href="tel:+918595462696">+91 85954 62696</a></span>
   </div>
 </div>
 
-<!-- MAIN NAVBAR -->
+<!-- NAVBAR -->
 <nav>
-  <a href="#home" class="logo" onclick="trackEvent('nav_click', { item: 'logo' })">
-    <img src="logo.png.png" alt="Universe Admissions Logo" />
+  <a href="#home" class="nav-brand">
+    <img src="logo.png.png" alt="Universe Admissions" />
   </a>
-  <button class="hamburger" onclick="toggleMobileNav()" aria-label="Toggle navigation">
-    <span></span>
-    <span></span>
-    <span></span>
-  </button>
-  <ul id="navMenu">
-    <li><a href="#executive-ed">IIM · IIT · SPJIMR · KJSIM</a></li>
-    <li><a href="#matcher" onclick="trackEvent('nav_click', { item: 'matcher' })">Matcher<span class="nav-badge-tool">2 Min</span></a></li>
-    <li><a href="#programs">Degrees</a></li>
-    <li><a href="#calculator">EMI Estimator</a></li>
+  <ul class="nav-links">
     <li><a href="#universities">Universities</a></li>
-    <li><a href="#guides">Guides</a></li>
-    <li><a href="./calculator.html" onclick="trackEvent('eligibility_click', { location: 'navbar' })">Eligibility</a></li>
-    <li><a href="#contact" class="nav-cta" onclick="trackEvent('cta_click', { item: 'nav_apply_now' })">Book Free Session</a></li>
+    <li><a href="#courses-hub">Course Hub</a></li>
+    <li><a href="#premier-institutes">IIMs &amp; IITs</a></li>
+    <li><a href="#news">News &amp; Events</a></li>
+    <li><a href="./calculator.html">Eligibility</a></li>
+    <li><a href="#counselling" class="nav-btn">Free Counselling</a></li>
   </ul>
 </nav>
 
-<!-- HERO SECTION -->
-<section class="hero" id="home">
-  <div class="hero-grid">
+<!-- HERO SECTION WITH INTERACTIVE TOOLS BANNER -->
+<section class="hero-section" id="home">
+  <div class="hero-container">
     <div>
-      <div class="hero-badge-pill">★ Online Degrees &amp; Executive Education Tracks</div>
-      <h1>Online Degrees &amp; <span class="highlight">Executive Programs</span> That Fit Your Career.</h1>
-      <p class="hero-sub">Compare UGC-DEB online degrees alongside executive education certificates, diplomas, and executive degree tracks from IIMs, IITs, SPJIMR, KJSIM, and top universities.</p>
+      <div class="hero-badge">⚡ UGC-DEB Entitled &amp; Premier Institute Portals</div>
+      <h1 class="hero-title">Compare Universities &amp; <span>Premier Executive</span> Courses.</h1>
+      <p class="hero-desc">Independent guidance across India’s leading online universities (NMIMS, Amity, Manipal, Jain, LPU) and executive certificates, diplomas, and master's tracks from IIMs and IITs.</p>
       <div class="hero-actions">
-        <a href="#executive-ed" class="btn-orange-lg" onclick="trackEvent('cta_click', { item: 'hero_exec_programs' })">
-          🎓 Explore Executive &amp; Premier Tracks
+        <a href="#courses-hub" class="btn-main">Browse Courses Hub →</a>
+        <a href="#universities" class="btn-secondary">Explore 50+ Universities</a>
+      </div>
+      <div class="hero-metrics">
+        <div>
+          <div class="metric-val">50<span>+</span></div>
+          <div class="metric-lbl">Partner Universities</div>
+        </div>
+        <div>
+          <div class="metric-val">100<span>%</span></div>
+          <div class="metric-lbl">Free Counselling</div>
+        </div>
+        <div>
+          <div class="metric-val">₹0</div>
+          <div class="metric-lbl">Hidden Charges</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Active Tools Carousel / Feature Strip (Learning Routes Reference) -->
+    <div class="tools-carousel-card">
+      <div class="tcc-header">
+        <div class="tcc-title">Tools, Truth &amp; Transparency</div>
+        <span class="tcc-badge">Interactive Tools</span>
+      </div>
+      <div class="feature-strip">
+        <a href="#courses-hub" class="feature-row">
+          <div class="f-icon">🔍</div>
+          <div>
+            <div class="f-title">College &amp; Course Finder</div>
+            <div class="f-sub">Discover programs matching career &amp; budget</div>
+          </div>
         </a>
-        <a href="#matcher" class="btn-outline-dark" onclick="trackEvent('cta_click', { item: 'hero_ai_matcher' })">
-          ⚡ Match in 2 Mins
+        <a href="#counselling" class="feature-row">
+          <div class="f-icon">🎥</div>
+          <div>
+            <div class="f-title">1-on-1 Video Counselling</div>
+            <div class="f-sub">Connect with academic mentors from home</div>
+          </div>
+        </a>
+        <a href="university-comparison.html" class="feature-row">
+          <div class="f-icon">⚖️</div>
+          <div>
+            <div class="f-title">Compare Universities Side-by-Side</div>
+            <div class="f-sub">Compare approvals, fees, LMS and exams</div>
+          </div>
+        </a>
+        <a href="./calculator.html" class="feature-row">
+          <div class="f-icon">📊</div>
+          <div>
+            <div class="f-title">Eligibility &amp; EMI Estimator</div>
+            <div class="f-sub">Calculate monthly instalments &amp; waivers</div>
+          </div>
         </a>
       </div>
-      <div class="hero-stats-row">
-        <div>
-          <div class="h-stat-num">50<span>+</span></div>
-          <div class="h-stat-label">Universities &amp; Institutes</div>
-        </div>
-        <div>
-          <div class="h-stat-num">3<span>x</span></div>
-          <div class="h-stat-label">Certs · Diplomas · Degrees</div>
-        </div>
-        <div>
-          <div class="h-stat-num">100<span>%</span></div>
-          <div class="h-stat-label">Free Counselling</div>
-        </div>
-      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 1: UNIVERSITIES SHOWCASE WITH LIVE STATUS HIGHLIGHTERS -->
+<section class="section-wrap" id="universities">
+  <div class="sec-header">
+    <span class="sec-tag">Accredited Network</span>
+    <h2 class="sec-title">Leading Online &amp; Distance Universities</h2>
+    <p class="sec-desc">Recognized under UGC-DEB regulations with active admission cycles and NAAC ratings.</p>
+  </div>
+
+  <div class="uni-showcase-grid">
+    <!-- NMIMS -->
+    <a href="nmims-online-university.html" class="uni-showcase-card">
+      <span class="status-badge status-open">Admission Open</span>
+      <div class="uni-logo-frame"><img src="NMIMS.jpg.png" alt="NMIMS Online" /></div>
+      <div class="uni-card-name">NMIMS NCDOE</div>
+      <div class="uni-card-loc">Mumbai · NAAC A+</div>
+      <div class="uni-card-btn">View Programs →</div>
+    </a>
+
+    <!-- Amrita -->
+    <div class="uni-showcase-card">
+      <span class="status-badge status-trending">Trending</span>
+      <div class="uni-logo-frame"><img src="amity.jpg.png" alt="Amrita Online" /></div>
+      <div class="uni-card-name">Amrita Online</div>
+      <div class="uni-card-loc">Coimbatore · NAAC A++</div>
+      <div class="uni-card-btn">View Programs →</div>
     </div>
 
-    <!-- Quick Compare Hero Card -->
-    <div class="hero-interactive-card">
-      <div class="hic-badge">2026–27 ADMISSIONS</div>
-      <div class="hic-title">Popular University &amp; Exec Picks</div>
-      <p class="hic-sub">Online degrees &amp; executive tracks at a glance:</p>
-      <div class="quick-uni-list">
-        <div class="q-uni-item">
-          <div class="q-logo"><img src="NMIMS.jpg.png" alt="NMIMS" /></div>
-          <div class="q-info">
-            <div class="q-name">NMIMS NCDOE</div>
-            <div class="q-courses">Online MBA · BBA · B.Com</div>
+    <!-- IMT CDL -->
+    <div class="uni-showcase-card">
+      <span class="status-badge status-popular">Popular</span>
+      <div class="uni-logo-frame"><img src="NMIMS.jpg.png" alt="IMT CDL" /></div>
+      <div class="uni-card-name">IMT CDL</div>
+      <div class="uni-card-loc">Ghaziabad · Top Distance B-School</div>
+      <div class="uni-card-btn">View Programs →</div>
+    </div>
+
+    <!-- Manipal Online -->
+    <a href="muj-online-university.html" class="uni-showcase-card">
+      <span class="status-badge status-open">Admission Open</span>
+      <div class="uni-logo-frame"><img src="muj-logo.png" alt="Online Manipal" /></div>
+      <div class="uni-card-name">Online Manipal (MUJ)</div>
+      <div class="uni-card-loc">Jaipur · NAAC A+</div>
+      <div class="uni-card-btn">View Programs →</div>
+    </a>
+
+    <!-- UPES Online -->
+    <div class="uni-showcase-card">
+      <span class="status-badge status-soon">Closing Soon</span>
+      <div class="uni-logo-frame"><img src="lpu.jpg.png" alt="UPES Online" /></div>
+      <div class="uni-card-name">UPES Online</div>
+      <div class="uni-card-loc">Dehradun · NAAC A</div>
+      <div class="uni-card-btn">View Programs →</div>
+    </div>
+
+    <!-- VIT Online -->
+    <div class="uni-showcase-card">
+      <span class="status-badge status-trending">Top Ranked</span>
+      <div class="uni-logo-frame"><img src="cu-logo-png.png" alt="VIT Online" /></div>
+      <div class="uni-card-name">VIT Online</div>
+      <div class="uni-card-loc">Vellore · NAAC A++</div>
+      <div class="uni-card-btn">View Programs →</div>
+    </div>
+
+    <!-- DY Patil -->
+    <a href="dy-patil-online-university.html" class="uni-showcase-card">
+      <span class="status-badge status-open">Admission Open</span>
+      <div class="uni-logo-frame"><img src="jain.jpg.jpg" alt="DY Patil" /></div>
+      <div class="uni-card-name">DY Patil University</div>
+      <div class="uni-card-loc">Navi Mumbai · NAAC A++</div>
+      <div class="uni-card-btn">View Programs →</div>
+    </a>
+
+    <!-- Shoolini -->
+    <div class="uni-showcase-card">
+      <span class="status-badge status-popular">Popular</span>
+      <div class="uni-logo-frame"><img src="amity.jpg.png" alt="Shoolini Uni" /></div>
+      <div class="uni-card-name">Shoolini University</div>
+      <div class="uni-card-loc">Solan · NAAC A+</div>
+      <div class="uni-card-btn">View Programs →</div>
+    </div>
+
+    <!-- Chandigarh University -->
+    <a href="chandigarh-university-online.html" class="uni-showcase-card">
+      <span class="status-badge status-open">Admission Open</span>
+      <div class="uni-logo-frame"><img src="cu-logo-png.png" alt="Chandigarh University" /></div>
+      <div class="uni-card-name">Chandigarh University</div>
+      <div class="uni-card-loc">Mohali · NAAC A+</div>
+      <div class="uni-card-btn">View Programs →</div>
+    </a>
+
+    <!-- Jain University -->
+    <a href="jain-online-university.html" class="uni-showcase-card">
+      <span class="status-badge status-trending">Trending</span>
+      <div class="uni-logo-frame"><img src="jain.jpg.jpg" alt="Jain University" /></div>
+      <div class="uni-card-name">Jain University</div>
+      <div class="uni-card-loc">Bangalore · NAAC A++</div>
+      <div class="uni-card-btn">View Programs →</div>
+    </a>
+
+    <!-- Uttaranchal University -->
+    <div class="uni-showcase-card">
+      <span class="status-badge status-soon">Closing Soon</span>
+      <div class="uni-logo-frame"><img src="lpu.jpg.png" alt="Uttaranchal University" /></div>
+      <div class="uni-card-name">Online UU (Uttaranchal)</div>
+      <div class="uni-card-loc">Dehradun · NAAC A+</div>
+      <div class="uni-card-btn">View Programs →</div>
+    </div>
+
+    <!-- Amity Online -->
+    <a href="amity-online-university.html" class="uni-showcase-card">
+      <span class="status-badge status-open">Admission Open</span>
+      <div class="uni-logo-frame"><img src="amity.jpg.png" alt="Amity Online" /></div>
+      <div class="uni-card-name">Amity Online</div>
+      <div class="uni-card-loc">Noida · NAAC A+</div>
+      <div class="uni-card-btn">View Programs →</div>
+    </a>
+  </div>
+</section>
+
+<!-- SECTION 2: TIMESPRO-STYLE COURSE HUB WITH SEGMENTED CATEGORIES -->
+<section class="section-wrap timespro-section" id="courses-hub">
+  <div class="sec-header">
+    <span class="sec-tag">Course Finder</span>
+    <h2 class="sec-title">Explore Courses by Category &amp; Level</h2>
+    <p class="sec-desc">TimesPro-style directory: filter directly into Management, Tech, AI, or Degree/Diploma formats.</p>
+  </div>
+
+  <div class="timespro-layout">
+    <!-- Left Category Navigation -->
+    <aside class="tp-sidebar">
+      <h4>Course Categories</h4>
+      <ul class="tp-cat-list">
+        <li><button class="tp-cat-btn active" onclick="switchCategory('all', this)">All Courses <span>12</span></button></li>
+        <li><button class="tp-cat-btn" onclick="switchCategory('management', this)">Management &amp; MBA <span>4</span></button></li>
+        <li><button class="tp-cat-btn" onclick="switchCategory('tech', this)">IT, Cloud &amp; MCA <span>3</span></button></li>
+        <li><button class="tp-cat-btn" onclick="switchCategory('ai', this)">AI, GenAI &amp; Analytics <span>3</span></button></li>
+        <li><button class="tp-cat-btn" onclick="switchCategory('diploma', this)">Executive Diplomas <span>2</span></button></li>
+      </ul>
+    </aside>
+
+    <!-- Right Course Grid -->
+    <div class="tp-grid" id="tpCourseGrid">
+      <!-- Course 1 -->
+      <div class="tp-card" data-cat="management">
+        <div>
+          <div class="tp-card-top">
+            <span class="tp-inst-badge">UGC-DEB Master's</span>
+            <span class="tp-dur">2 Years · Online</span>
           </div>
-          <div class="q-tag">Open</div>
-        </div>
-        <div class="q-uni-item">
-          <div class="q-logo"><img src="amity.jpg.png" alt="Amity" /></div>
-          <div class="q-info">
-            <div class="q-name">Amity Online</div>
-            <div class="q-courses">Online MBA · MCA · BCA</div>
+          <h3 class="tp-title">Online MBA (Master of Business Admin)</h3>
+          <div class="tp-partner">NMIMS · Amity · MUJ · Jain</div>
+          <div class="tp-meta">
+            <div><span>Format:</span> <strong>Live + Recorded</strong></div>
+            <div><span>Installment:</span> <strong>From ₹4,500/mo</strong></div>
           </div>
-          <div class="q-tag">Open</div>
         </div>
-        <div class="q-uni-item">
-          <div class="q-logo"><img src="manipal.jpg.png" alt="Manipal" /></div>
-          <div class="q-info">
-            <div class="q-name">Manipal University Jaipur</div>
-            <div class="q-courses">Online MBA · MCA · BBA</div>
+        <div class="tp-actions">
+          <a href="#counselling" class="tp-btn-primary" onclick="setCourseEnquiry('Online MBA')">Apply Now</a>
+          <a href="online-mba-admission-2026.html" class="tp-btn-secondary">Brochure</a>
+        </div>
+      </div>
+
+      <!-- Course 2: IIM Indore MMS / Executive Reference -->
+      <div class="tp-card" data-cat="management">
+        <div>
+          <div class="tp-card-top">
+            <span class="tp-inst-badge">Executive Master's</span>
+            <span class="tp-dur">2 Years · Blended</span>
           </div>
-          <div class="q-tag">Open</div>
-        </div>
-        <div class="q-uni-item">
-          <div class="q-logo"><img src="lpu.jpg.png" alt="LPU" /></div>
-          <div class="q-info">
-            <div class="q-name">IIMs · IITs · SPJIMR · KJSIM</div>
-            <div class="q-courses">Executive Certificates · Diplomas · Degrees</div>
+          <h3 class="tp-title">IIM Indore — Master of Management Studies (MMS)</h3>
+          <div class="tp-partner">IIM Indore (TimesPro Track)</div>
+          <div class="tp-meta">
+            <div><span>Batch:</span> <strong>Batch 03 Active</strong></div>
+            <div><span>Eligibility:</span> <strong>Grad + 2 Yrs Work-Ex</strong></div>
           </div>
-          <div class="q-tag">Exec</div>
+        </div>
+        <div class="tp-actions">
+          <a href="#counselling" class="tp-btn-primary" onclick="setCourseEnquiry('IIM Indore MMS')">Check Batch</a>
+          <a href="#counselling" class="tp-btn-secondary">Syllabus</a>
         </div>
       </div>
-      <a href="#executive-ed" class="hic-action" onclick="trackEvent('cta_click', { item: 'hero_view_exec' })">
-        🏛️ View IIM, IIT, SPJIMR &amp; KJSIM Executive Tracks →
-      </a>
-    </div>
-  </div>
-</section>
 
-<!-- TRUST STRIP -->
-<div class="trust-bar">
-  <div class="trust-bar-grid">
-    <div class="trust-item">
-      <div class="trust-icon">🎓</div>
-      <div class="trust-text">
-        <h4>Certificates, Diplomas &amp; Degrees</h4>
-        <p>Short upskilling to executive &amp; online degrees</p>
-      </div>
-    </div>
-    <div class="trust-item">
-      <div class="trust-icon">🏛️</div>
-      <div class="trust-text">
-        <h4>Premier B-Schools &amp; Tech</h4>
-        <p>IIM, IIT, SPJIMR, KJSIM &amp; UGC universities</p>
-      </div>
-    </div>
-    <div class="trust-item">
-      <div class="trust-icon">💳</div>
-      <div class="trust-text">
-        <h4>Flexible EMI &amp; Instalments</h4>
-        <p>Guidance on semester &amp; monthly plans</p>
-      </div>
-    </div>
-    <div class="trust-item">
-      <div class="trust-icon">🤝</div>
-      <div class="trust-text">
-        <h4>Zero Counselling Fee</h4>
-        <p>100% free shortlist &amp; admission guidance</p>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- EXECUTIVE EDUCATION: CERTIFICATES, DIPLOMAS, DEGREES + IIM, IIT, SPJIMR, KJSIM -->
-<section class="exec-section" id="executive-ed">
-  <div class="section-title-wrap">
-    <span class="section-tag">Executive Education &amp; Premier Institutes</span>
-    <h2 class="section-heading">Certificates, Diplomas &amp; Executive Degrees</h2>
-    <p class="section-desc">Structured executive education pathways for working professionals and leaders across IIMs, IITs, SPJIMR, and KJSIM.</p>
-  </div>
-
-  <!-- 3 Format Pillars -->
-  <div class="exec-format-strip">
-    <div class="exec-format-card">
-      <span class="exec-format-badge">Format 01</span>
-      <h3>Executive Certificates</h3>
-      <p>Focused upskilling in AI, analytics, finance, product, and leadership without pausing your full-time role.</p>
-    </div>
-    <div class="exec-format-card">
-      <span class="exec-format-badge">Format 02</span>
-      <h3>Executive Diplomas &amp; PGDM</h3>
-      <p>Multi-module management diplomas and blended PGDM tracks with case-based learning and cohort peer networking.</p>
-    </div>
-    <div class="exec-format-card">
-      <span class="exec-format-badge">Format 03</span>
-      <h3>Executive Degrees &amp; EMBA</h3>
-      <p>Longer-format executive degree and working-executive management programs for mid-to-senior career progression.</p>
-    </div>
-  </div>
-
-  <!-- Institute Cards: IIMs, IITs, SPJIMR, KJSIM -->
-  <div class="institute-grid">
-    <div class="inst-card">
-      <div>
-        <div class="inst-top">
-          <span class="inst-tag">Premier Management</span>
-          <span class="inst-mode">Certs · Diplomas · Exec Degrees</span>
-        </div>
-        <h3 class="inst-title">IIM Executive Programs</h3>
-        <p class="inst-desc">Executive education offerings across IIMs (such as IIM Ahmedabad, Calcutta, Kozhikode, Indore, Lucknow, Kashipur, Raipur, Nagpur &amp; Visakhapatnam).</p>
-        <ul class="inst-tracks">
-          <li>Executive Certificates in Strategy, Finance &amp; Analytics</li>
-          <li>Executive Diplomas &amp; General Management Tracks</li>
-          <li>Executive MBA / Blended Management Degrees</li>
-        </ul>
-      </div>
-      <a href="#contact" class="inst-btn" onclick="prefillExec('IIM Executive Program')">Get IIM Batch &amp; Eligibility Info →</a>
-    </div>
-
-    <div class="inst-card">
-      <div>
-        <div class="inst-top">
-          <span class="inst-tag">Tech &amp; Analytics</span>
-          <span class="inst-mode">Certs · Executive Tracks</span>
-        </div>
-        <h3 class="inst-title">IIT Executive Programs</h3>
-        <p class="inst-desc">Technology, AI, data science, engineering management, and leadership executive programs from leading IITs.</p>
-        <ul class="inst-tracks">
-          <li>Executive Certificates in AI, GenAI &amp; Data Science</li>
-          <li>Product, Tech Strategy &amp; Digital Transformation</li>
-          <li>Cohort-based live &amp; weekend executive formats</li>
-        </ul>
-      </div>
-      <a href="#contact" class="inst-btn" onclick="prefillExec('IIT Executive Program')">Get IIT Batch &amp; Eligibility Info →</a>
-    </div>
-
-    <div class="inst-card">
-      <div>
-        <div class="inst-top">
-          <span class="inst-tag">Leadership &amp; PGDM</span>
-          <span class="inst-mode">Blended PGDM · Certificates</span>
-        </div>
-        <h3 class="inst-title">SPJIMR Executive Programs</h3>
-        <p class="inst-desc">Management and leadership programs from SPJIMR, including blended PGDM and executive certificate tracks.</p>
-        <ul class="inst-tracks">
-          <li>Blended PGDM for Working Professionals</li>
-          <li>Executive Certificates in Leadership &amp; Strategy</li>
-          <li>Structured modules &amp; peer cohort learning</li>
-        </ul>
-      </div>
-      <a href="#contact" class="inst-btn" onclick="prefillExec('SPJIMR Executive Program')">Get SPJIMR Batch &amp; Eligibility Info →</a>
-    </div>
-
-    <div class="inst-card">
-      <div>
-        <div class="inst-top">
-          <span class="inst-tag">Working Executives</span>
-          <span class="inst-mode">Exec MBA · Certs · Diplomas</span>
-        </div>
-        <h3 class="inst-title">KJSIM (K. J. Somaiya)</h3>
-        <p class="inst-desc">Executive MBA for working executives alongside executive certificate and management programs from KJSIM.</p>
-        <ul class="inst-tracks">
-          <li>MBA for Working Executives (Flexible Specialisations)</li>
-          <li>Executive Certificates in Finance, Marketing &amp; Mgmt</li>
-          <li>Instalment &amp; EMI options for working professionals</li>
-        </ul>
-      </div>
-      <a href="#contact" class="inst-btn" onclick="prefillExec('KJSIM Executive Program')">Get KJSIM Batch &amp; Eligibility Info →</a>
-    </div>
-  </div>
-</section>
-
-<!-- INTERACTIVE UNIVERSITY & EXECUTIVE MATCHER TOOL -->
-<section class="matcher-section" id="matcher">
-  <div class="section-title-wrap">
-    <span class="section-tag">Interactive Shortlist Tool</span>
-    <h2 class="section-heading">Match Your Program in 2 Minutes</h2>
-    <p class="section-desc">Choose an online degree or executive track to see top options and pre-fill your counselling request.</p>
-  </div>
-
-  <div class="matcher-box">
-    <div class="matcher-steps-nav">
-      <div class="m-step-indicator active"><span class="m-step-num">1</span> Choose Program / Track</div>
-      <div class="m-step-indicator active"><span class="m-step-num">2</span> Career Goal</div>
-      <div class="m-step-indicator active"><span class="m-step-num">3</span> View Matches</div>
-    </div>
-
-    <div class="matcher-inputs-grid">
-      <div class="matcher-field">
-        <label for="matchProgram">Select Degree or Exec Track</label>
-        <select id="matchProgram" class="matcher-select">
-          <option value="MBA">Online MBA (2 Years)</option>
-          <option value="MCA">Online MCA (2 Years)</option>
-          <option value="BBA">Online BBA (3 Years)</option>
-          <option value="BCA">Online BCA (3 Years)</option>
-          <option value="EXEC_CERT">Executive Certificates (IIM / IIT / SPJIMR / KJSIM)</option>
-          <option value="EXEC_DEGREE">Executive Diploma / Executive MBA (IIM / SPJIMR / KJSIM)</option>
-        </select>
-      </div>
-
-      <div class="matcher-field">
-        <label for="matchGoal">Primary Decision Factor</label>
-        <select id="matchGoal" class="matcher-select">
-          <option value="career">Career Promotion / Leadership Role</option>
-          <option value="budget">Best Value / Flexible EMI</option>
-          <option value="brand">Premier Institute / Alumni Brand</option>
-          <option value="flexibility">Weekend / Working-Professional Format</option>
-        </select>
-      </div>
-
-      <div class="matcher-field">
-        <label for="matchBudget">Preferred Format / Budget Tier</label>
-        <select id="matchBudget" class="matcher-select">
-          <option value="value">Value Online Degrees (Under ₹1.8L)</option>
-          <option value="mid">Mid-Range Online &amp; Exec Certificates</option>
-          <option value="exec">Executive Diploma / Exec MBA / Premier Tracks</option>
-        </select>
-      </div>
-    </div>
-
-    <button type="button" class="matcher-btn" onclick="runMatcherTool()">
-      <span>⚡ Find Matching Options</span>
-    </button>
-
-    <div class="matcher-results" id="matchResults">
-      <div class="m-results-title" id="matchTitleText">Top Matching Recommendations:</div>
-      <div class="m-results-grid" id="matchGridContainer"></div>
-    </div>
-  </div>
-</section>
-
-<!-- EXPLORE PROGRAMS WITH CATEGORY TABS -->
-<section class="programs-section" id="programs">
-  <div class="section-title-wrap">
-    <span class="section-tag">Explore Courses</span>
-    <h2 class="section-heading">Online Degrees &amp; Executive Tracks</h2>
-    <p class="section-desc">Filter by PG degrees, UG degrees, or executive certificates, diplomas, and executive degrees.</p>
-  </div>
-
-  <div class="filter-tabs">
-    <button class="tab-btn active" onclick="filterPrograms('all', this)">All Programs</button>
-    <button class="tab-btn" onclick="filterPrograms('pg', this)">PG Degrees (MBA / MCA)</button>
-    <button class="tab-btn" onclick="filterPrograms('ug', this)">UG Degrees (BBA / BCA)</button>
-    <button class="tab-btn" onclick="filterPrograms('exec', this)">Executive (Cert · Diploma · Degree)</button>
-  </div>
-
-  <div class="programs-grid" id="programsContainer">
-    <div class="prog-card" data-cat="pg">
-      <div>
-        <div class="prog-header">
-          <span class="prog-tag">PG Degree</span>
-          <span class="prog-dur">2 Years · 4 Semesters</span>
-        </div>
-        <h3 class="prog-title">Online MBA</h3>
-        <p class="prog-desc">Specializations in Marketing, HR, Finance, Analytics &amp; Operations from UGC-DEB universities.</p>
-        <div class="prog-specs">Flexible EMI &amp; semester fee options available</div>
-      </div>
-      <a href="online-mba-admission-2026.html" class="prog-link">Explore MBA Guide →</a>
-    </div>
-
-    <div class="prog-card" data-cat="pg">
-      <div>
-        <div class="prog-header">
-          <span class="prog-tag">PG Degree</span>
-          <span class="prog-dur">2 Years · 4 Semesters</span>
-        </div>
-        <h3 class="prog-title">Online MCA</h3>
-        <p class="prog-desc">Software engineering, cloud, AI/ML, and application development tracks for graduates.</p>
-        <div class="prog-specs">Tech &amp; select non-tech eligibility pathways</div>
-      </div>
-      <a href="#contact" class="prog-link" onclick="prefillCourse('MCA', 'Online MCA Options')">Check MCA Shortlist →</a>
-    </div>
-
-    <div class="prog-card" data-cat="ug">
-      <div>
-        <div class="prog-header">
-          <span class="prog-tag">UG Degree</span>
-          <span class="prog-dur">3 Years · 6 Semesters</span>
-        </div>
-        <h3 class="prog-title">Online BBA</h3>
-        <p class="prog-desc">Core business management, finance, and marketing foundations after Class 12.</p>
-        <div class="prog-specs">Semester-wise payment plans supported</div>
-      </div>
-      <a href="#contact" class="prog-link" onclick="prefillCourse('BBA', 'Online BBA Options')">Check BBA Shortlist →</a>
-    </div>
-
-    <div class="prog-card" data-cat="ug">
-      <div>
-        <div class="prog-header">
-          <span class="prog-tag">UG Degree</span>
-          <span class="prog-dur">3 Years · 6 Semesters</span>
-        </div>
-        <h3 class="prog-title">Online BCA</h3>
-        <p class="prog-desc">Computer applications, programming, and IT fundamentals designed for flexible study.</p>
-        <div class="prog-specs">Ideal for early-career IT &amp; analytics aspirants</div>
-      </div>
-      <a href="#contact" class="prog-link" onclick="prefillCourse('BCA', 'Online BCA Options')">Check BCA Shortlist →</a>
-    </div>
-
-    <div class="prog-card" data-cat="exec">
-      <div>
-        <div class="prog-header">
-          <span class="prog-tag">Executive Certificate</span>
-          <span class="prog-dur">Short to Mid Term</span>
-        </div>
-        <h3 class="prog-title">IIM &amp; IIT Executive Certificates</h3>
-        <p class="prog-desc">Focused executive certificates in AI, analytics, strategy, and leadership for working professionals.</p>
-        <div class="prog-specs">IIMs · IITs · Cohort-based executive learning</div>
-      </div>
-      <a href="#contact" class="prog-link" onclick="prefillExec('IIM / IIT Executive Certificate')">Request Certificate Info →</a>
-    </div>
-
-    <div class="prog-card" data-cat="exec">
-      <div>
-        <div class="prog-header">
-          <span class="prog-tag">Diploma &amp; Exec Degree</span>
-          <span class="prog-dur">12–24 Months</span>
-        </div>
-        <h3 class="prog-title">SPJIMR &amp; KJSIM Executive Tracks</h3>
-        <p class="prog-desc">Executive diplomas, blended PGDM, and working-executive management degrees from SPJIMR &amp; KJSIM.</p>
-        <div class="prog-specs">Designed for experienced managers &amp; leaders</div>
-      </div>
-      <a href="#contact" class="prog-link" onclick="prefillExec('SPJIMR / KJSIM Executive Diploma or Degree')">Request Executive Info →</a>
-    </div>
-  </div>
-</section>
-
-<!-- INTERACTIVE EMI CALCULATOR -->
-<section class="calculator-section" id="calculator">
-  <div class="calc-card">
-    <div class="calc-slider-box">
-      <span class="section-tag" style="margin:0;">Budget Planning</span>
-      <h3 style="font-family:'Space Grotesk',sans-serif; font-size:24px; color:var(--navy-dark);">Program Fee &amp; EMI Estimator</h3>
-      <p style="color:var(--slate-muted); font-size:14px;">Slide to preview a rough 24-month installment estimate across online degrees and executive programs.</p>
-
-      <div style="margin-top: 14px;">
-        <label style="font-size:13px; font-weight:700; color:var(--navy-dark);">Estimated Program Budget:</label>
-        <div class="calc-val-display" id="feeDisplay">₹ 1,50,000</div>
-        <input type="range" min="50000" max="500000" step="10000" value="150000" class="slider" id="feeSlider" oninput="updateEmiEstimator(this.value)">
-        <div style="display:flex; justify-content:space-between; font-size:12px; color:var(--slate-muted); font-weight:600; margin-top:4px;">
-          <span>₹ 50,000</span>
-          <span>₹ 2,75,000</span>
-          <span>₹ 5,00,000</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="calc-right">
-      <div style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:#FFA366;">Estimated Monthly Plan</div>
-      <div class="calc-emi-num" id="emiDisplay">₹ 6,250 <span style="font-size:15px; color:#E2E8F0; font-weight:400;">/ mo</span></div>
-      <p style="font-size:12.5px; color:#CBD5E1; margin-bottom:16px;">Illustrative 24-month split; actual EMI &amp; instalment schedules depend on the university or institute.</p>
-      <a href="#contact" class="btn-orange-lg" style="width:100%; justify-content:center; padding:12px;" onclick="trackEvent('cta_click', { item: 'calc_claim_emi' })">Get Exact Fee &amp; EMI Sheet</a>
-    </div>
-  </div>
-</section>
-
-<!-- PARTNER UNIVERSITIES DIRECTORY -->
-<section class="universities-section" id="universities">
-  <div class="section-title-wrap">
-    <span class="section-tag">Accredited Network</span>
-    <h2 class="section-heading">Top Partner Online Universities</h2>
-    <p class="section-desc">UGC-DEB entitled online universities alongside premier executive education institutes.</p>
-    <div style="margin-top: 14px;">
-      <a href="university-comparison.html" style="color:var(--primary-orange); font-weight:700; text-decoration:none; font-size:14px;">
-        📊 View Complete Comparison Matrix →
-      </a>
-    </div>
-  </div>
-
-  <div class="uni-grid">
-    <a href="nmims-online-university.html" class="uni-card" onclick="trackEvent('uni_click', { uni: 'NMIMS' })">
-      <div class="uni-logo-box"><img src="NMIMS.jpg.png" alt="NMIMS" /></div>
-      <div class="uni-name">NMIMS NCDOE</div>
-      <div class="uni-city">Mumbai, Maharashtra</div>
-      <span class="uni-pill">MBA · BBA · B.Com</span>
-    </a>
-    <a href="amity-online-university.html" class="uni-card" onclick="trackEvent('uni_click', { uni: 'Amity' })">
-      <div class="uni-logo-box"><img src="amity.jpg.png" alt="Amity" /></div>
-      <div class="uni-name">Amity Online</div>
-      <div class="uni-city">Noida, Uttar Pradesh</div>
-      <span class="uni-pill">MBA · MCA · BCA</span>
-    </a>
-    <a href="lpu-online-university.html" class="uni-card" onclick="trackEvent('uni_click', { uni: 'LPU' })">
-      <div class="uni-logo-box"><img src="lpu.jpg.png" alt="LPU" /></div>
-      <div class="uni-name">LPU Online</div>
-      <div class="uni-city">Punjab</div>
-      <span class="uni-pill">MBA · MCA · BA</span>
-    </a>
-    <a href="jain-online-university.html" class="uni-card" onclick="trackEvent('uni_click', { uni: 'Jain' })">
-      <div class="uni-logo-box"><img src="jain.jpg.jpg" alt="Jain" /></div>
-      <div class="uni-name">Jain University</div>
-      <div class="uni-city">Bangalore, Karnataka</div>
-      <span class="uni-pill">MBA · BBA · M.Com</span>
-    </a>
-    <a href="symbiosis-online-university.html" class="uni-card" onclick="trackEvent('uni_click', { uni: 'Symbiosis' })">
-      <div class="uni-logo-box"><img src="symbiosis.jpg.png" alt="Symbiosis" /></div>
-      <div class="uni-name">Symbiosis Online</div>
-      <div class="uni-city">Pune, Maharashtra</div>
-      <span class="uni-pill">MBA · M.Com · BA</span>
-    </a>
-    <a href="ignou-online-university.html" class="uni-card" onclick="trackEvent('uni_click', { uni: 'IGNOU' })">
-      <div class="uni-logo-box"><img src="ignou.jpg.png" alt="IGNOU" /></div>
-      <div class="uni-name">IGNOU</div>
-      <div class="uni-city">New Delhi</div>
-      <span class="uni-pill">MBA · MCA · BA</span>
-    </a>
-    <a href="chandigarh-university-online.html" class="uni-card" onclick="trackEvent('uni_click', { uni: 'Chandigarh' })">
-      <div class="uni-logo-box"><img src="cu-logo-png.png" alt="Chandigarh" /></div>
-      <div class="uni-name">Chandigarh University</div>
-      <div class="uni-city">Mohali, Punjab</div>
-      <span class="uni-pill">MBA · BCA · B.Com</span>
-    </a>
-    <a href="muj-online-university.html" class="uni-card" onclick="trackEvent('uni_click', { uni: 'MUJ' })">
-      <div class="uni-logo-box"><img src="muj-logo.png" alt="MUJ" /></div>
-      <div class="uni-name">Manipal University Jaipur</div>
-      <div class="uni-city">Jaipur, Rajasthan</div>
-      <span class="uni-pill">MBA · MCA · BBA</span>
-    </a>
-  </div>
-</section>
-
-<!-- POPULAR ADMISSION GUIDES -->
-<section class="guides-section" id="guides">
-  <div class="section-title-wrap">
-    <span class="section-tag">2026–27 Admission Guides</span>
-    <h2 class="section-heading">Detailed Fee &amp; Eligibility Insights</h2>
-    <p class="section-desc">Breakdowns of eligibility, fee structures, and admission steps across top choices.</p>
-  </div>
-
-  <div class="guides-grid">
-    <a href="amity-online-mba-fees-2026.html" style="text-decoration:none;">
-      <div class="guide-card">
+      <!-- Course 3 -->
+      <div class="tp-card" data-cat="tech">
         <div>
-          <h3>Amity Online MBA Fees 2026</h3>
-          <p>Fee schedules, installment options, and semester structure.</p>
-        </div>
-        <strong>Read Detailed Guide →</strong>
-      </div>
-    </a>
-    <a href="lpu-online-mba-admission-process-2026.html" style="text-decoration:none;">
-      <div class="guide-card">
-        <div>
-          <h3>LPU Online MBA Admission Steps</h3>
-          <p>Document verification, LMS portal onboarding, and test waivers.</p>
-        </div>
-        <strong>Read Detailed Guide →</strong>
-      </div>
-    </a>
-    <a href="jain-online-mba-eligibility-2026.html" style="text-decoration:none;">
-      <div class="guide-card">
-        <div>
-          <h3>Jain Online MBA Eligibility 2026</h3>
-          <p>Graduation criteria, specializations, and direct enrolment rules.</p>
-        </div>
-        <strong>Read Detailed Guide →</strong>
-      </div>
-    </a>
-    <a href="nmims-online-mba-fees-2026.html" style="text-decoration:none;">
-      <div class="guide-card">
-        <div>
-          <h3>NMIMS Online MBA Fees &amp; ROI</h3>
-          <p>Complete breakdown of exam fees, semester plans, and alumni payoff.</p>
-        </div>
-        <strong>Read Detailed Guide →</strong>
-      </div>
-    </a>
-  </div>
-</section>
-
-<!-- HOW IT WORKS -->
-<section class="how-section" id="how">
-  <div class="section-title-wrap">
-    <span class="section-tag">Simple Process</span>
-    <h2 class="section-heading">Guidance Done in 4 Steps</h2>
-    <p class="section-desc">Clear advice whether you need an online degree or an executive certificate/diploma/degree.</p>
-  </div>
-
-  <div class="steps-grid">
-    <div class="step-card">
-      <div class="step-badge-num">1</div>
-      <h3 class="step-title">Share Career &amp; Experience</h3>
-      <p class="step-desc">Tell us your qualification, work experience, target role, and budget.</p>
-    </div>
-    <div class="step-card">
-      <div class="step-badge-num">2</div>
-      <h3 class="step-title">Compare Formats &amp; Tracks</h3>
-      <p class="step-desc">Compare online degrees vs. executive certificates, diplomas, and executive degrees.</p>
-    </div>
-    <div class="step-card">
-      <div class="step-badge-num">3</div>
-      <h3 class="step-title">Eligibility &amp; Fee Clarity</h3>
-      <p class="step-desc">Check work-ex requirements, batch schedules, and instalment options.</p>
-    </div>
-    <div class="step-card">
-      <div class="step-badge-num">4</div>
-      <h3 class="step-title">Apply With Confidence</h3>
-      <p class="step-desc">Get step-by-step application guidance through to enrolment confirmation.</p>
-    </div>
-  </div>
-</section>
-
-<!-- STUDENT STORIES -->
-<section class="stories-section">
-  <div class="section-title-wrap">
-    <span class="section-tag">Real Learners</span>
-    <h2 class="section-heading">Learner Experiences</h2>
-    <p class="section-desc">How students and working professionals pick the right format for their goals.</p>
-  </div>
-
-  <div class="stories-grid">
-    <div class="story-card">
-      <span class="story-pill">Enrolled in 9 Days</span>
-      <div class="story-name">Neha Suri</div>
-      <div class="story-course">MBA · Symbiosis Online (Working in Finance)</div>
-      <p class="story-body">"Conflicting fees on different portals left me confused. The counsellor shared clear fee breakdowns and helped me plan instalments without missing work."</p>
-    </div>
-    <div class="story-card">
-      <span class="story-pill">First-Gen Graduate</span>
-      <div class="story-name">Vikram Kumar</div>
-      <div class="story-course">BBA · Chandigarh University Online</div>
-      <p class="story-body">"My primary concern was whether online degrees hold value for my career path. My counsellor explained UGC-DEB rules clearly and answered every question."</p>
-    </div>
-    <div class="story-card">
-      <span class="story-pill">Career Transition</span>
-      <div class="story-name">Sana Iyer</div>
-      <div class="story-course">MCA · LPU Online (Switched from Non-Tech)</div>
-      <p class="story-body">"Coming from B.Com, I wasn't sure which programs fit my profile. I got a clear shortlist and guidance through the application steps."</p>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT & FREE COUNSELLING FORM -->
-<section class="contact-section" id="contact">
-  <div class="contact-grid">
-    <div class="contact-info-panel">
-      <span class="section-tag">Personalized Support</span>
-      <h2>Let’s Find Your Ideal Program</h2>
-      <p>Fill out the form to connect with an admissions advisor for online degrees or executive certificates, diplomas, and executive degrees.</p>
-
-      <div class="c-detail-item">
-        <div class="c-detail-icon">📞</div>
-        <div>
-          <div class="c-detail-title">Call / WhatsApp Helpline</div>
-          <div class="c-detail-val"><a href="https://wa.me/918595462696" target="_blank" rel="noopener noreferrer">+91 85954 62696</a></div>
-        </div>
-      </div>
-
-      <div class="c-detail-item">
-        <div class="c-detail-icon">✉️</div>
-        <div>
-          <div class="c-detail-title">Direct Email</div>
-          <div class="c-detail-val"><a href="mailto:connect@universeadmissions.com">connect@universeadmissions.com</a></div>
-        </div>
-      </div>
-
-      <div class="c-detail-item">
-        <div class="c-detail-icon">🕐</div>
-        <div>
-          <div class="c-detail-title">Counselling Timings</div>
-          <div class="c-detail-val">Monday – Saturday, 9:00 AM – 9:00 PM IST</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Booking Card -->
-    <div class="form-box">
-      <div class="form-heading">Book Free Counselling Session</div>
-      <div class="form-sub">Get shortlists for online degrees or IIM, IIT, SPJIMR &amp; KJSIM executive tracks.</div>
-
-      <form id="counsellingForm" method="POST" novalidate>
-        <input type="text" name="_gotcha" style="display:none !important" tabindex="-1" autocomplete="off" />
-
-        <div class="form-row">
-          <div class="form-group">
-            <label for="fname">First Name *</label>
-            <input type="text" id="fname" name="first_name" placeholder="E.g. Rahul" autocomplete="given-name" required minlength="2" />
+          <div class="tp-card-top">
+            <span class="tp-inst-badge">PG Degree</span>
+            <span class="tp-dur">2 Years · Online</span>
           </div>
-          <div class="form-group">
-            <label for="lname">Last Name</label>
-            <input type="text" id="lname" name="last_name" placeholder="Sharma" autocomplete="family-name" />
+          <h3 class="tp-title">Online MCA (Cloud &amp; Full Stack)</h3>
+          <div class="tp-partner">Amity · LPU · Manipal Online</div>
+          <div class="tp-meta">
+            <div><span>Specialisations:</span> <strong>Cloud, AI/ML, DevOps</strong></div>
+            <div><span>Eligibility:</span> <strong>BCA / B.Sc / Any Grad</strong></div>
+          </div>
+        </div>
+        <div class="tp-actions">
+          <a href="#counselling" class="tp-btn-primary" onclick="setCourseEnquiry('Online MCA')">Apply Now</a>
+          <a href="#counselling" class="tp-btn-secondary">Eligibility</a>
+        </div>
+      </div>
+
+      <!-- Course 4 -->
+      <div class="tp-card" data-cat="ai">
+        <div>
+          <div class="tp-card-top">
+            <span class="tp-inst-badge">Executive Certificate</span>
+            <span class="tp-dur">6–10 Months</span>
+          </div>
+          <h3 class="tp-title">IIT Executive Certificate in AI &amp; Machine Learning</h3>
+          <div class="tp-partner">Premier IIT Faculty Track</div>
+          <div class="tp-meta">
+            <div><span>Format:</span> <strong>Weekend Live Sessions</strong></div>
+            <div><span>Curriculum:</span> <strong>GenAI, PyTorch, LLMs</strong></div>
+          </div>
+        </div>
+        <div class="tp-actions">
+          <a href="#counselling" class="tp-btn-primary" onclick="setCourseEnquiry('IIT AI & ML Certificate')">Curriculum</a>
+          <a href="#counselling" class="tp-btn-secondary">Fees</a>
+        </div>
+      </div>
+
+      <!-- Course 5 -->
+      <div class="tp-card" data-cat="diploma">
+        <div>
+          <div class="tp-card-top">
+            <span class="tp-inst-badge">Executive PGDM</span>
+            <span class="tp-dur">18 Months</span>
+          </div>
+          <h3 class="tp-title">SPJIMR Post Graduate Executive Management (PGEMP)</h3>
+          <div class="tp-partner">SPJIMR Mumbai</div>
+          <div class="tp-meta">
+            <div><span>Pedagogy:</span> <strong>Modular Campus + Online</strong></div>
+            <div><span>Ideal For:</span> <strong>Mid &amp; Senior Managers</strong></div>
+          </div>
+        </div>
+        <div class="tp-actions">
+          <a href="#counselling" class="tp-btn-primary" onclick="setCourseEnquiry('SPJIMR PGEMP')">Eligibility</a>
+          <a href="#counselling" class="tp-btn-secondary">Fees</a>
+        </div>
+      </div>
+
+      <!-- Course 6 -->
+      <div class="tp-card" data-cat="ai">
+        <div>
+          <div class="tp-card-top">
+            <span class="tp-inst-badge">Certificate</span>
+            <span class="tp-dur">11 Months</span>
+          </div>
+          <h3 class="tp-title">IIM Kozhikode Senior Management Programme (SMP)</h3>
+          <div class="tp-partner">IIM Kozhikode Executive Ed</div>
+          <div class="tp-meta">
+            <div><span>Alumni Status:</span> <strong>Executive Alumni Included</strong></div>
+            <div><span>Pedagogy:</span> <strong>Immersions + Interactive LMS</strong></div>
+          </div>
+        </div>
+        <div class="tp-actions">
+          <a href="#counselling" class="tp-btn-primary" onclick="setCourseEnquiry('IIM Kozhikode SMP')">Check Dates</a>
+          <a href="#counselling" class="tp-btn-secondary">Brochure</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 3: PREMIER INSTITUTES SHOWCASE (IIMs, IITs, SPJIMR) -->
+<section class="section-wrap premier-section" id="premier-institutes">
+  <div class="sec-header">
+    <span class="sec-tag">Executive Pedigree</span>
+    <h2 class="sec-title">Premier Institute Tracks: IIM, IIT &amp; SPJIMR</h2>
+    <p class="sec-desc">Executive certifications, blended diplomas, and management master's degrees with genuine institutional badges.</p>
+  </div>
+
+  <div class="premier-grid">
+    <div class="premier-card">
+      <div>
+        <div class="prem-header">
+          <div class="prem-logo-box">IIM</div>
+          <div>
+            <div class="prem-title">IIM Executive Education</div>
+            <div class="prem-subtitle">Indore · Kozhikode · Lucknow · Raipur</div>
+          </div>
+        </div>
+        <p class="prem-desc">Master of Management Studies (MMS), Senior Management Programmes, and Chief Operations / Finance Officer cohorts with executive alumni status.</p>
+        <div class="prem-pills">
+          <span class="prem-pill">IIM Indore MMS</span>
+          <span class="prem-pill">IIMK SMP</span>
+          <span class="prem-pill">IIML Leadership</span>
+        </div>
+      </div>
+      <a href="#counselling" class="tp-btn-primary" style="display:block; text-align:center;" onclick="setCourseEnquiry('IIM Executive Tracks')">Enquire for Next Batch →</a>
+    </div>
+
+    <div class="premier-card">
+      <div>
+        <div class="prem-header">
+          <div class="prem-logo-box">IIT</div>
+          <div>
+            <div class="prem-title">IIT Executive Certifications</div>
+            <div class="prem-subtitle">Tech, AI, Data Science &amp; FinTech</div>
+          </div>
+        </div>
+        <p class="prem-desc">High-rigour technical executive certifications in Generative AI, Cloud Engineering, Cyber Security, and Digital Supply Chain Management.</p>
+        <div class="prem-pills">
+          <span class="prem-pill">AI &amp; Data Science</span>
+          <span class="prem-pill">FinTech &amp; Blockchain</span>
+          <span class="prem-pill">Tech Leadership</span>
+        </div>
+      </div>
+      <a href="#counselling" class="tp-btn-primary" style="display:block; text-align:center;" onclick="setCourseEnquiry('IIT Technical Certifications')">Enquire for Next Batch →</a>
+    </div>
+
+    <div class="premier-card">
+      <div>
+        <div class="prem-header">
+          <div class="prem-logo-box">SPJ</div>
+          <div>
+            <div class="prem-title">SPJIMR Executive PGDM</div>
+            <div class="prem-subtitle">Top-5 Indian Business School</div>
+          </div>
+        </div>
+        <p class="prem-desc">AACSB-accredited modular management programs for seasoned professionals wishing to transition into CXO and business leadership mandates.</p>
+        <div class="prem-pills">
+          <span class="prem-pill">Blended PGDM</span>
+          <span class="prem-pill">Leadership Series</span>
+          <span class="prem-pill">Campus Modules</span>
+        </div>
+      </div>
+      <a href="#counselling" class="tp-btn-primary" style="display:block; text-align:center;" onclick="setCourseEnquiry('SPJIMR Executive PGDM')">Enquire for Next Batch →</a>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 4: REAL STUDENT SUCCESS STORIES (RUNNING BANNER) -->
+<section class="reviews-section">
+  <div class="sec-header" style="margin-bottom:24px;">
+    <span class="sec-tag">Proven Results &amp; Trust</span>
+    <h2 class="sec-title">Real Student Success Stories</h2>
+    <p class="sec-desc">Verified feedback from learners across online university and executive programs.</p>
+  </div>
+
+  <div class="reviews-wrap">
+    <!-- Feedback 1 -->
+    <div class="rev-card">
+      <div class="rev-top">
+        <div class="rev-user">
+          <div class="rev-avatar">MS</div>
+          <div>
+            <div class="rev-name">Maitree Sharma</div>
+            <div class="rev-role">Finance Professional</div>
+          </div>
+        </div>
+        <span class="rev-badge">LinkedIn Verified</span>
+      </div>
+      <div class="rev-stars">★★★★★</div>
+      <p class="rev-text">"Enrolled in the executive management course. Universe Admissions verified the university UGC-DEB status and handled documentation without hassle."</p>
+    </div>
+
+    <!-- Feedback 2 -->
+    <div class="rev-card">
+      <div class="rev-top">
+        <div class="rev-user">
+          <div class="rev-avatar">MV</div>
+          <div>
+            <div class="rev-name">Mayank Verma</div>
+            <div class="rev-role">Senior Software Engineer</div>
+          </div>
+        </div>
+        <span class="rev-badge">Google Review</span>
+      </div>
+      <div class="rev-stars">★★★★★</div>
+      <p class="rev-text">"Transitioning into Data Analytics was smooth. They helped me compare Amity and Manipal MCA side-by-side with genuine fee breakdowns."</p>
+    </div>
+
+    <!-- Feedback 3 -->
+    <div class="rev-card">
+      <div class="rev-top">
+        <div class="rev-user">
+          <div class="rev-avatar">SD</div>
+          <div>
+            <div class="rev-name">Subham Divyajyoti</div>
+            <div class="rev-role">Business Analytics Lead</div>
+          </div>
+        </div>
+        <span class="rev-badge">LinkedIn Verified</span>
+      </div>
+      <div class="rev-stars">★★★★★</div>
+      <p class="rev-text">"Got clarity on IIM Kozhikode Executive batch eligibility and fees. The counsellor gave zero-pressure, objective advice."</p>
+    </div>
+
+    <!-- Feedback 4 -->
+    <div class="rev-card">
+      <div class="rev-top">
+        <div class="rev-user">
+          <div class="rev-avatar">IP</div>
+          <div>
+            <div class="rev-name">Isha Patel</div>
+            <div class="rev-role">BCA Student · Jaipur</div>
+          </div>
+        </div>
+        <span class="rev-badge">Google Review</span>
+      </div>
+      <div class="rev-stars">★★★★★</div>
+      <p class="rev-text">"Super responsive team. They guided me through 0% interest monthly EMI options for my degree so I didn't have to burden my parents."</p>
+    </div>
+
+    <!-- Duplicate loop for smooth infinite marquee -->
+    <div class="rev-card">
+      <div class="rev-top">
+        <div class="rev-user">
+          <div class="rev-avatar">MS</div>
+          <div>
+            <div class="rev-name">Maitree Sharma</div>
+            <div class="rev-role">Finance Professional</div>
+          </div>
+        </div>
+        <span class="rev-badge">LinkedIn Verified</span>
+      </div>
+      <div class="rev-stars">★★★★★</div>
+      <p class="rev-text">"Enrolled in the executive management course. Universe Admissions verified the university UGC-DEB status and handled documentation without hassle."</p>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 5: LATEST NEWS & EVENTS -->
+<section class="section-wrap news-section" id="news">
+  <div class="sec-header">
+    <span class="sec-tag">Ed-Tech &amp; Admission Radar</span>
+    <h2 class="sec-title">Latest Education News &amp; Events</h2>
+    <p class="sec-desc">Stay informed with updates on entrance exams, UGC notifications, and university admissions.</p>
+  </div>
+
+  <div class="news-grid">
+    <div class="news-card">
+      <div class="news-img-holder">
+        <span class="news-tag">UGC-DEB Notice</span>
+        <div class="news-img-title">UGC DEB 2026–27 Admission Window Extended</div>
+      </div>
+      <div class="news-content">
+        <div>
+          <div class="news-date">December 2026 · 3 min read</div>
+          <p class="news-body">UGC confirms standard guidelines for online degree equivalency and extends direct student registration windows.</p>
+        </div>
+        <a href="online-mba-admission-2026.html" class="news-link">Read Full Update →</a>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <div class="news-img-holder">
+        <span class="news-tag">Top Colleges</span>
+        <div class="news-img-title">Top 10 Online MBA Colleges in India: Complete Comparison</div>
+      </div>
+      <div class="news-content">
+        <div>
+          <div class="news-date">December 2026 · 4 min read</div>
+          <p class="news-body">Reviewing NMIMS, Manipal, Amity, LPU, and Jain across faculty credentials, LMS software, and placement assistance.</p>
+        </div>
+        <a href="university-comparison.html" class="news-link">Compare Colleges →</a>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <div class="news-img-holder">
+        <span class="news-tag">Executive Trends</span>
+        <div class="news-img-title">IIM &amp; IIT Executive Programs: Eligibility &amp; Salary ROI</div>
+      </div>
+      <div class="news-content">
+        <div>
+          <div class="news-date">December 2026 · 5 min read</div>
+          <p class="news-body">A detailed look at who qualifies for blended MMS, PGDM, and certificate courses without CAT or GATE scores.</p>
+        </div>
+        <a href="#premier-institutes" class="news-link">Explore Executive Tracks →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 6: FREE COUNSELLING / LEAD CAPTURE -->
+<section class="section-wrap counselling-section" id="counselling">
+  <div class="counselling-grid">
+    <div>
+      <span class="sec-tag">1-on-1 Mentorship</span>
+      <h2 class="sec-title">Book Your 100% Free Guidance Session</h2>
+      <p class="sec-desc">Get unbiased course shortlists, check eligibility criteria, and verify instalment plans before paying a single rupee.</p>
+      <div style="margin-top:24px; display:flex; flex-direction:column; gap:12px;">
+        <div style="display:flex; align-items:center; gap:10px;">
+          <span style="color:#0D8244; font-size:18px;">✓</span>
+          <span style="font-size:13.5px; font-weight:600;">Direct verification of UGC-DEB university accreditation</span>
+        </div>
+        <div style="display:flex; align-items:center; gap:10px;">
+          <span style="color:#0D8244; font-size:18px;">✓</span>
+          <span style="font-size:13.5px; font-weight:600;">Zero bias: we compare multiple universities &amp; premier institutes</span>
+        </div>
+        <div style="display:flex; align-items:center; gap:10px;">
+          <span style="color:#0D8244; font-size:18px;">✓</span>
+          <span style="font-size:13.5px; font-weight:600;">Free help with document upload &amp; scholarship checks</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="cs-box">
+      <div class="cs-title">Request Admission Callback</div>
+      <div class="cs-sub">Our academic counsellors respond within 15 minutes.</div>
+      <form id="leadForm" method="POST" novalidate>
+        <div class="cs-row">
+          <div class="cs-group">
+            <label>First Name *</label>
+            <input type="text" id="fname" name="first_name" placeholder="E.g. Rohan" required />
+          </div>
+          <div class="cs-group">
+            <label>Last Name</label>
+            <input type="text" id="lname" name="last_name" placeholder="Verma" />
           </div>
         </div>
 
-        <div class="form-group">
-          <label for="phone">Mobile Number *</label>
-          <input type="tel" id="phone" name="phone" placeholder="98765 43210" autocomplete="tel" required pattern="[6-9][0-9]{9}|\+91[\s-]?[6-9][0-9]{9}" title="Enter a valid 10-digit Indian phone number" />
+        <div class="cs-group">
+          <label>Mobile Number *</label>
+          <input type="tel" id="phone" name="phone" placeholder="98765 43210" required pattern="[6-9][0-9]{9}" />
         </div>
 
-        <div class="form-group">
-          <label for="email">Email Address</label>
-          <input type="email" id="email" name="email" placeholder="rahul@example.com" autocomplete="email" />
-        </div>
-
-        <div class="form-group">
-          <label for="course">Program or Executive Track of Interest</label>
-          <select id="course" name="course">
-            <option value="">Select a program or executive track</option>
-            <option value="MBA">Online MBA</option>
-            <option value="MCA">Online MCA</option>
-            <option value="BBA">Online BBA</option>
-            <option value="BCA">Online BCA</option>
-            <option value="EXEC_CERT">Executive Certificate (IIM / IIT / SPJIMR / KJSIM)</option>
-            <option value="EXEC_DIPLOMA_DEGREE">Executive Diploma / PGDM / Executive Degree</option>
-            <option value="OTHER">Other Degrees / Courses</option>
+        <div class="cs-group">
+          <label>Course / Institute Track</label>
+          <select id="courseSelect" name="course">
+            <option value="Online MBA">Online MBA</option>
+            <option value="Online MCA">Online MCA</option>
+            <option value="Online BBA / BCA">Online BBA / BCA</option>
+            <option value="IIM Executive Program">IIM Executive Tracks (MMS / SMP)</option>
+            <option value="IIT Executive Certificate">IIT AI &amp; Tech Certificates</option>
+            <option value="SPJIMR Blended PGDM">SPJIMR Executive PGDM</option>
           </select>
         </div>
 
-        <div class="form-group">
-          <label for="message">Specific Institute, Format, or Question</label>
-          <textarea id="message" name="message" rows="3" placeholder="E.g. Looking for IIM/IIT executive certificates, SPJIMR PGDM, KJSIM executive MBA, or online MBA options..."></textarea>
+        <div class="cs-group">
+          <label>Specific Questions or Budget</label>
+          <textarea id="notes" name="notes" rows="2" placeholder="Looking for semester EMI, syllabus, or batch start dates..."></textarea>
         </div>
 
-        <div id="formError" style="display:none; color:#DC2626; font-size:13px; margin-bottom:12px; font-weight:600;"></div>
-
-        <input type="hidden" name="_subject" value="New Admission Enquiry - White & Orange Theme">
-        <input type="hidden" name="_next" value="thank-you.html">
-        <button type="submit" class="form-submit-btn" id="formSubmitBtn">Get Free Program Shortlist →</button>
-        <p class="form-privacy-note">🔒 Your contact info is strictly confidential. Zero spam guaranteed.</p>
+        <button type="submit" class="cs-btn" id="submitBtn">Get Free Guidance &amp; Shortlist →</button>
+        <div id="formMsg" style="display:none; font-size:12px; margin-top:8px; text-align:center;"></div>
       </form>
     </div>
   </div>
 </section>
 
-<!-- FAQ SECTION -->
-<section class="faq-section" id="faq">
-  <div class="section-title-wrap">
-    <span class="section-tag">Got Questions?</span>
-    <h2 class="section-heading">Frequently Asked Questions</h2>
-    <p class="section-desc">Key facts about online degrees, executive programs, and admissions.</p>
-  </div>
-
-  <div class="faq-container">
-    <div class="faq-item">
-      <div class="faq-question" onclick="toggleFaqItem(this)">
-        What is the difference between an Online Degree and an Executive Certificate/Diploma? <span>+</span>
-      </div>
-      <div class="faq-answer">
-        UGC-DEB approved online degrees (such as Online MBA, MCA, BBA, BCA) are full degree programs. Executive education tracks include executive certificates, executive diplomas/PGDM, and executive degrees designed for working professionals, often requiring prior education or work experience depending on the specific institute and batch.
-      </div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-question" onclick="toggleFaqItem(this)">
-        Can I get guidance for IIM, IIT, SPJIMR, and KJSIM executive programs? <span>+</span>
-      </div>
-      <div class="faq-answer">
-        Yes. You can use the Executive Education section or the form above to request current batch schedules, eligibility rules, and format details for executive certificates, diplomas, and executive degree programs across these institutes.
-      </div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-question" onclick="toggleFaqItem(this)">
-        Is Universe Admissions counselling really 100% free? <span>+</span>
-      </div>
-      <div class="faq-answer">
-        Yes, free with zero hidden charges to students.
-      </div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-question" onclick="toggleFaqItem(this)">
-        How does the monthly EMI / instalment option work? <span>+</span>
-      </div>
-      <div class="faq-answer">
-        Many universities and executive programs offer semester-wise payments or monthly EMI/instalment options. Our team helps you compare payment schedules before you apply.
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
+<!-- FOOTER WITH EXPANDED CATEGORY DEEP-LINKS (LEARNING ROUTES STYLE) -->
 <footer>
   <div class="footer-grid">
-    <div class="footer-brand">
-      <a href="#home" class="footer-logo"><img src="logo.png.png" alt="Universe Admissions" /></a>
-      <p>Universe Admissions helps learners compare UGC-DEB online degrees and executive education programs—certificates, diplomas, and executive degrees—with free counselling.</p>
+    <div>
+      <a href="#home" class="nav-brand"><img src="logo.png.png" alt="Universe Admissions" style="filter:brightness(0) invert(1);" /></a>
+      <p style="font-size:13px; color:#94A3B8; margin-top:14px; line-height:1.65;">
+        Universe Admissions simplifies online university &amp; premier executive program selection across India. 100% free personalized counselling.
+      </p>
     </div>
 
-    <div class="footer-col">
-      <h4>Quick Links</h4>
+    <!-- Column 1: Top Universities -->
+    <div class="f-col">
+      <h4>Top Universities</h4>
       <ul>
-        <li><a href="#executive-ed">IIM · IIT · SPJIMR · KJSIM</a></li>
-        <li><a href="#matcher">Program Matcher</a></li>
-        <li><a href="#programs">Online Degrees</a></li>
-        <li><a href="#calculator">EMI Estimator</a></li>
-        <li><a href="#universities">Universities</a></li>
-        <li><a href="#faq">FAQ</a></li>
+        <li><a href="nmims-online-university.html">NMIMS Online</a></li>
+        <li><a href="amity-online-university.html">Amity Online</a></li>
+        <li><a href="muj-online-university.html">Manipal Online (MUJ)</a></li>
+        <li><a href="jain-online-university.html">Jain University</a></li>
+        <li><a href="chandigarh-university-online.html">Chandigarh University</a></li>
+        <li><a href="lpu-online-university.html">LPU Online</a></li>
       </ul>
     </div>
 
-    <div class="footer-col">
-      <h4>Programs &amp; Tracks</h4>
+    <!-- Column 2: Online UG Programs -->
+    <div class="f-col">
+      <h4>Online UG Programs</h4>
       <ul>
-        <li><a href="#programs">Online MBA &amp; MCA</a></li>
-        <li><a href="#programs">Online BBA &amp; BCA</a></li>
-        <li><a href="#executive-ed">Executive Certificates</a></li>
-        <li><a href="#executive-ed">Executive Diplomas &amp; PGDM</a></li>
-        <li><a href="#executive-ed">Executive Degrees</a></li>
+        <li><a href="#counselling" onclick="setCourseEnquiry('Online BBA')">Online BBA</a></li>
+        <li><a href="#counselling" onclick="setCourseEnquiry('Online BCA')">Online BCA</a></li>
+        <li><a href="#counselling" onclick="setCourseEnquiry('Online B.Com')">Online B.Com</a></li>
+        <li><a href="#counselling" onclick="setCourseEnquiry('Online BA')">Online BA</a></li>
+        <li><a href="#counselling" onclick="setCourseEnquiry('B.Tech for Working Pros')">B.Tech for Working Pros</a></li>
       </ul>
     </div>
 
-    <div class="footer-col">
-      <h4>Contact</h4>
+    <!-- Column 3: Top PG Courses -->
+    <div class="f-col">
+      <h4>Top PG Courses</h4>
       <ul>
-        <li><a href="https://wa.me/918595462696" target="_blank" rel="noopener noreferrer">+91 85954 62696</a></li>
-        <li><a href="mailto:connect@universeadmissions.com">connect@universeadmissions.com</a></li>
-        <li><a href="https://www.linkedin.com/company/universeadmissions/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></li>
-        <li><a href="https://www.instagram.com/universeadmissions/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="online-mba-admission-2026.html">Online MBA</a></li>
+        <li><a href="#counselling" onclick="setCourseEnquiry('Online MCA')">Online MCA</a></li>
+        <li><a href="#counselling" onclick="setCourseEnquiry('Online M.Com')">Online M.Com</a></li>
+        <li><a href="#counselling" onclick="setCourseEnquiry('Online MSc')">Online MSc</a></li>
+        <li><a href="#counselling" onclick="setCourseEnquiry('Distance MBA')">Distance MBA</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4: Executive Courses -->
+    <div class="f-col">
+      <h4>Executive Education</h4>
+      <ul>
+        <li><a href="#premier-institutes">IIM Indore MMS</a></li>
+        <li><a href="#premier-institutes">IIM Kozhikode SMP</a></li>
+        <li><a href="#premier-institutes">IIT AI &amp; ML Certificates</a></li>
+        <li><a href="#premier-institutes">SPJIMR Blended PGDM</a></li>
+        <li><a href="#premier-institutes">Executive MBA</a></li>
       </ul>
     </div>
   </div>
 
   <div class="footer-bottom">
-    <p>© 2026 Universe Admissions. All rights reserved.</p>
-    <p>UGC-DEB Compliant Partner Network</p>
+    <div>© 2026 Universe Admissions. All Rights Reserved.</div>
+    <div>UGC-DEB Accredited Network · ISO Certified Counselling Protocol</div>
   </div>
 </footer>
 
-<!-- FLOATING CTA BUTTONS -->
-<a href="./calculator.html" class="eligibility-float" onclick="trackEvent('eligibility_click', { location: 'floating_pill' })">
-  🎓 Check Eligibility
-</a>
-
-<a href="https://wa.me/918595462696" class="whatsapp-float" target="_blank" rel="noopener noreferrer" title="Chat on WhatsApp" onclick="trackEvent('whatsapp_click', { location: 'floating_button' })">
+<!-- FLOATING CALL-TO-ACTIONS -->
+<a href="./calculator.html" class="fl-eligibility">🎓 Check Eligibility</a>
+<a href="https://wa.me/918595462696" target="_blank" rel="noopener noreferrer" class="fl-whatsapp" title="WhatsApp Chat">
   <svg viewBox="0 0 24 24" width="28" height="28" fill="white">
     <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.001 2C6.478 2 2 6.478 2 12c0 1.85.502 3.664 1.454 5.243L2 22l4.865-1.428A9.953 9.953 0 0 0 12.001 22C17.523 22 22 17.522 22 12S17.523 2 12.001 2zm0 18.29a8.24 8.24 0 0 1-4.207-1.151l-.302-.18-3.121.916.933-3.087-.196-.318A8.253 8.253 0 0 1 3.71 12c0-4.577 3.714-8.29 8.291-8.29 4.576 0 8.29 3.713 8.29 8.29 0 4.577-3.714 8.29-8.29 8.29z"/>
   </svg>
 </a>
 
 <script>
-  function toggleMobileNav() {
-    document.getElementById('navMenu').classList.toggle('open');
-  }
-
-  document.querySelectorAll('#navMenu a').forEach(link => {
-    link.addEventListener('click', () => {
-      document.getElementById('navMenu').classList.remove('open');
-    });
-  });
-
-  function filterPrograms(category, btn) {
-    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  // TimesPro Category Filter
+  function switchCategory(cat, btn) {
+    document.querySelectorAll('.tp-cat-btn').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
 
-    const cards = document.querySelectorAll('.prog-card');
+    const cards = document.querySelectorAll('.tp-card');
     cards.forEach(card => {
-      if (category === 'all' || card.getAttribute('data-cat') === category) {
+      if (cat === 'all' || card.getAttribute('data-cat') === cat) {
         card.style.display = 'flex';
       } else {
         card.style.display = 'none';
@@ -1978,142 +1407,61 @@
     });
   }
 
-  function updateEmiEstimator(val) {
-    const total = parseInt(val, 10);
-    document.getElementById('feeDisplay').textContent = '₹ ' + total.toLocaleString('en-IN');
-    const monthly = Math.round(total / 24);
-    document.getElementById('emiDisplay').innerHTML = '₹ ' + monthly.toLocaleString('en-IN') + ' <span style="font-size:15px; color:#E2E8F0; font-weight:400;">/ mo</span>';
-  }
-
-  const uniDatabase = {
-    MBA: [
-      { name: "NMIMS NCDOE", fee: "Online MBA Track", tag: "NAAC A+ · Online Degree", emi: "Semester & EMI options" },
-      { name: "Manipal University Jaipur", fee: "Online MBA Track", tag: "NAAC A+ · Online Degree", emi: "Semester & EMI options" },
-      { name: "Amity Online", fee: "Online MBA Track", tag: "NAAC A+ · Online Degree", emi: "Semester & EMI options" },
-      { name: "LPU Online", fee: "Online MBA Track", tag: "NAAC A++ · Online Degree", emi: "Semester & EMI options" }
-    ],
-    MCA: [
-      { name: "Amity Online", fee: "Online MCA Track", tag: "Tech & AI Specializations", emi: "Instalment options" },
-      { name: "LPU Online", fee: "Online MCA Track", tag: "Flexible Online Degree", emi: "Instalment options" },
-      { name: "Manipal University Jaipur", fee: "Online MCA Track", tag: "Online Degree Track", emi: "Instalment options" }
-    ],
-    BBA: [
-      { name: "NMIMS NCDOE", fee: "Online BBA Track", tag: "UG Degree · 3 Years", emi: "Semester options" },
-      { name: "Jain University", fee: "Online BBA Track", tag: "UG Degree · 3 Years", emi: "Semester options" },
-      { name: "Chandigarh University", fee: "Online BBA Track", tag: "UG Degree · 3 Years", emi: "Semester options" }
-    ],
-    BCA: [
-      { name: "Amity Online", fee: "Online BCA Track", tag: "UG Degree · 3 Years", emi: "Semester options" },
-      { name: "LPU Online", fee: "Online BCA Track", tag: "UG Degree · 3 Years", emi: "Semester options" }
-    ],
-    EXEC_CERT: [
-      { name: "IIM Executive Certificates", fee: "Certificate Track", tag: "Premier Management", emi: "Batch-specific details" },
-      { name: "IIT Executive Certificates", fee: "Certificate Track", tag: "Tech, AI & Analytics", emi: "Batch-specific details" },
-      { name: "SPJIMR & KJSIM Certificates", fee: "Certificate Track", tag: "Leadership & Finance", emi: "Batch-specific details" }
-    ],
-    EXEC_DEGREE: [
-      { name: "SPJIMR Blended PGDM", fee: "Executive Diploma / PGDM", tag: "Working Professionals", emi: "Instalment options" },
-      { name: "KJSIM Executive MBA", fee: "Working Executive Track", tag: "Flexible Specialisations", emi: "Instalment & EMI options" },
-      { name: "IIM Executive Degrees", fee: "Executive Degree Track", tag: "Senior / Mid Career", emi: "Batch-specific details" }
-    ]
-  };
-
-  function runMatcherTool() {
-    const prog = document.getElementById('matchProgram').value;
-    const goal = document.getElementById('matchGoal').options[document.getElementById('matchGoal').selectedIndex].text;
-    const resultsContainer = document.getElementById('matchResults');
-    const grid = document.getElementById('matchGridContainer');
-    const titleText = document.getElementById('matchTitleText');
-
-    const matches = uniDatabase[prog] || uniDatabase.MBA;
-    titleText.textContent = `Top Matches for ${goal}:`;
-
-    grid.innerHTML = matches.map(item => `
-      <div class="m-result-card">
-        <span class="m-res-badge">${item.tag}</span>
-        <div class="m-res-name">${item.name}</div>
-        <div class="m-res-fee"><strong>${item.fee}</strong> · ${item.emi}</div>
-        <a href="#contact" class="m-res-cta" onclick="prefillCourse('${prog}', '${item.name}')">Apply With This Match →</a>
-      </div>
-    `).join('');
-
-    resultsContainer.classList.add('show');
-    resultsContainer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    trackEvent('matcher_run', { program: prog });
-  }
-
-  function prefillCourse(courseVal, labelName) {
-    const courseSelect = document.getElementById('course');
-    if (courseSelect) {
-      if (courseVal === 'EXEC_CERT') courseSelect.value = 'EXEC_CERT';
-      else if (courseVal === 'EXEC_DEGREE') courseSelect.value = 'EXEC_DIPLOMA_DEGREE';
-      else if (['MBA', 'MCA', 'BBA', 'BCA'].includes(courseVal)) courseSelect.value = courseVal;
-    }
-    const messageBox = document.getElementById('message');
-    if (messageBox) {
-      messageBox.value = `Interested in ${labelName}. Please share eligibility, batch dates, and fee details.`;
+  // Pre-fill enquiry helper
+  function setCourseEnquiry(courseName) {
+    const sel = document.getElementById('courseSelect');
+    if (sel) {
+      let found = false;
+      for (let i = 0; i < sel.options.length; i++) {
+        if (sel.options[i].text.toLowerCase().includes(courseName.toLowerCase())) {
+          sel.selectedIndex = i;
+          found = true;
+          break;
+        }
+      }
+      if (!found) {
+        document.getElementById('notes').value = `Interested in ${courseName}. Please share batch schedule, curriculum, and fees.`;
+      }
     }
   }
 
-  function prefillExec(trackName) {
-    const courseSelect = document.getElementById('course');
-    if (courseSelect) {
-      courseSelect.value = trackName.toLowerCase().includes('certificate') ? 'EXEC_CERT' : 'EXEC_DIPLOMA_DEGREE';
-    }
-    const messageBox = document.getElementById('message');
-    if (messageBox) {
-      messageBox.value = `Interested in ${trackName} (executive certificate / diploma / degree). Please share details.`;
-    }
-  }
-
-  function toggleFaqItem(el) {
-    const answer = el.nextElementSibling;
-    const span = el.querySelector('span');
-    answer.classList.toggle('open');
-    span.textContent = answer.classList.contains('open') ? '−' : '+';
-  }
-
-  document.getElementById('counsellingForm').addEventListener('submit', function(e) {
+  // Form submission handling
+  document.getElementById('leadForm').addEventListener('submit', function(e) {
     e.preventDefault();
-    const form = this;
-    const errorBox = document.getElementById('formError');
-    const submitBtn = document.getElementById('formSubmitBtn');
-    errorBox.style.display = 'none';
+    const btn = document.getElementById('submitBtn');
+    const msg = document.getElementById('formMsg');
+    
+    btn.disabled = true;
+    btn.textContent = 'Submitting Details...';
 
-    if (!form.checkValidity()) {
-      form.reportValidity();
-      return;
-    }
-
-    const data = new FormData(form);
-    const selectedCourse = data.get('course') || 'not_specified';
-    submitBtn.disabled = true;
-    submitBtn.textContent = 'Sending details...';
+    const formData = new FormData(this);
 
     fetch('https://formspree.io/f/mwvyanob', {
       method: 'POST',
-      body: data,
+      body: formData,
       headers: { 'Accept': 'application/json' }
     })
-    .then(response => {
-      if (response.ok) {
+    .then(res => {
+      if (res.ok) {
         trackEvent('generate_lead', {
-          method: 'white_orange_exec_form',
-          course: selectedCourse
+          event_category: 'Lead',
+          event_label: formData.get('course') || 'General'
         });
-        form.reset();
         window.location.href = 'thank-you.html';
       } else {
-        throw new Error('Submission error');
+        throw new Error();
       }
     })
     .catch(() => {
-      errorBox.textContent = "Something went wrong. Please try again, or chat with us on WhatsApp.";
-      errorBox.style.display = 'block';
-      submitBtn.disabled = false;
-      submitBtn.textContent = 'Get Free Program Shortlist →';
+      msg.style.display = 'block';
+      msg.style.color = '#DC2626';
+      msg.textContent = 'Error sending request. Please reach out via WhatsApp directly.';
+      btn.disabled = false;
+      btn.textContent = 'Get Free Guidance & Shortlist →';
     });
   });
 </script>
+
 </body>
 </html>
+Analyzing
