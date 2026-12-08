@@ -27,11 +27,11 @@
   <meta name="robots" content="index, follow">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Universe Admissions — Online Degrees &amp; Premier Executive Education">
-  <meta property="og:description" content="Independent guidance for online degrees and premier executive education from IIMs, IITs, SPJIMR, and UGC-DEB universities.">
-  <meta property="og:url" content="https://universeadmissions.com">
-  <meta property="og:type" content="website">
-  <link rel="canonical" href="https://universeadmissions.com">
+  
+  
+  
+  
+  
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -40,7 +40,7 @@
     "@type": "EducationalOrganization",
     "name": "Universe Admissions",
     "url": "https://universeadmissions.com",
-    "logo": "https://universeadmissions.com/logo.png.png",
+    "logo": "https://universeadmissions.com/logo.png",
     "description": "Free counselling for online degrees and premier executive education programs across India.",
     "telephone": "+91-8595462696",
     "email": "connect@universeadmissions.com"
@@ -63,8 +63,8 @@
       --brand-blue-soft: #EBF4FE;
 
       /* Muted, high-converting warm tangerine */
-      --accent-warm: #E66A1F;
-      --accent-warm-hover: #CF560E;
+      --accent-warm: #B54708;
+      --accent-warm-hover: #923C00;
       --accent-light: #FFF5EE;
       --accent-border: #FFDCC4;
 
@@ -76,9 +76,9 @@
       --border-color: #E2E8F0;
 
       --status-open-bg: #E8F7ED;
-      --status-open-text: #0D8244;
+      --status-open-text: #0B6A37;
       --status-soon-bg: #FFF3E5;
-      --status-soon-text: #D96A00;
+      --status-soon-text: #9A4300;
       --status-trend-bg: #EAF2FD;
       --status-trend-text: #1967D2;
       --status-popular-bg: #F4EBFD;
@@ -143,6 +143,7 @@
       transition: background 0.2s, transform 0.15s;
     }
     .nav-btn:hover { background: var(--accent-warm-hover); transform: translateY(-1px); }
+    .menu-toggle { display: none; }
 
     /* HERO */
     .hero-section {
@@ -324,7 +325,7 @@
       border: 1px solid var(--border-color);
       overflow: hidden;
     }
-    .uni-logo-box img { max-width: 100%; max-height: 100%; object-fit: contain; }
+    .uni-logo-box img { display: block; width: 100%; height: 100%; max-width: 100%; max-height: 100%; object-fit: contain; }
     .uni-logo-box .uni-badge-text {
       font-family: 'Space Grotesk', sans-serif;
       font-size: 13px;
@@ -369,7 +370,7 @@
       position: sticky;
       top: 96px;
     }
-    .tp-sidebar h4 { font-size: 12.5px; font-weight: 800; color: var(--text-muted); text-transform: uppercase; margin-bottom: 12px; padding-left: 8px; }
+    .tp-sidebar h3 { font-size: 12.5px; font-weight: 800; color: var(--text-muted); text-transform: uppercase; margin-bottom: 12px; padding-left: 8px; }
     .tp-cat-list { list-style: none; display: flex; flex-direction: column; gap: 4px; }
     .tp-cat-btn {
       width: 100%;
@@ -494,6 +495,10 @@
       flex-shrink: 0;
       font-family: 'Space Grotesk', sans-serif;
     }
+    .premier-card[href] { color: inherit; text-decoration: none; }
+    .prem-logo-box img { display: block; width: 100%; height: 100%; object-fit: contain; }
+    .institution-title-link { color: inherit; text-decoration: none; }
+    .institution-title-link:hover { color: var(--brand-blue); text-decoration: underline; }
     .prem-title { font-size: 16px; font-weight: 800; color: var(--primary-navy); }
     .prem-subtitle { font-size: 11.5px; color: var(--text-muted); font-weight: 600; }
     .prem-desc { font-size: 13px; color: var(--text-muted); line-height: 1.6; margin-bottom: 14px; }
@@ -688,7 +693,7 @@
       font-family: 'Space Grotesk', sans-serif;
       letter-spacing: -0.3px;
     }
-    .f-col h4 { font-size: 13px; font-weight: 800; color: #FFA366; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 14px; }
+    .f-col h3 { font-size: 13px; font-weight: 800; color: #FFA366; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 14px; }
     .f-col ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
     .f-col ul a { color: #CBD5E1; text-decoration: none; font-size: 13px; transition: color 0.2s; }
     .f-col ul a:hover { color: #FFA366; }
@@ -743,11 +748,52 @@
     }
     @media (max-width: 600px) {
       .top-bar { display: none; }
-      .nav-links { display: none; }
+      nav { position: sticky; }
+      .menu-toggle {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 12px;
+        border: 1px solid var(--border-color);
+        border-radius: 6px;
+        background: #FFFFFF;
+        color: var(--primary-navy);
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 8px 5%;
+        background: #FFFFFF;
+        border-bottom: 1px solid var(--border-color);
+        box-shadow: var(--shadow-hover);
+      }
+      .nav-links.is-open { display: flex; }
+      .nav-links li { flex-shrink: 0; }
+      .nav-links a { display: block; padding: 12px 8px; }
       .footer-grid { grid-template-columns: 1fr; }
       .footer-bottom { flex-direction: column; gap: 8px; text-align: center; }
     }
   </style>
+  <link rel="canonical" href="https://universeadmissions.com/">
+  <meta property="og:title" content="Universe Admissions — Online Degrees &amp; Premier Executive Education (IIM, IIT, SPJIMR)">
+  <meta property="og:description" content="Compare UGC-DEB online degrees and premier executive education from IIMs, IITs, SPJIMR, NMIMS, Amity, Manipal, Jain, and top accredited universities in India.">
+  <meta property="og:url" content="https://universeadmissions.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://universeadmissions.com/logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Universe Admissions — Online Degrees &amp; Premier Executive Education (IIM, IIT, SPJIMR)">
+  <meta name="twitter:description" content="Compare UGC-DEB online degrees and premier executive education from IIMs, IITs, SPJIMR, NMIMS, Amity, Manipal, Jain, and top accredited universities in India.">
+  <meta name="twitter:image" content="https://universeadmissions.com/logo.png">
+  <link rel="stylesheet" href="site.css">
+  <script type="application/ld+json">{"isPartOf":{"url":"https://universeadmissions.com/","name":"Universe Admissions","@type":"WebSite"},"name":"Universe Admissions — Online Degrees \u0026 Premier Executive Education (IIM, IIT, SPJIMR)","@context":"https://schema.org","description":"Compare UGC-DEB online degrees and premier executive education from IIMs, IITs, SPJIMR, NMIMS, Amity, Manipal, Jain, and top accredited universities in India.","@type":"WebPage","url":"https://universeadmissions.com/"}</script>
 </head>
 <body>
 
@@ -765,9 +811,13 @@
 <!-- NAVBAR -->
 <nav>
   <a href="#home" class="nav-brand">
-    <img src="logo.png.png" alt="Universe Admissions" onerror="this.onerror=null; this.src='favicon.ico';" />
+    <img loading="lazy" src="logo.png" alt="Universe Admissions" onerror="this.onerror=null; this.src='favicon.ico';" />
   </a>
-  <ul class="nav-links">
+  <button type="button" class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mainNavLinks">
+    <span class="menu-icon" aria-hidden="true">☰</span>
+    <span class="menu-label">Menu</span>
+  </button>
+  <ul class="nav-links" id="mainNavLinks">
     <li><a href="#universities">Universities</a></li>
     <li><a href="#courses-hub">Course Hub</a></li>
     <li><a href="#premier-institutes">IIMs &amp; IITs</a></li>
@@ -825,7 +875,7 @@
             <div class="f-sub">Connect with academic mentors from home</div>
           </div>
         </a>
-        <a href="university-comparison.html" class="feature-row">
+        <a href="online-mba-university-comparison-2026.html" class="feature-row">
           <div class="f-icon">⚖️</div>
           <div>
             <div class="f-title">Compare Universities Side-by-Side</div>
@@ -856,91 +906,81 @@
     <!-- NMIMS -->
     <a href="nmims-online-university.html" class="uni-showcase-card">
       <span class="status-badge status-open">Admission Open</span>
-      <div class="uni-logo-box"><img src="NMIMS.jpg.png" alt="NMIMS Online" onerror="this.onerror=null; this.parentNode.innerHTML='<div class=\'uni-badge-text\' style=\'background:#990000;\'>NMIMS</div>';" /></div>
+      <div class="uni-logo-box"><img src="nmims.png" alt="NMIMS Online logo" loading="lazy" /></div>
       <div class="uni-card-name">NMIMS NCDOE</div>
       <div class="uni-card-loc">Mumbai · NAAC A+</div>
       <div class="uni-card-btn">View Programs →</div>
     </a>
 
     <!-- Amrita -->
-    <div class="uni-showcase-card">
+    <a href="amrita-online-university.html" class="uni-showcase-card">
       <span class="status-badge status-trending">Trending</span>
       <div class="uni-logo-box">
-        <div class="uni-badge-text" style="background:#8C1D40;">AMRITA</div>
+        <img src="Amrita%20logo.png" alt="Amrita Vishwa Vidyapeetham logo" loading="lazy" />
       </div>
       <div class="uni-card-name">Amrita Online</div>
       <div class="uni-card-loc">Coimbatore · NAAC A++</div>
       <div class="uni-card-btn">View Programs →</div>
-    </div>
+    </a>
 
     <!-- IMT CDL -->
-    <div class="uni-showcase-card">
+    <a href="imt-cdl-online-university.html" class="uni-showcase-card">
       <span class="status-badge status-popular">Popular</span>
-      <div class="uni-logo-box">
-        <div class="uni-badge-text" style="background:#0F2942;">IMT CDL</div>
-      </div>
+      <div class="uni-logo-box"><img src="imt-ghaziabad.jpg" alt="IMT Ghaziabad logo" loading="lazy" /></div>
       <div class="uni-card-name">IMT CDL</div>
       <div class="uni-card-loc">Ghaziabad · Top Distance B-School</div>
       <div class="uni-card-btn">View Programs →</div>
-    </div>
+    </a>
 
     <!-- Manipal Online -->
     <a href="muj-online-university.html" class="uni-showcase-card">
       <span class="status-badge status-open">Admission Open</span>
-      <div class="uni-logo-box"><img src="muj-logo.png" alt="Online Manipal" onerror="this.onerror=null; this.parentNode.innerHTML='<div class=\'uni-badge-text\' style=\'background:#E85A19;\'>MANIPAL</div>';" /></div>
+      <div class="uni-logo-box"><img src="muj-logo.png" alt="Manipal University Jaipur logo" loading="lazy" /></div>
       <div class="uni-card-name">Online Manipal (MUJ)</div>
       <div class="uni-card-loc">Jaipur · NAAC A+</div>
       <div class="uni-card-btn">View Programs →</div>
     </a>
 
     <!-- UPES Online -->
-    <div class="uni-showcase-card">
+    <a href="upes-online-university.html" class="uni-showcase-card">
       <span class="status-badge status-soon">Closing Soon</span>
-      <div class="uni-logo-box">
-        <div class="uni-badge-text" style="background:#D8562B;">UPES</div>
-      </div>
+      <div class="uni-logo-box"><img src="upes.jpg" alt="UPES logo" loading="lazy" /></div>
       <div class="uni-card-name">UPES Online</div>
       <div class="uni-card-loc">Dehradun · NAAC A</div>
       <div class="uni-card-btn">View Programs →</div>
-    </div>
+    </a>
 
     <!-- VIT Online -->
-    <div class="uni-showcase-card">
+    <a href="vit-online-university.html" class="uni-showcase-card">
       <span class="status-badge status-trending">Top Ranked</span>
-      <div class="uni-logo-box">
-        <div class="uni-badge-text" style="background:#0B3C68;">VIT</div>
-      </div>
+      <div class="uni-logo-box"><img src="vit.jpg" alt="Vellore Institute of Technology logo" loading="lazy" /></div>
       <div class="uni-card-name">VIT Online</div>
       <div class="uni-card-loc">Vellore · NAAC A++</div>
       <div class="uni-card-btn">View Programs →</div>
-    </div>
+    </a>
 
     <!-- DY Patil -->
     <a href="dy-patil-online-university.html" class="uni-showcase-card">
       <span class="status-badge status-open">Admission Open</span>
-      <div class="uni-logo-box">
-        <div class="uni-badge-text" style="background:#7A1F26;">DY PATIL</div>
-      </div>
+      <div class="uni-logo-box"><img src="dy-patil.png" alt="Dr. D. Y. Patil University logo" loading="lazy" /></div>
       <div class="uni-card-name">DY Patil University</div>
       <div class="uni-card-loc">Navi Mumbai · NAAC A++</div>
       <div class="uni-card-btn">View Programs →</div>
     </a>
 
     <!-- Shoolini -->
-    <div class="uni-showcase-card">
+    <a href="shoolini-online-university.html" class="uni-showcase-card">
       <span class="status-badge status-popular">Popular</span>
-      <div class="uni-logo-box">
-        <div class="uni-badge-text" style="background:#C4161C;">SHOOLINI</div>
-      </div>
+      <div class="uni-logo-box"><img src="shoolini.jpg" alt="Shoolini University logo" loading="lazy" /></div>
       <div class="uni-card-name">Shoolini University</div>
       <div class="uni-card-loc">Solan · NAAC A+</div>
       <div class="uni-card-btn">View Programs →</div>
-    </div>
+    </a>
 
     <!-- Chandigarh University -->
     <a href="chandigarh-university-online.html" class="uni-showcase-card">
       <span class="status-badge status-open">Admission Open</span>
-      <div class="uni-logo-box"><img src="cu-logo-png.png" alt="Chandigarh University" onerror="this.onerror=null; this.parentNode.innerHTML='<div class=\'uni-badge-text\' style=\'background:#DC2626;\'>CU</div>';" /></div>
+      <div class="uni-logo-box"><img src="cu-logo.png" alt="Chandigarh University logo" loading="lazy" /></div>
       <div class="uni-card-name">Chandigarh University</div>
       <div class="uni-card-loc">Mohali · NAAC A+</div>
       <div class="uni-card-btn">View Programs →</div>
@@ -949,27 +989,25 @@
     <!-- Jain University -->
     <a href="jain-online-university.html" class="uni-showcase-card">
       <span class="status-badge status-trending">Trending</span>
-      <div class="uni-logo-box"><img src="jain.jpg.jpg" alt="Jain University" onerror="this.onerror=null; this.parentNode.innerHTML='<div class=\'uni-badge-text\' style=\'background:#0E3B6C;\'>JAIN</div>';" /></div>
+      <div class="uni-logo-box"><img src="jain.jpg" alt="Jain University logo" loading="lazy" /></div>
       <div class="uni-card-name">Jain University</div>
       <div class="uni-card-loc">Bangalore · NAAC A++</div>
       <div class="uni-card-btn">View Programs →</div>
     </a>
 
     <!-- Uttaranchal University -->
-    <div class="uni-showcase-card">
+    <a href="uttaranchal-university-online.html" class="uni-showcase-card">
       <span class="status-badge status-soon">Closing Soon</span>
-      <div class="uni-logo-box">
-        <div class="uni-badge-text" style="background:#1B4965;">ONLINE UU</div>
-      </div>
+      <div class="uni-logo-box"><img src="uttaranchal-university.jpg" alt="Uttaranchal University logo" loading="lazy" /></div>
       <div class="uni-card-name">Online UU (Uttaranchal)</div>
       <div class="uni-card-loc">Dehradun · NAAC A+</div>
       <div class="uni-card-btn">View Programs →</div>
-    </div>
+    </a>
 
     <!-- Amity Online -->
     <a href="amity-online-university.html" class="uni-showcase-card">
       <span class="status-badge status-open">Admission Open</span>
-      <div class="uni-logo-box"><img src="amity.jpg.png" alt="Amity Online" onerror="this.onerror=null; this.parentNode.innerHTML='<div class=\'uni-badge-text\' style=\'background:#0A2540;\'>AMITY</div>';" /></div>
+      <div class="uni-logo-box"><img src="amity.png" alt="Amity University Online logo" loading="lazy" /></div>
       <div class="uni-card-name">Amity Online</div>
       <div class="uni-card-loc">Noida · NAAC A+</div>
       <div class="uni-card-btn">View Programs →</div>
@@ -988,7 +1026,7 @@
   <div class="timespro-layout">
     <!-- Left Category Navigation -->
     <aside class="tp-sidebar">
-      <h4>Course Categories</h4>
+      <h3>Course Categories</h3>
       <ul class="tp-cat-list">
         <li><button class="tp-cat-btn active" onclick="switchCategory('all', this)">All Programs <span>21</span></button></li>
         <li><button class="tp-cat-btn" onclick="switchCategory('management', this)">Management &amp; MBA <span>6</span></button></li>
@@ -1029,7 +1067,7 @@
             <span class="tp-inst-badge">Executive Master's</span>
             <span class="tp-dur">2 Years · Blended</span>
           </div>
-          <h3 class="tp-title">IIM Indore — Master of Management Studies (MMS)</h3>
+          <h3 class="tp-title"><a class="institution-title-link" href="iim-indore-executive-programs.html">IIM Indore — Master of Management Studies (MMS)</a></h3>
           <div class="tp-partner">IIM Indore (TimesPro Cohort)</div>
           <div class="tp-meta">
             <div><span>Batch Status:</span> <strong>Active Admissions</strong></div>
@@ -1109,7 +1147,7 @@
             <span class="tp-inst-badge">Executive Certificate</span>
             <span class="tp-dur">11 Months</span>
           </div>
-          <h3 class="tp-title">IIM Kozhikode Senior Management Programme (SMP)</h3>
+          <h3 class="tp-title"><a class="institution-title-link" href="iim-kozhikode-executive-programs.html">IIM Kozhikode Senior Management Programme (SMP)</a></h3>
           <div class="tp-partner">IIM Kozhikode Executive Ed</div>
           <div class="tp-meta">
             <div><span>Alumni:</span> <strong>Executive Alumni Included</strong></div>
@@ -1209,7 +1247,7 @@
             <span class="tp-inst-badge">Executive Track</span>
             <span class="tp-dur">12 Months</span>
           </div>
-          <h3 class="tp-title">IIM Lucknow Executive Programme in Sales &amp; Marketing</h3>
+          <h3 class="tp-title"><a class="institution-title-link" href="iim-lucknow-executive-programs.html">IIM Lucknow Executive Programme in Sales &amp; Marketing</a></h3>
           <div class="tp-partner">IIM Lucknow Executive Education</div>
           <div class="tp-meta">
             <div><span>Pedagogy:</span> <strong>Live D2D + Campus Immersion</strong></div>
@@ -1289,7 +1327,7 @@
             <span class="tp-inst-badge">Executive Master's</span>
             <span class="tp-dur">15–18 Months</span>
           </div>
-          <h3 class="tp-title">IIM Raipur Executive MBA for Working Professionals</h3>
+          <h3 class="tp-title"><a class="institution-title-link" href="iim-raipur-executive-programs.html">IIM Raipur Executive MBA for Working Professionals</a></h3>
           <div class="tp-partner">IIM Raipur Executive Education</div>
           <div class="tp-meta">
             <div><span>Alumni:</span> <strong>Full Regular IIM Alumni Status</strong></div>
@@ -1435,24 +1473,71 @@
   </div>
 
   <div class="premier-grid">
-    <div class="premier-card">
+    <a class="premier-card" href="iim-ahmedabad-executive-programs.html">
       <div>
         <div class="prem-header">
-          <div class="prem-logo-box">IIM</div>
-          <div>
-            <div class="prem-title">IIM Executive Education</div>
-            <div class="prem-subtitle">Indore · Kozhikode · Lucknow · Raipur</div>
-          </div>
+          <div class="prem-logo-box"><img src="iim-ahmedabad.jpg" alt="IIM Ahmedabad logo" loading="lazy" /></div>
+          <div><div class="prem-title">IIM Ahmedabad</div><div class="prem-subtitle">Executive &amp; online program enquiries</div></div>
         </div>
-        <p class="prem-desc">Master of Management Studies (MMS), Senior Management Programmes, and Chief Operations / Finance Officer cohorts with executive alumni status.</p>
-        <div class="prem-pills">
-          <span class="prem-pill">IIM Indore MMS</span>
-          <span class="prem-pill">IIMK SMP</span>
-          <span class="prem-pill">IIML Leadership</span>
-        </div>
+        <p class="prem-desc">View the institute-specific program enquiry page and confirm current executive offerings.</p>
       </div>
-      <a href="#counselling" class="tp-btn-primary" style="display:block; text-align:center;" onclick="setCourseEnquiry('IIM Executive Tracks')">Enquire for Next Batch →</a>
-    </div>
+      <span class="tp-btn-primary">View Programs →</span>
+    </a>
+
+    <a class="premier-card" href="iim-indore-executive-programs.html">
+      <div>
+        <div class="prem-header">
+          <div class="prem-logo-box"><img src="iim-indore.png" alt="IIM Indore logo" loading="lazy" /></div>
+          <div><div class="prem-title">IIM Indore</div><div class="prem-subtitle">Master of Management Studies</div></div>
+        </div>
+        <p class="prem-desc">MMS for working professionals. The site currently lists a two-year blended cohort.</p>
+      </div>
+      <span class="tp-btn-primary">View Programs →</span>
+    </a>
+
+    <a class="premier-card" href="iim-kozhikode-executive-programs.html">
+      <div>
+        <div class="prem-header">
+          <div class="prem-logo-box"><img src="iim-kozhikode.png" alt="IIM Kozhikode logo" loading="lazy" /></div>
+          <div><div class="prem-title">IIM Kozhikode</div><div class="prem-subtitle">Senior Management Programme</div></div>
+        </div>
+        <p class="prem-desc">SMP details, delivery format, and current cohort information.</p>
+      </div>
+      <span class="tp-btn-primary">View Programs →</span>
+    </a>
+
+    <a class="premier-card" href="iim-lucknow-executive-programs.html">
+      <div>
+        <div class="prem-header">
+          <div class="prem-logo-box"><img src="iim-lucknow.jpg" alt="IIM Lucknow logo" loading="lazy" /></div>
+          <div><div class="prem-title">IIM Lucknow</div><div class="prem-subtitle">Executive Sales &amp; Marketing</div></div>
+        </div>
+        <p class="prem-desc">Executive programme information and current application details.</p>
+      </div>
+      <span class="tp-btn-primary">View Programs →</span>
+    </a>
+
+    <a class="premier-card" href="iim-raipur-executive-programs.html">
+      <div>
+        <div class="prem-header">
+          <div class="prem-logo-box"><img src="iim-raipur.jpg" alt="IIM Raipur logo" loading="lazy" /></div>
+          <div><div class="prem-title">IIM Raipur</div><div class="prem-subtitle">Executive MBA</div></div>
+        </div>
+        <p class="prem-desc">Executive MBA information for working professionals and current cohorts.</p>
+      </div>
+      <span class="tp-btn-primary">View Programs →</span>
+    </a>
+
+    <a class="premier-card" href="iim-visakhapatnam-executive-programs.html">
+      <div>
+        <div class="prem-header">
+          <div class="prem-logo-box"><img src="iim-visakhapatnam.png" alt="IIM Visakhapatnam logo" loading="lazy" /></div>
+          <div><div class="prem-title">IIM Visakhapatnam</div><div class="prem-subtitle">Executive &amp; online program enquiries</div></div>
+        </div>
+        <p class="prem-desc">View institute-specific enquiries and confirm current executive offerings.</p>
+      </div>
+      <span class="tp-btn-primary">View Programs →</span>
+    </a>
 
     <div class="premier-card">
       <div>
@@ -1616,7 +1701,7 @@
           <div class="news-date">December 2026 · 4 min read</div>
           <p class="news-body">Reviewing NMIMS, Manipal, Amity, LPU, and Jain across faculty credentials, LMS software, and placement assistance.</p>
         </div>
-        <a href="university-comparison.html" class="news-link">Compare Colleges →</a>
+        <a href="online-mba-university-comparison-2026.html" class="news-link">Compare Colleges →</a>
       </div>
     </div>
 
@@ -1709,25 +1794,25 @@
     <div class="cs-box">
       <div class="cs-title">Request Admission Callback</div>
       <div class="cs-sub">Our academic counsellors respond within 15 minutes.</div>
-      <form id="leadForm" method="POST" novalidate>
+      <form id="leadForm" method="POST">
         <div class="cs-row">
           <div class="cs-group">
-            <label>First Name *</label>
-            <input type="text" id="fname" name="first_name" placeholder="E.g. Rohan" required />
+            <label for="fname">First Name *</label>
+            <input type="text" id="fname" name="first_name" placeholder="E.g. Rohan" autocomplete="given-name" required />
           </div>
           <div class="cs-group">
-            <label>Last Name</label>
-            <input type="text" id="lname" name="last_name" placeholder="Verma" />
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" name="last_name" placeholder="Verma" autocomplete="family-name" />
           </div>
         </div>
 
         <div class="cs-group">
-          <label>Mobile Number *</label>
-          <input type="tel" id="phone" name="phone" placeholder="98765 43210" required pattern="[6-9][0-9]{9}" />
+          <label for="phone">Mobile Number *</label>
+          <input type="tel" id="phone" name="phone" placeholder="9876543210" autocomplete="tel" inputmode="tel" required pattern="[6-9][0-9]{9}" />
         </div>
 
         <div class="cs-group">
-          <label>Course / Institute Track</label>
+          <label for="courseSelect">Course / Institute Track</label>
           <select id="courseSelect" name="course">
             <option value="Online MBA">Online MBA</option>
             <option value="Online MCA">Online MCA</option>
@@ -1741,21 +1826,21 @@
         </div>
 
         <div class="cs-group">
-          <label>Specific Questions or Budget</label>
+          <label for="notes">Specific Questions or Budget</label>
           <textarea id="notes" name="notes" rows="2" placeholder="Looking for semester EMI, syllabus, or batch start dates..."></textarea>
         </div>
 
         <button type="submit" class="cs-btn" id="submitBtn">Get Free Guidance &amp; Shortlist →</button>
-        <div id="formMsg" style="display:none; font-size:12px; margin-top:8px; text-align:center;"></div>
+        <div id="formMsg" role="status" aria-live="polite" style="display:none; font-size:12px; margin-top:8px; text-align:center;"></div>
       </form>
     </div>
   </div>
 </section>
 
 <!-- BROCHURE INSTANT MODAL -->
-<div class="modal-overlay" id="brochureModal">
+<div class="modal-overlay" id="brochureModal" role="dialog" aria-modal="true" aria-labelledby="modalCourseTitle" aria-hidden="true">
   <div class="modal-card">
-    <button class="modal-close" onclick="closeBrochureModal()">&times;</button>
+    <button type="button" class="modal-close" aria-label="Close brochure request" onclick="closeBrochureModal()">&times;</button>
     <div style="font-size:11px; font-weight:800; color:var(--brand-blue); text-transform:uppercase; margin-bottom:4px;">Official Syllabus &amp; Fees</div>
     <h3 style="font-size:19px; font-weight:800; color:var(--primary-navy); margin-bottom:6px;" id="modalCourseTitle">Download Program Brochure</h3>
     <p style="font-size:12.5px; color:var(--text-muted); margin-bottom:18px;">Please provide your contact details to receive the comprehensive brochure, fee schedule, and curriculum PDF via WhatsApp / Email.</p>
@@ -1763,19 +1848,19 @@
     <form id="brochureForm" method="POST">
       <input type="hidden" id="modalCourseInput" name="course" value="Brochure Request" />
       <div class="cs-group">
-        <label>Full Name *</label>
-        <input type="text" name="name" placeholder="E.g. Priya Sharma" required />
+        <label for="brochureName">Full Name *</label>
+        <input type="text" id="brochureName" name="name" placeholder="E.g. Priya Sharma" autocomplete="name" required />
       </div>
       <div class="cs-group">
-        <label>WhatsApp / Phone Number *</label>
-        <input type="tel" name="phone" placeholder="98765 43210" required pattern="[6-9][0-9]{9}" />
+        <label for="brochurePhone">WhatsApp / Phone Number *</label>
+        <input type="tel" id="brochurePhone" name="phone" placeholder="9876543210" autocomplete="tel" inputmode="tel" required pattern="[6-9][0-9]{9}" />
       </div>
       <div class="cs-group">
-        <label>Email Address</label>
-        <input type="email" name="email" placeholder="priya@example.com" />
+        <label for="brochureEmail">Email Address</label>
+        <input type="email" id="brochureEmail" name="email" placeholder="priya@example.com" autocomplete="email" />
       </div>
       <button type="submit" class="cs-btn" id="modalSubmitBtn" style="margin-top:6px;">Instant Download &amp; WhatsApp Brochure →</button>
-      <div id="modalMsg" style="display:none; font-size:12px; margin-top:8px; text-align:center;"></div>
+      <div id="modalMsg" role="status" aria-live="polite" style="display:none; font-size:12px; margin-top:8px; text-align:center;"></div>
     </form>
   </div>
 </div>
@@ -1785,7 +1870,7 @@
   <div class="footer-grid">
     <div>
       <a href="#home" class="footer-brand-logo">
-        <img src="logo.png.png" alt="Universe Admissions" onerror="this.onerror=null; this.src='favicon.ico';" />
+        <img loading="lazy" src="logo.png" alt="Universe Admissions" onerror="this.onerror=null; this.src='favicon.ico';" />
         <span>Universe Admissions</span>
       </a>
       <p style="font-size:13px; color:#94A3B8; margin-top:10px; line-height:1.65;">
@@ -1795,7 +1880,7 @@
 
     <!-- Column 1: Top Universities -->
     <div class="f-col">
-      <h4>Top Universities</h4>
+      <h3>Top Universities</h3>
       <ul>
         <li><a href="nmims-online-university.html">NMIMS Online</a></li>
         <li><a href="amity-online-university.html">Amity Online</a></li>
@@ -1808,7 +1893,7 @@
 
     <!-- Column 2: Online UG Programs -->
     <div class="f-col">
-      <h4>Online UG Programs</h4>
+      <h3>Online UG Programs</h3>
       <ul>
         <li><a href="#counselling" onclick="setCourseEnquiry('Online BBA')">Online BBA</a></li>
         <li><a href="#counselling" onclick="setCourseEnquiry('Online BCA')">Online BCA</a></li>
@@ -1820,7 +1905,7 @@
 
     <!-- Column 3: Top PG Courses -->
     <div class="f-col">
-      <h4>Top PG Courses</h4>
+      <h3>Top PG Courses</h3>
       <ul>
         <li><a href="online-mba-admission-2026.html">Online MBA</a></li>
         <li><a href="#counselling" onclick="setCourseEnquiry('Online MCA')">Online MCA</a></li>
@@ -1832,10 +1917,12 @@
 
     <!-- Column 4: Executive Courses -->
     <div class="f-col">
-      <h4>Executive Education</h4>
+      <h3>Executive Education</h3>
       <ul>
-        <li><a href="#premier-institutes">IIM Indore MMS</a></li>
-        <li><a href="#premier-institutes">IIM Kozhikode SMP</a></li>
+        <li><a href="iim-indore-executive-programs.html">IIM Indore MMS</a></li>
+        <li><a href="iim-kozhikode-executive-programs.html">IIM Kozhikode SMP</a></li>
+        <li><a href="iim-lucknow-executive-programs.html">IIM Lucknow Executive Programme</a></li>
+        <li><a href="iim-raipur-executive-programs.html">IIM Raipur Executive MBA</a></li>
         <li><a href="#premier-institutes">IIT AI &amp; ML Certificates</a></li>
         <li><a href="#premier-institutes">SPJIMR Blended PGDM</a></li>
         <li><a href="#premier-institutes">Executive MBA</a></li>
@@ -1851,13 +1938,43 @@
 
 <!-- FLOATING CALL-TO-ACTIONS -->
 <a href="./calculator.html" class="fl-eligibility">🎓 Check Eligibility</a>
-<a href="https://wa.me/918595462696" target="_blank" rel="noopener noreferrer" class="fl-whatsapp" title="WhatsApp Chat">
+<a aria-label="WhatsApp Chat" href="https://wa.me/918595462696" target="_blank" rel="noopener noreferrer" class="fl-whatsapp" title="WhatsApp Chat">
   <svg viewBox="0 0 24 24" width="28" height="28" fill="white">
     <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.001 2C6.478 2 2 6.478 2 12c0 1.85.502 3.664 1.454 5.243L2 22l4.865-1.428A9.953 9.953 0 0 0 12.001 22C17.523 22 22 17.522 22 12S17.523 2 12.001 2zm0 18.29a8.24 8.24 0 0 1-4.207-1.151l-.302-.18-3.121.916.933-3.087-.196-.318A8.253 8.253 0 0 1 3.71 12c0-4.577 3.714-8.29 8.291-8.29 4.576 0 8.29 3.713 8.29 8.29 0 4.577-3.714 8.29-8.29 8.29z"/>
   </svg>
 </a>
 
 <script>
+  const menuToggle = document.querySelector('.menu-toggle');
+  const mainNavLinks = document.getElementById('mainNavLinks');
+  menuToggle.addEventListener('click', function() {
+    const expanded = this.getAttribute('aria-expanded') === 'true';
+    this.setAttribute('aria-expanded', String(!expanded));
+    this.setAttribute('aria-label', expanded ? 'Open navigation menu' : 'Close navigation menu');
+    this.querySelector('.menu-icon').textContent = expanded ? '☰' : '×';
+    this.querySelector('.menu-label').textContent = expanded ? 'Menu' : 'Close';
+    mainNavLinks.classList.toggle('is-open', !expanded);
+  });
+  mainNavLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', function() {
+      mainNavLinks.classList.remove('is-open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Open navigation menu');
+      menuToggle.querySelector('.menu-icon').textContent = '☰';
+      menuToggle.querySelector('.menu-label').textContent = 'Menu';
+    });
+  });
+  document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape' && mainNavLinks.classList.contains('is-open')) {
+      mainNavLinks.classList.remove('is-open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Open navigation menu');
+      menuToggle.querySelector('.menu-icon').textContent = '☰';
+      menuToggle.querySelector('.menu-label').textContent = 'Menu';
+      menuToggle.focus();
+    }
+  });
+
   // TimesPro Category Filter
   function switchCategory(cat, btn) {
     document.querySelectorAll('.tp-cat-btn').forEach(b => b.classList.remove('active'));
@@ -1891,15 +2008,24 @@
     }
   }
 
+  let brochureTrigger = null;
+
   // Brochure Modal Functions
   function openBrochureModal(courseName, institute) {
+    brochureTrigger = document.activeElement;
     document.getElementById('modalCourseTitle').textContent = `Download ${courseName} Brochure`;
     document.getElementById('modalCourseInput').value = `Brochure Request: ${courseName} (${institute})`;
-    document.getElementById('brochureModal').classList.add('open');
+    const modal = document.getElementById('brochureModal');
+    modal.setAttribute('aria-hidden', 'false');
+    modal.classList.add('open');
+    document.getElementById('brochureName').focus();
   }
 
   function closeBrochureModal() {
-    document.getElementById('brochureModal').classList.remove('open');
+    const modal = document.getElementById('brochureModal');
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    if (brochureTrigger) brochureTrigger.focus();
   }
 
   // Close modal when clicking background
@@ -1909,9 +2035,31 @@
     }
   });
 
+  document.addEventListener('keydown', function(e) {
+    const modal = document.getElementById('brochureModal');
+    if (!modal.classList.contains('open')) return;
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      closeBrochureModal();
+      return;
+    }
+    if (e.key !== 'Tab') return;
+    const focusable = modal.querySelectorAll('button:not([disabled]), input:not([type="hidden"]):not([disabled]), select:not([disabled]), textarea:not([disabled]), a[href]');
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  });
+
   // Modal Form Submit
   document.getElementById('brochureForm').addEventListener('submit', function(e) {
     e.preventDefault();
+    if (!this.reportValidity()) return;
     const btn = document.getElementById('modalSubmitBtn');
     const msg = document.getElementById('modalMsg');
     
@@ -1953,6 +2101,7 @@
   // Main Lead Form submission handling
   document.getElementById('leadForm').addEventListener('submit', function(e) {
     e.preventDefault();
+    if (!this.reportValidity()) return;
     const btn = document.getElementById('submitBtn');
     const msg = document.getElementById('formMsg');
     
