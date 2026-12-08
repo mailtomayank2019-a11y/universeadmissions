@@ -8,7 +8,7 @@
         :root { --primary: #0056b3; --success: #28a745; --dark: #333; --light: #f8f9fa; }
         body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--light); color: var(--dark); padding: 20px; line-height: 1.6; }
         .container { max-width: 900px; margin: 0 auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
-        h2 { text-align: center; color: var(--primary); margin-bottom: 25px; }
+        h1 { text-align: center; color: var(--primary); margin-bottom: 25px; font-size: 1.75rem; }
         .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 25px; }
         @media (max-width: 600px) { .form-grid { grid-template-columns: 1fr; } }
         label { font-weight: 600; display: block; margin-bottom: 8px; }
@@ -29,13 +29,28 @@
         .price { font-size: 20px; font-weight: bold; color: var(--success); margin: 10px 0; }
         .form-error-msg { color: #9B2C2C; background: #FDECEC; border: 1px solid #F3B4B4; padding: 10px 14px; border-radius: 6px; font-size: 14px; margin-bottom: 16px; display: none; }
     </style>
+  <meta name="description" content="Compare online university programs, eligibility, fees and admission guidance with Universe Admissions.">
+  <link rel="canonical" href="https://universeadmissions.com/calculator.html">
+  <meta property="og:title" content="Online University Eligibility &amp; Comparison Matrix">
+  <meta property="og:description" content="Compare online university programs, eligibility, fees and admission guidance with Universe Admissions.">
+  <meta property="og:url" content="https://universeadmissions.com/calculator.html">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://universeadmissions.com/logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Online University Eligibility &amp; Comparison Matrix">
+  <meta name="twitter:description" content="Compare online university programs, eligibility, fees and admission guidance with Universe Admissions.">
+  <meta name="twitter:image" content="https://universeadmissions.com/logo.png">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="site.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script type="application/ld+json">{"isPartOf":{"url":"https://universeadmissions.com/","name":"Universe Admissions","@type":"WebSite"},"name":"Online University Eligibility \u0026 Comparison Matrix","@context":"https://schema.org","description":"Compare online university programs, eligibility, fees and admission guidance with Universe Admissions.","@type":"WebPage","url":"https://universeadmissions.com/calculator.html"}</script>
 </head>
 <body>
 
 <div class="container">
-    <h2>UGC-Approved Online University Selector</h2>
+    <h1>UGC-Approved Online University Selector</h1>
 
-    <div id="loadError" class="form-error-msg"></div>
+    <div id="loadError" class="form-error-msg" role="alert" aria-live="assertive"></div>
 
     <div class="form-grid">
         <div>
@@ -47,7 +62,7 @@
         </div>
         <div>
             <label for="percent">Graduation Marks (%)</label>
-            <input type="number" id="percent" placeholder="e.g., 55" min="35" max="100">
+            <input type="number" id="percent" placeholder="e.g., 55" min="35" max="100" required>
         </div>
         <div>
             <label for="workexp">Work Experience (Months)</label>
@@ -58,13 +73,15 @@
         </div>
     </div>
 
-    <div id="leadModal" class="modal">
+    <div id="leadModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="leadModalTitle" aria-hidden="true">
         <div class="modal-content">
-            <h3>Custom Match Report Ready!</h3>
+            <h2 id="leadModalTitle">Custom Match Report Ready!</h2>
             <p>We found matching UGC-DEB approved institutions for your profile. Enter your info to unlock the fee comparison matrix instantly.</p>
             <form id="leadForm" onsubmit="captureLead(event)">
-                <input type="text" id="studentName" placeholder="Your Full Name" required style="margin-bottom: 15px;">
-                <input type="tel" id="studentPhone" placeholder="WhatsApp Number (for report)" required style="margin-bottom: 15px;">
+                <label for="studentName">Your full name</label>
+                <input type="text" id="studentName" name="name" autocomplete="name" required style="margin-bottom: 15px;">
+                <label for="studentPhone">WhatsApp number</label>
+                <input type="tel" id="studentPhone" name="phone" autocomplete="tel" inputmode="tel" placeholder="9876543210" pattern="[6-9][0-9]{9}" title="Enter a valid 10-digit Indian mobile number" required style="margin-bottom: 15px;">
                 <button type="submit">Unlock Report & Compare Fees</button>
             </form>
         </div>
@@ -96,6 +113,8 @@ window.onload = async function() {
 
 function evaluateEligibility() {
     const targetCourse = document.getElementById('course').value;
+    const percentInput = document.getElementById('percent');
+    if (!percentInput.reportValidity()) return;
     const userPercent = parseFloat(document.getElementById('percent').value) || 0;
     const userExp = parseInt(document.getElementById('workexp').value) || 0;
 
@@ -117,11 +136,15 @@ function evaluateEligibility() {
     });
 
     // Fire the Lead Gate
-    document.getElementById('leadModal').style.display = 'flex';
+    const modal = document.getElementById('leadModal');
+    modal.style.display = 'flex';
+    modal.setAttribute('aria-hidden', 'false');
+    document.getElementById('studentName').focus();
 }
 
 function captureLead(event) {
     event.preventDefault();
+    if (!event.currentTarget.reportValidity()) return;
 
     // 1. Gather the details the student typed into your calculator
     const name = document.getElementById('studentName').value;
@@ -140,10 +163,12 @@ function captureLead(event) {
     const yourWhatsAppNumber = "918595462696";
 
     // 4. Automatically open WhatsApp chat on their mobile or computer
-    window.open(`https://api.whatsapp.com/send?phone=${yourWhatsAppNumber}&text=${message}`, '_blank');
+    window.open(`https://api.whatsapp.com/send?phone=${yourWhatsAppNumber}&text=${message}`, '_blank', 'noopener,noreferrer');
 
     // 5. Unblock the screen to let them see the university matrix on your site
-    document.getElementById('leadModal').style.display = 'none';
+    const modal = document.getElementById('leadModal');
+    modal.style.display = 'none';
+    modal.setAttribute('aria-hidden', 'true');
     renderMatrix();
 }
 
@@ -152,7 +177,7 @@ function renderMatrix() {
     container.innerHTML = '';
 
     if (qualifiedMatches.length === 0) {
-        container.innerHTML = `<p>No exact algorithmic matches found for this specific score bracket. Contact our Delhi NCR desk for a manual admission exception review.</p>`;
+        container.innerHTML = `<p>No exact matches were found for this score bracket. <a href="index.html#counselling">Contact our admissions team</a> for a manual eligibility review.</p>`;
     } else {
         qualifiedMatches.forEach(uni => {
             container.innerHTML += `

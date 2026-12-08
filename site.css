@@ -1,0 +1,163 @@
+:root {
+  color-scheme: light;
+  --site-navy: #0a2540;
+  --site-blue: #0056b3;
+  --site-accent: #b54708;
+  --site-text: #1e293b;
+  --site-muted: #526174;
+  --site-border: #cbd5e1;
+  --primary-navy: var(--site-navy);
+  --navy: var(--site-navy);
+  --navy-deep: #051626;
+  --navy-light: #1a365d;
+  --brand-blue: var(--site-blue);
+  --brand-blue-soft: #ebf4fe;
+  --accent-warm: var(--site-accent);
+  --accent-warm-hover: #923c00;
+  --gold: var(--site-accent);
+  --gold-light: #f0c97a;
+  --gold-pale: #fdf5e4;
+  --accent: var(--site-blue);
+  --text-main: var(--site-text);
+  --text: var(--site-text);
+  --text-muted: var(--site-muted);
+  --cream: #f8fafc;
+  --bg-cream: #f8fafc;
+  --border-color: #e2e8f0;
+  --border: #e2e8f0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+body {
+  color: var(--site-text);
+  font-family: "Plus Jakarta Sans", "DM Sans", Arial, sans-serif;
+  line-height: 1.65;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: inherit !important;
+}
+
+img,
+svg,
+video {
+  max-width: 100%;
+}
+
+img {
+  object-fit: contain;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #005fcc;
+  outline-offset: 3px;
+}
+
+input,
+select,
+textarea,
+button {
+  min-height: 44px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+table {
+  max-width: 100%;
+}
+
+@media (max-width: 1100px) and (min-width: 601px) {
+  nav {
+    gap: 12px;
+    padding-right: 3%;
+    padding-left: 3%;
+  }
+
+  .nav-links {
+    flex-wrap: nowrap;
+    gap: 10px;
+  }
+
+  .nav-links li {
+    flex-shrink: 0;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .nav-brand img {
+    height: 40px;
+  }
+
+  .nav-btn {
+    padding: 8px 10px;
+  }
+}
+
+@media (max-width: 720px) {
+  body {
+    overflow-wrap: anywhere;
+  }
+
+  .hero-grid,
+  .counselling-grid,
+  .form-grid,
+  .footer-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .hero-buttons {
+    flex-wrap: wrap;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+.btn-secondary {
+  color: var(--site-navy);
+}
+
+.breadcrumb,
+.guide-card span {
+  color: #755500;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
