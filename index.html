@@ -280,12 +280,6 @@
       max-width: 530px;
     }
     .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 28px; }
-    .hero-quick-prompt { display: inline-flex; align-items: center; gap: 10px; margin: -12px 0 22px; border: 1px solid #DDD6FE; border-radius: 999px; background: #fff; padding: 6px 12px 6px 7px; color: #526174; font-size: 12px; }
-    .hero-quick-prompt button { min-height: 36px; border: 0; border-radius: 999px; background: #F3E8FF; padding: 6px 12px; color: #5B21B6; font-size: 12px; font-weight: 800; cursor: pointer; }
-    .hero-quick-prompt button:hover { background: #DDD6FE; }
-    .ai-feature-row { width: 100%; border: 1px solid var(--border-color); font: inherit; text-align: left; cursor: pointer; }
-    .ai-feature-row .f-title,
-    .ai-feature-row .f-sub { display: block; }
     .btn-main {
       background: var(--accent-warm);
       color: white;
@@ -322,9 +316,6 @@
     }
     .metric-val { font-size: 24px; font-weight: 800; color: var(--primary-navy); font-family: 'Space Grotesk', sans-serif; font-variant-numeric: tabular-nums; }
     .metric-val span { color: var(--accent-warm); }
-    .ai-shortlist-modal .modal-card { max-width: 620px; }
-    .ai-shortlist-prompt { width: 100%; min-height: 150px; margin: 12px 0; border: 1px solid #C4B5FD; border-radius: 8px; padding: 12px; color: #1e293b; resize: vertical; }
-    .ai-shortlist-status { min-height: 1.5em; color: #526174; font-size: 12px; }
     .metric-lbl { font-size: 11.5px; color: var(--text-muted); font-weight: 600; text-transform: uppercase; margin-top: 2px; }
 
     /* RUNNING TOOLS STRIP */
@@ -953,9 +944,6 @@
     }
     @media (max-width: 600px) {
       nav { height: 72px; }
-      .hero-quick-prompt { display: flex; width: 100%; align-items: flex-start; flex-direction: column; border-radius: 12px; padding: 8px; }
-      .hero-quick-prompt > span { width: 100%; }
-      .hero-quick-prompt button { white-space: nowrap; }
       .tools-tabs { grid-template-columns: 1fr 1fr; }
       .tool-tab { min-height: 54px; padding: 8px; font-size: 11px; }
       .tool-form-grid { grid-template-columns: 1fr; }
@@ -1045,11 +1033,11 @@
   </ul>
 </nav>
 
-<section class="scholarship-banner" id="scholarshipAnnouncement" role="region" aria-label="Scholarship and cashback announcement">
-  <p class="scholarship-sr-only">Scholarships &amp; Cashback: Learners achieving 90%+ percentile after admission through us qualify for merit scholarships / cashback rewards — terms &amp; eligibility apply.</p>
+<section class="scholarship-banner" id="scholarshipAnnouncement" role="region" aria-label="Scholarships, rewards and recognition announcement">
+  <p class="scholarship-sr-only">Scholarships, Rewards &amp; Recognition: Learners achieving 90%+ percentile after admission through us qualify for merit scholarships, rewards &amp; recognition — terms &amp; eligibility apply.</p>
   <div class="scholarship-track" aria-hidden="true">
-    <span>Scholarships &amp; Cashback: Learners achieving 90%+ percentile after admission through us qualify for merit scholarships / cashback rewards — terms &amp; eligibility apply.</span>
-    <span>Scholarships &amp; Cashback: Learners achieving 90%+ percentile after admission through us qualify for merit scholarships / cashback rewards — terms &amp; eligibility apply.</span>
+    <span>Scholarships, Rewards &amp; Recognition: Learners achieving 90%+ percentile after admission through us qualify for merit scholarships, rewards &amp; recognition — terms &amp; eligibility apply.</span>
+    <span>Scholarships, Rewards &amp; Recognition: Learners achieving 90%+ percentile after admission through us qualify for merit scholarships, rewards &amp; recognition — terms &amp; eligibility apply.</span>
   </div>
   <button type="button" class="scholarship-pause" id="scholarshipPause" aria-pressed="false">Pause</button>
 </section>
@@ -1064,10 +1052,6 @@
       <div class="hero-actions">
         <a href="#courses-hub" class="btn-main">Browse Courses Hub →</a>
         <a href="#universities" class="btn-secondary">Explore Premier Directory</a>
-      </div>
-      <div class="hero-quick-prompt">
-        <button type="button" class="ai-shortlist-open">✦ Ask Gemini</button>
-        <span>AI-assisted shortlisting for top-notch universities, courses &amp; premier institutions</span>
       </div>
       <div class="hero-metrics">
         <div>
@@ -1120,13 +1104,6 @@
             <div class="f-sub">Explore estimates with editable assumptions</div>
           </div>
         </a>
-        <button type="button" class="feature-row ai-feature-row ai-shortlist-open">
-          <span class="f-icon" aria-hidden="true">✦</span>
-          <span>
-            <span class="f-title">Ask Gemini</span>
-            <span class="f-sub">AI-assisted shortlist for top-notch universities, courses &amp; premier institutions</span>
-          </span>
-        </button>
       </div>
     </div>
   </div>
@@ -2165,20 +2142,6 @@
 </section>
 
 <!-- BROCHURE INSTANT MODAL -->
-<div class="modal-overlay ai-shortlist-modal" id="aiShortlistModal" role="dialog" aria-modal="true" aria-labelledby="aiShortlistTitle" aria-describedby="aiShortlistDescription" aria-hidden="true">
-  <div class="modal-card">
-    <button type="button" class="modal-close" id="closeAiShortlist" aria-label="Close Ask Gemini shortlist helper">&times;</button>
-    <div style="font-size:11px; font-weight:800; color:var(--brand-blue); text-transform:uppercase; margin-bottom:4px;">AI-assisted planning</div>
-    <h3 id="aiShortlistTitle" style="font-size:19px; font-weight:800; color:var(--primary-navy); margin-bottom:6px;">Ask Gemini to help build your shortlist</h3>
-    <p id="aiShortlistDescription" style="font-size:12.5px; color:var(--text-muted);">Copy this guided prompt into Gemini for a comparison of top-notch universities, courses and premier institutions. Confirm current details with official sources.</p>
-    <textarea class="ai-shortlist-prompt" id="aiShortlistPrompt" aria-label="Pre-filled university shortlist prompt" readonly>I’m choosing a university or executive course in India. Help me shortlist top-notch universities, courses and premier institutions based on my goals, budget, work experience, preferred study mode and location. Compare recognition for the specific program and delivery mode, verified fees, eligibility, duration, deadlines, and any scholarship or cashback terms. Separate verified facts from details I should confirm with the official institution.</textarea>
-    <div class="tp-actions">
-      <button type="button" class="tp-btn-primary" id="copyAiShortlistPrompt">Copy prompt</button>
-      <a href="#tools-roi" class="tp-btn-secondary" id="aiCompareLink" data-tool-target="compare">Compare universities</a>
-    </div>
-    <p class="ai-shortlist-status" id="aiShortlistStatus" role="status" aria-live="polite"></p>
-  </div>
-</div>
 <div class="modal-overlay" id="brochureModal" role="dialog" aria-modal="true" aria-labelledby="modalCourseTitle" aria-hidden="true">
   <div class="modal-card">
     <button type="button" class="modal-close" aria-label="Close brochure request" onclick="closeBrochureModal()">&times;</button>
@@ -2500,77 +2463,12 @@
   (() => {
     const announcement = document.getElementById("scholarshipAnnouncement");
     const pauseAnnouncement = document.getElementById("scholarshipPause");
-    const shortlistModal = document.getElementById("aiShortlistModal");
-    const shortlistPrompt = document.getElementById("aiShortlistPrompt");
-    const shortlistStatus = document.getElementById("aiShortlistStatus");
-    const closeShortlist = document.getElementById("closeAiShortlist");
-    const copyPrompt = document.getElementById("copyAiShortlistPrompt");
-    const compareLink = document.getElementById("aiCompareLink");
-    let lastShortlistTrigger = null;
 
     pauseAnnouncement.addEventListener("click", () => {
       const paused = announcement.classList.toggle("is-paused");
       pauseAnnouncement.setAttribute("aria-pressed", String(paused));
       pauseAnnouncement.textContent = paused ? "Resume" : "Pause";
       pauseAnnouncement.setAttribute("aria-label", `${paused ? "Resume" : "Pause"} scholarship announcement`);
-    });
-
-    function openShortlist(event) {
-      lastShortlistTrigger = event.currentTarget;
-      shortlistModal.classList.add("open");
-      shortlistModal.setAttribute("aria-hidden", "false");
-      shortlistStatus.textContent = "";
-      shortlistPrompt.focus();
-      shortlistPrompt.select();
-    }
-
-    function closeShortlistModal() {
-      shortlistModal.classList.remove("open");
-      shortlistModal.setAttribute("aria-hidden", "true");
-      if (lastShortlistTrigger) lastShortlistTrigger.focus();
-    }
-
-    document.querySelectorAll(".ai-shortlist-open").forEach((button) => {
-      button.addEventListener("click", openShortlist);
-    });
-    closeShortlist.addEventListener("click", closeShortlistModal);
-    shortlistModal.addEventListener("click", (event) => {
-      if (event.target === shortlistModal) closeShortlistModal();
-    });
-    document.addEventListener("keydown", (event) => {
-      if (!shortlistModal.classList.contains("open")) return;
-      if (event.key === "Escape") {
-        closeShortlistModal();
-        return;
-      }
-      if (event.key !== "Tab") return;
-      const focusable = Array.from(shortlistModal.querySelectorAll("button, textarea, a[href]"));
-      const first = focusable[0];
-      const last = focusable[focusable.length - 1];
-      if (event.shiftKey && document.activeElement === first) {
-        event.preventDefault();
-        last.focus();
-      } else if (!event.shiftKey && document.activeElement === last) {
-        event.preventDefault();
-        first.focus();
-      }
-    });
-    compareLink.addEventListener("click", closeShortlistModal);
-    copyPrompt.addEventListener("click", async () => {
-      if (!navigator.clipboard || !navigator.clipboard.writeText) {
-        shortlistPrompt.focus();
-        shortlistPrompt.select();
-        shortlistStatus.textContent = "Clipboard access is unavailable. The prompt is selected; copy it with Ctrl+C or Command+C.";
-        return;
-      }
-      try {
-        await navigator.clipboard.writeText(shortlistPrompt.value);
-        shortlistStatus.textContent = "Prompt copied. Paste it into Gemini to start your shortlist.";
-      } catch {
-        shortlistPrompt.focus();
-        shortlistPrompt.select();
-        shortlistStatus.textContent = "Could not access the clipboard. The prompt is selected; copy it with Ctrl+C or Command+C.";
-      }
     });
   })();
 </script>
