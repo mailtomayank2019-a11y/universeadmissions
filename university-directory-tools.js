@@ -7,10 +7,10 @@
   const directoryGrid = document.getElementById("universityDirectoryGrid");
   const directorySearch = document.getElementById("directorySearch");
   const directoryResults = document.getElementById("directoryResults");
-  const directoryFilters = Array.from(document.querySelectorAll("[data-directory-tier]"));
+  const directoryFilters = Array.from(document.querySelectorAll("[data-directory-coverage]"));
   const tabs = Array.from(document.querySelectorAll("[data-tool-tab]"));
   const panels = Array.from(document.querySelectorAll("[data-tool-panel]"));
-  let activeTier = "All";
+  let activeCoverage = "All";
 
   function currency(value) {
     return new Intl.NumberFormat("en-IN", {
@@ -52,18 +52,18 @@
   function renderDirectory() {
     const query = directorySearch.value.trim().toLocaleLowerCase();
     const visibleUniversities = universities.filter((university) => {
-      const matchesTier = activeTier === "All" || university.tier === activeTier;
+      const matchesCoverage = activeCoverage === "All" || university.category === activeCoverage;
       const matchesSearch = `${university.name} ${university.shortName} ${university.approvals.join(" ")}`
         .toLocaleLowerCase()
         .includes(query);
-      return matchesTier && matchesSearch;
+      return matchesCoverage && matchesSearch;
     });
 
     directoryGrid.replaceChildren();
     if (!visibleUniversities.length) {
       const empty = document.createElement("p");
       empty.className = "uni-directory-empty";
-      empty.textContent = "No universities match those filters. Try another tier or search term.";
+      empty.textContent = "No universities match those filters. Try another coverage category or search term.";
       directoryGrid.append(empty);
     }
 
@@ -96,9 +96,9 @@
         logoBox.append(image);
       }
 
-      const tier = document.createElement("span");
-      tier.className = "uni-directory-tier";
-      tier.textContent = university.tier;
+      const coverage = document.createElement("span");
+      coverage.className = "uni-directory-coverage";
+      coverage.textContent = university.category;
 
       const name = document.createElement("span");
       name.className = "uni-card-name";
@@ -121,7 +121,7 @@
       action.className = "uni-card-btn";
       action.textContent = "View Programs →";
 
-      card.append(status, logoBox, tier, name, details, programCount, action);
+      card.append(status, logoBox, coverage, name, details, programCount, action);
       directoryGrid.append(card);
     });
 
@@ -130,7 +130,7 @@
 
   directoryFilters.forEach((filter) => {
     filter.addEventListener("click", () => {
-      activeTier = filter.dataset.directoryTier;
+      activeCoverage = filter.dataset.directoryCoverage;
       directoryFilters.forEach((button) => {
         button.setAttribute("aria-pressed", String(button === filter));
       });
@@ -197,7 +197,7 @@
     const found = university.approvals.some((approval) => approval.startsWith(record));
     approvalResult.dataset.state = found ? "listed" : "missing";
     approvalResult.textContent = found
-      ? `${record} is listed in this directory for ${university.shortName} (${university.mode}, ${university.tier}). Confirm current program and intake details with the official source.`
+      ? `${record} is listed in this directory for ${university.shortName} (${university.mode}, ${university.category}). Confirm current program and intake details with the official source.`
       : `No ${record} entry is recorded here for ${university.shortName}. This is not proof of ineligibility; check the official regulator and university source.`;
   }
   approvalUniversity.addEventListener("change", updateApprovalResult);
@@ -254,7 +254,7 @@
     compareHeadingA.textContent = a.shortName;
     compareHeadingB.textContent = b.shortName;
     const values = [
-      ["Directory tier", a.tier, b.tier],
+      ["Coverage category", a.category, b.category],
       ["Study mode", a.mode, b.mode],
       ["Approvals recorded", a.approvals.join(", ") || "Not recorded", b.approvals.join(", ") || "Not recorded"],
       ["Program count", a.programCount === null ? "Unverified" : `${a.programCount} listed`, b.programCount === null ? "Unverified" : `${b.programCount} listed`],

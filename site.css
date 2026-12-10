@@ -37,8 +37,15 @@ html {
 
 body {
   color: var(--site-text);
-  font-family: "Plus Jakarta Sans", "DM Sans", Arial, sans-serif;
+  font-family: "Plus Jakarta Sans", "DM Sans", Arial, sans-serif !important;
   line-height: 1.65;
+}
+
+.logo img {
+  display: block;
+  width: auto;
+  height: 64px;
+  object-fit: contain;
 }
 
 a {
@@ -55,6 +62,18 @@ h1,
 h2,
 h3,
 h4 {
+  font-family: inherit !important;
+}
+
+.logo-text,
+.stat-num,
+.hero-card-title,
+.step-num,
+.story-avatar,
+.uni-card-more-num,
+.form-title,
+.how-subtitle,
+.btn-form {
   font-family: inherit !important;
 }
 
@@ -121,12 +140,36 @@ table {
   }
 
   .nav-brand img {
-    height: 40px;
+    height: 52px;
   }
 
   .nav-btn {
     padding: 8px 10px;
   }
+}
+
+@media (max-width: 600px) {
+  .logo img {
+    height: 48px;
+  }
+
+  .nav-brand img {
+    height: 48px;
+  }
+}
+
+@media (max-width: 1100px) and (min-width: 601px) {
+  .logo img {
+    height: 52px;
+  }
+}
+
+.metric-val,
+.stat-num,
+.tool-result-value,
+.tp-meta,
+.program-table {
+  font-variant-numeric: tabular-nums;
 }
 
 @media (max-width: 720px) {

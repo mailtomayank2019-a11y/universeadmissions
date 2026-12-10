@@ -12,10 +12,10 @@
   const results = document.getElementById("universityMenuResults");
   const search = document.getElementById("universitySearch");
   const modeFilters = Array.from(menu.querySelectorAll(".university-mode-chip"));
-  const tierFilters = Array.from(menu.querySelectorAll(".university-tier-chip"));
+  const coverageFilters = Array.from(menu.querySelectorAll(".university-coverage-chip"));
   const desktopQuery = window.matchMedia("(min-width: 1101px)");
   let activeMode = "All";
-  let activeTier = "All";
+  let activeCoverage = "All";
   let pointerPressed = false;
   let suppressFocusOpen = false;
   let openedByHover = false;
@@ -24,18 +24,18 @@
     const query = search.value.trim().toLocaleLowerCase();
     const visibleUniversities = universities.filter((university) => {
       const matchesMode = activeMode === "All" || university.mode === activeMode;
-      const matchesTier = activeTier === "All" || university.tier === activeTier;
+      const matchesCoverage = activeCoverage === "All" || university.category === activeCoverage;
       const matchesSearch = `${university.name} ${university.shortName} ${university.approvals.join(" ")}`
         .toLocaleLowerCase()
         .includes(query);
-      return matchesMode && matchesTier && matchesSearch;
+      return matchesMode && matchesCoverage && matchesSearch;
     });
 
     grid.replaceChildren();
     if (visibleUniversities.length === 0) {
       const empty = document.createElement("p");
       empty.className = "university-menu-empty";
-      empty.textContent = "No universities match that search. Try another name or study mode.";
+      empty.textContent = "No directory entries match that search. Try another name or study mode.";
       grid.append(empty);
     } else {
       visibleUniversities.forEach((university) => {
@@ -46,7 +46,7 @@
         const link = document.createElement("a");
         link.className = "university-card-link";
         link.href = university.pageUrl;
-        link.setAttribute("aria-label", `${university.name} — view university programs`);
+        link.setAttribute("aria-label", `${university.name} — view program details`);
 
         const heading = document.createElement("span");
         heading.className = "university-card-heading";
@@ -73,9 +73,9 @@
           ? "Admissions Open"
           : university.admissionStatus || "Check admission status";
 
-        const tier = document.createElement("span");
-        tier.className = "university-tier-badge";
-        tier.textContent = university.tier;
+        const coverage = document.createElement("span");
+        coverage.className = "university-coverage-badge";
+        coverage.textContent = university.category;
 
         const programCount = document.createElement("span");
         programCount.className = "university-program-count";
@@ -83,7 +83,7 @@
           ? `${university.programCount} Programs`
           : "See program details";
 
-        link.append(heading, name, status, tier, programCount);
+        link.append(heading, name, status, coverage, programCount);
 
         const brochure = document.createElement("button");
         brochure.type = "button";
@@ -99,7 +99,7 @@
       });
     }
 
-    results.textContent = `Showing ${visibleUniversities.length} of ${universities.length} universities`;
+    results.textContent = `Showing ${visibleUniversities.length} of ${universities.length} directory options`;
   }
 
   function openMenu() {
@@ -120,7 +120,7 @@
     }
   }
 
-  count.textContent = `${universities.length} listed universities`;
+  count.textContent = `${universities.length} listed options`;
   render();
 
   trigger.addEventListener("click", () => {
@@ -202,10 +202,10 @@
       render();
     });
   });
-  tierFilters.forEach((filter) => {
+  coverageFilters.forEach((filter) => {
     filter.addEventListener("click", () => {
-      activeTier = filter.dataset.tier;
-      tierFilters.forEach((button) => {
+      activeCoverage = filter.dataset.coverage;
+      coverageFilters.forEach((button) => {
         button.setAttribute("aria-pressed", String(button === filter));
       });
       render();

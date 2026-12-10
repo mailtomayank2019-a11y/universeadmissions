@@ -20,8 +20,8 @@
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="apple-touch-icon" href="favicon.ico">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Universe Admissions — Online Degrees &amp; Premier Executive Education (IIM, IIT, SPJIMR)</title>
-  <meta name="description" content="Compare UGC-DEB online degrees and premier executive education from IIMs, IITs, SPJIMR, NMIMS, Amity, Manipal, Jain, and top accredited universities in India.">
+  <title>Universe Admissions — Premium Universities &amp; Premier Institutions</title>
+  <meta name="description" content="Compare top-notch universities, courses and premier institutions in India, including UGC-DEB online degrees and executive education from IIMs, IITs, SPJIMR and leading universities.">
   <meta name="keywords" content="online MBA India, IIM executive education, IIT online certification, SPJIMR PGDM online, online degree admission 2026, UGC DEB universities">
   <meta name="author" content="Universe Admissions">
   <meta name="robots" content="index, follow">
@@ -113,6 +113,21 @@
     .top-bar a { color: #C4B5FD; text-decoration: none; font-weight: 700; margin-left: 6px; }
     .top-pill { background: var(--accent-warm); color: #fff; padding: 2px 8px; border-radius: 4px; font-weight: 700; font-size: 10px; margin-right: 8px; }
 
+    .scholarship-banner { position: relative; overflow: hidden; border-bottom: 1px solid #DDD6FE; background: #F3E8FF; color: #35204e; }
+    .scholarship-track { display: flex; width: max-content; animation: scholarship-scroll 46s linear infinite; }
+    .scholarship-track span { flex: 0 0 auto; padding: 10px 104px 10px 32px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+    .scholarship-banner:hover .scholarship-track,
+    .scholarship-banner:focus-within .scholarship-track,
+    .scholarship-banner.is-paused .scholarship-track { animation-play-state: paused; }
+    .scholarship-pause { position: absolute; top: 50%; right: 12px; z-index: 1; min-height: 32px; transform: translateY(-50%); border: 1px solid #C4B5FD; border-radius: 999px; background: #fff; padding: 4px 10px; color: #4C1D95; font-size: 11px; font-weight: 750; cursor: pointer; }
+    .scholarship-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+    @keyframes scholarship-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    @media (max-width: 600px) {
+      .scholarship-track { animation-duration: 58s; }
+      .scholarship-track span { padding-right: 104px; padding-left: 16px; font-size: 11px; }
+      .scholarship-pause { right: 6px; }
+    }
+
     /* NAVBAR */
     nav {
       position: sticky;
@@ -121,16 +136,16 @@
       background: rgba(255, 255, 255, 0.98);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border-color);
-      height: 76px;
+      height: 88px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       padding: 0 5%;
     }
     .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-    .nav-brand img { height: 48px; width: auto; object-fit: contain; }
-    .nav-links { list-style: none; display: flex; align-items: center; gap: 20px; }
-    .nav-links a { text-decoration: none; font-size: 13.5px; font-weight: 600; color: var(--primary-navy); transition: color 0.2s; }
+    .nav-brand img { display: block; height: 64px; width: auto; max-width: 100%; object-fit: contain; }
+    .nav-links { list-style: none; display: flex; flex-wrap: nowrap; align-items: center; gap: 20px; }
+    .nav-links a { text-decoration: none; font-size: 13.5px; font-weight: 600; color: var(--primary-navy); transition: color 0.2s; white-space: nowrap; }
     .nav-links a:hover { color: var(--accent-warm-hover); text-decoration: underline; text-underline-offset: 3px; }
     .nav-links a.nav-btn:hover { text-decoration: none; }
     .nav-btn {
@@ -150,8 +165,9 @@
       .nav-universities::after { position: absolute; top: 100%; right: 0; left: 0; z-index: 1099; height: 15px; content: ""; }
     }
     @media (min-width: 1101px) and (max-width: 1400px) {
-      .nav-links { gap: 12px; }
-      .nav-links a, .universities-trigger { font-size: 12px; }
+      .nav-links { gap: 8px; }
+      .nav-links a, .universities-trigger { font-size: 11px; }
+      .nav-brand img { height: 56px; }
     }
     .universities-trigger {
       display: inline-flex;
@@ -208,7 +224,7 @@
     .university-status { display: inline-flex; align-items: center; align-self: center; margin: 10px 0 0; border-radius: 999px; background: #eef6ff; padding: 3px 8px; color: #285d91; font-size: 10px; font-weight: 700; line-height: 1.5; }
     .university-status.is-closing { background: #F3E8FF; color: #6D28D9; }
     .university-program-count { display: inline-flex; align-self: center; margin: auto 0 0; border-radius: 999px; background: #f2f6fa; padding: 4px 8px; color: #526174; font-size: 10px; font-weight: 700; }
-    .university-tier-badge { display: inline-flex; align-self: center; margin: 8px 0 0; border: 1px solid #DDD6FE; border-radius: 999px; background: #FBF8FF; padding: 2px 7px; color: #5B21B6; font-size: 9px; font-weight: 750; }
+    .university-coverage-badge { display: inline-flex; align-self: center; margin: 8px 0 0; border: 1px solid #DDD6FE; border-radius: 999px; background: #FBF8FF; padding: 3px 7px; color: #5B21B6; font-size: 9px; font-weight: 750; text-align: center; }
     .university-card-brochure { position: absolute; top: 68px; right: 12px; min-height: 30px; border: 0; border-radius: 6px; background: #F3E8FF; padding: 5px 8px; color: #5B21B6; font-size: 10px; font-weight: 750; cursor: pointer; opacity: 0; transition: opacity 150ms ease; }
     .university-menu-card:hover .university-card-brochure,
     .university-menu-card:focus-within .university-card-brochure { opacity: 1; }
@@ -264,6 +280,12 @@
       max-width: 530px;
     }
     .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 28px; }
+    .hero-quick-prompt { display: inline-flex; align-items: center; gap: 10px; margin: -12px 0 22px; border: 1px solid #DDD6FE; border-radius: 999px; background: #fff; padding: 6px 12px 6px 7px; color: #526174; font-size: 12px; }
+    .hero-quick-prompt button { min-height: 36px; border: 0; border-radius: 999px; background: #F3E8FF; padding: 6px 12px; color: #5B21B6; font-size: 12px; font-weight: 800; cursor: pointer; }
+    .hero-quick-prompt button:hover { background: #DDD6FE; }
+    .ai-feature-row { width: 100%; border: 1px solid var(--border-color); font: inherit; text-align: left; cursor: pointer; }
+    .ai-feature-row .f-title,
+    .ai-feature-row .f-sub { display: block; }
     .btn-main {
       background: var(--accent-warm);
       color: white;
@@ -277,7 +299,7 @@
       gap: 8px;
       transition: all 0.2s;
     }
-    .btn-main:hover { background: var(--accent-warm-hover); transform: translateY(-2px); }
+    .btn-main:hover { background: var(--accent-warm-hover); color: #fff; transform: translateY(-2px); }
     .btn-secondary {
       background: #FFFFFF;
       border: 1.5px solid var(--border-color);
@@ -298,8 +320,11 @@
       padding-top: 20px;
       border-top: 1px solid var(--border-color);
     }
-    .metric-val { font-size: 24px; font-weight: 800; color: var(--primary-navy); font-family: 'Space Grotesk', sans-serif; }
+    .metric-val { font-size: 24px; font-weight: 800; color: var(--primary-navy); font-family: 'Space Grotesk', sans-serif; font-variant-numeric: tabular-nums; }
     .metric-val span { color: var(--accent-warm); }
+    .ai-shortlist-modal .modal-card { max-width: 620px; }
+    .ai-shortlist-prompt { width: 100%; min-height: 150px; margin: 12px 0; border: 1px solid #C4B5FD; border-radius: 8px; padding: 12px; color: #1e293b; resize: vertical; }
+    .ai-shortlist-status { min-height: 1.5em; color: #526174; font-size: 12px; }
     .metric-lbl { font-size: 11.5px; color: var(--text-muted); font-weight: 600; text-transform: uppercase; margin-top: 2px; }
 
     /* RUNNING TOOLS STRIP */
@@ -397,7 +422,7 @@
     .status-soon { background: var(--status-soon-bg); color: var(--status-soon-text); }
     .status-trending { background: var(--status-trend-bg); color: var(--status-trend-text); }
     .status-popular { background: var(--status-popular-bg); color: var(--status-popular-text); }
-    .uni-directory-tier { display: inline-flex; align-self: center; margin: 0 auto 8px; border: 1px solid #DDD6FE; border-radius: 999px; background: #F3E8FF; padding: 3px 8px; color: #5B21B6; font-size: 10px; font-weight: 750; }
+    .uni-directory-coverage { display: inline-flex; align-self: center; margin: 0 auto 8px; border: 1px solid #DDD6FE; border-radius: 999px; background: #F3E8FF; padding: 3px 8px; color: #5B21B6; font-size: 10px; font-weight: 750; text-align: center; }
 
     /* Custom Distinct Logo Badges */
     .uni-logo-box {
@@ -871,7 +896,8 @@
     @media (max-width: 1100px) {
       .top-bar { display: none; }
       nav { position: sticky; }
-      .nav-brand img { height: 38px; }
+      nav { height: 76px; }
+      .nav-brand img { height: 48px; }
       .menu-toggle {
         display: inline-flex;
         align-items: center;
@@ -926,6 +952,10 @@
       .university-menu-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
     @media (max-width: 600px) {
+      nav { height: 72px; }
+      .hero-quick-prompt { display: flex; width: 100%; align-items: flex-start; flex-direction: column; border-radius: 12px; padding: 8px; }
+      .hero-quick-prompt > span { width: 100%; }
+      .hero-quick-prompt button { white-space: nowrap; }
       .tools-tabs { grid-template-columns: 1fr 1fr; }
       .tool-tab { min-height: 54px; padding: 8px; font-size: 11px; }
       .tool-form-grid { grid-template-columns: 1fr; }
@@ -934,17 +964,17 @@
     }
   </style>
   <link rel="canonical" href="https://universeadmissions.com/">
-  <meta property="og:title" content="Universe Admissions — Online Degrees &amp; Premier Executive Education (IIM, IIT, SPJIMR)">
-  <meta property="og:description" content="Compare UGC-DEB online degrees and premier executive education from IIMs, IITs, SPJIMR, NMIMS, Amity, Manipal, Jain, and top accredited universities in India.">
+  <meta property="og:title" content="Universe Admissions — Premium Universities &amp; Premier Institutions">
+  <meta property="og:description" content="Compare top-notch universities, courses and premier institutions in India, including UGC-DEB online degrees and executive education from IIMs, IITs, SPJIMR and leading universities.">
   <meta property="og:url" content="https://universeadmissions.com/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://universeadmissions.com/logo.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Universe Admissions — Online Degrees &amp; Premier Executive Education (IIM, IIT, SPJIMR)">
-  <meta name="twitter:description" content="Compare UGC-DEB online degrees and premier executive education from IIMs, IITs, SPJIMR, NMIMS, Amity, Manipal, Jain, and top accredited universities in India.">
+  <meta name="twitter:title" content="Universe Admissions — Premium Universities &amp; Premier Institutions">
+  <meta name="twitter:description" content="Compare top-notch universities, courses and premier institutions in India, including UGC-DEB online degrees and executive education from IIMs, IITs, SPJIMR and leading universities.">
   <meta name="twitter:image" content="https://universeadmissions.com/logo.png">
   <link rel="stylesheet" href="site.css">
-  <script type="application/ld+json">{"isPartOf":{"url":"https://universeadmissions.com/","name":"Universe Admissions","@type":"WebSite"},"name":"Universe Admissions — Online Degrees \u0026 Premier Executive Education (IIM, IIT, SPJIMR)","@context":"https://schema.org","description":"Compare UGC-DEB online degrees and premier executive education from IIMs, IITs, SPJIMR, NMIMS, Amity, Manipal, Jain, and top accredited universities in India.","@type":"WebPage","url":"https://universeadmissions.com/"}</script>
+  <script type="application/ld+json">{"isPartOf":{"url":"https://universeadmissions.com/","name":"Universe Admissions","@type":"WebSite"},"name":"Universe Admissions — Premium Universities \u0026 Premier Institutions","@context":"https://schema.org","description":"Compare top-notch universities, courses and premier institutions in India, including UGC-DEB online degrees and executive education from IIMs, IITs, SPJIMR and leading universities.","@type":"WebPage","url":"https://universeadmissions.com/"}</script>
 </head>
 <body>
 
@@ -990,11 +1020,10 @@
             <button type="button" class="university-filter-chip university-mode-chip" data-mode="Executive" aria-pressed="false">Executive / IIM-IIT</button>
             <button type="button" class="university-filter-chip university-mode-chip" data-mode="ODL" aria-pressed="false">ODL</button>
           </div>
-          <div class="university-filter-chips" role="group" aria-label="Filter universities by directory tier">
-            <button type="button" class="university-filter-chip university-tier-chip" data-tier="All" aria-pressed="true">All Tiers</button>
-            <button type="button" class="university-filter-chip university-tier-chip" data-tier="Tier 1" aria-pressed="false">Tier 1</button>
-            <button type="button" class="university-filter-chip university-tier-chip" data-tier="Tier 2" aria-pressed="false">Tier 2</button>
-            <button type="button" class="university-filter-chip university-tier-chip" data-tier="Tier 3" aria-pressed="false">Tier 3</button>
+          <div class="university-filter-chips" role="group" aria-label="Filter universities by coverage">
+            <button type="button" class="university-filter-chip university-coverage-chip" data-coverage="All" aria-pressed="true">All Coverage</button>
+            <button type="button" class="university-filter-chip university-coverage-chip" data-coverage="Premium Universities" aria-pressed="false">Premium Universities</button>
+            <button type="button" class="university-filter-chip university-coverage-chip" data-coverage="Premier Institutions" aria-pressed="false">Premier Institutions</button>
           </div>
         </div>
         <div class="university-menu-grid" id="universityMenuGrid" aria-label="Partner universities"></div>
@@ -1016,21 +1045,34 @@
   </ul>
 </nav>
 
+<section class="scholarship-banner" id="scholarshipAnnouncement" role="region" aria-label="Scholarship and cashback announcement">
+  <p class="scholarship-sr-only">Scholarships &amp; Cashback: Learners achieving 90%+ percentile after admission through us qualify for merit scholarships / cashback rewards — terms &amp; eligibility apply.</p>
+  <div class="scholarship-track" aria-hidden="true">
+    <span>Scholarships &amp; Cashback: Learners achieving 90%+ percentile after admission through us qualify for merit scholarships / cashback rewards — terms &amp; eligibility apply.</span>
+    <span>Scholarships &amp; Cashback: Learners achieving 90%+ percentile after admission through us qualify for merit scholarships / cashback rewards — terms &amp; eligibility apply.</span>
+  </div>
+  <button type="button" class="scholarship-pause" id="scholarshipPause" aria-pressed="false">Pause</button>
+</section>
+
 <!-- HERO SECTION -->
 <section class="hero-section" id="home">
   <div class="hero-container">
     <div>
       <div class="hero-badge">UGC-DEB Online &amp; ODL · IIM / IIT Executive Tracks</div>
       <h1 class="hero-title">Compare Universities &amp; <span>Premier Executive</span> Courses.</h1>
-      <p class="hero-desc">Independent, unbiased counselling across leading Tier 1, Tier 2 and Tier 3 university options, plus executive certificates and diplomas from IIMs, IITs and SPJIMR. Check recognition at the program and delivery-mode level.</p>
+      <p class="hero-desc">Get independent, unbiased guidance on top-notch universities and courses, alongside premier institutions such as IIMs, IITs and SPJIMR. Compare options and verify recognition at the specific program and delivery-mode level.</p>
       <div class="hero-actions">
         <a href="#courses-hub" class="btn-main">Browse Courses Hub →</a>
-        <a href="#universities" class="btn-secondary">Explore Tier 1–3 Directory</a>
+        <a href="#universities" class="btn-secondary">Explore Premier Directory</a>
+      </div>
+      <div class="hero-quick-prompt">
+        <button type="button" class="ai-shortlist-open">✦ Ask Gemini</button>
+        <span>AI-assisted shortlisting for top-notch universities, courses &amp; premier institutions</span>
       </div>
       <div class="hero-metrics">
         <div>
-          <div class="metric-val">Tier 1–3</div>
-          <div class="metric-lbl">University Coverage</div>
+          <div class="metric-val">Premier</div>
+          <div class="metric-lbl">Premier Coverage</div>
         </div>
         <div>
           <div class="metric-val">100<span>%</span></div>
@@ -1068,7 +1110,7 @@
           <div class="f-icon">⚖️</div>
           <div>
             <div class="f-title">Side-by-Side Comparison</div>
-            <div class="f-sub">Compare listed tiers, modes, approvals and known data</div>
+            <div class="f-sub">Compare coverage, study modes, approvals and known data</div>
           </div>
         </a>
         <a href="#tools-roi" class="feature-row" data-tool-target="roi">
@@ -1078,6 +1120,13 @@
             <div class="f-sub">Explore estimates with editable assumptions</div>
           </div>
         </a>
+        <button type="button" class="feature-row ai-feature-row ai-shortlist-open">
+          <span class="f-icon" aria-hidden="true">✦</span>
+          <span>
+            <span class="f-title">Ask Gemini</span>
+            <span class="f-sub">AI-assisted shortlist for top-notch universities, courses &amp; premier institutions</span>
+          </span>
+        </button>
       </div>
     </div>
   </div>
@@ -1087,16 +1136,15 @@
 <section class="section-wrap" id="universities">
   <div class="sec-header">
     <span class="sec-tag">Accredited Network</span>
-    <h2 class="sec-title">Tier 1, Tier 2 &amp; Tier 3 Universities</h2>
-    <p class="sec-desc">Explore leading private/deemed, state and regional options alongside premier executive programs. Directory tiers are editorial groupings, not official rankings; verify recognition for the specific program, mode and intake.</p>
+    <h2 class="sec-title">Premium Universities &amp; Premier Institutions</h2>
+    <p class="sec-desc">Explore top-notch universities and courses alongside premier executive programs. Compare the available details, then verify recognition for the specific program, mode and intake.</p>
   </div>
 
   <div class="uni-directory-controls">
-    <div class="uni-directory-filters" role="group" aria-label="Filter directory by tier">
-      <button type="button" class="uni-directory-filter" data-directory-tier="All" aria-pressed="true">All Tiers</button>
-      <button type="button" class="uni-directory-filter" data-directory-tier="Tier 1" aria-pressed="false">Tier 1</button>
-      <button type="button" class="uni-directory-filter" data-directory-tier="Tier 2" aria-pressed="false">Tier 2</button>
-      <button type="button" class="uni-directory-filter" data-directory-tier="Tier 3" aria-pressed="false">Tier 3</button>
+    <div class="uni-directory-filters" role="group" aria-label="Filter directory by coverage category">
+      <button type="button" class="uni-directory-filter" data-directory-coverage="All" aria-pressed="true">All Coverage</button>
+      <button type="button" class="uni-directory-filter" data-directory-coverage="Premium Universities" aria-pressed="false">Premium Universities</button>
+      <button type="button" class="uni-directory-filter" data-directory-coverage="Premier Institutions" aria-pressed="false">Premier Institutions</button>
     </div>
     <label class="uni-directory-search">
       <input id="directorySearch" type="search" placeholder="Search the university directory" aria-label="Search the university directory" />
@@ -1124,11 +1172,11 @@
       <div class="uni-card-btn">View Programs →</div>
     </a>
 
-    <!-- IMT CDL -->
-    <a href="imt-cdl-online-university.html" class="uni-showcase-card">
+    <!-- IMT Ghaziabad -->
+    <a href="imt-ghaziabad-online-university.html" class="uni-showcase-card">
       <span class="status-badge status-popular">Popular</span>
       <div class="uni-logo-box"><img src="imt-ghaziabad.jpg" alt="IMT Ghaziabad logo" loading="lazy" /></div>
-      <div class="uni-card-name">IMT CDL</div>
+      <div class="uni-card-name">IMT Ghaziabad</div>
       <div class="uni-card-loc">Ghaziabad · Top Distance B-School</div>
       <div class="uni-card-btn">View Programs →</div>
     </a>
@@ -1686,16 +1734,16 @@
             <span class="tp-inst-badge">Distance / Online</span>
             <span class="tp-dur">2 Years · Distance</span>
           </div>
-          <h3 class="tp-title">IMT CDL Post Graduate Diploma in Management (PGDM)</h3>
-          <div class="tp-partner">IMT Centre for Distance Learning</div>
+          <h3 class="tp-title">IMT Ghaziabad Post Graduate Diploma in Management (PGDM)</h3>
+          <div class="tp-partner">IMT Ghaziabad</div>
           <div class="tp-meta">
             <div><span>Ranking:</span> <strong>#1 Distance B-School North India</strong></div>
             <div><span>Specialisations:</span> <strong>Finance, Marketing, HR, Ops</strong></div>
           </div>
         </div>
         <div class="tp-actions">
-          <a href="#counselling" class="tp-btn-primary" onclick="setCourseEnquiry('IMT CDL PGDM')">Apply Now</a>
-          <button class="tp-btn-secondary" onclick="openBrochureModal('IMT CDL PGDM', 'IMT Ghaziabad CDL')">Brochure</button>
+          <a href="#counselling" class="tp-btn-primary" onclick="setCourseEnquiry('IMT Ghaziabad PGDM')">Apply Now</a>
+          <button class="tp-btn-secondary" onclick="openBrochureModal('IMT Ghaziabad PGDM', 'IMT Ghaziabad')">Brochure</button>
         </div>
       </div>
 
@@ -1821,7 +1869,7 @@
     <div class="premier-card" id="iit-executive-certifications">
       <div>
         <div class="prem-header">
-          <div class="prem-logo-box"><img src="iit.png" alt="IIT executive certifications logo" loading="lazy" onerror="this.remove()" /></div>
+          <div class="prem-logo-box"><img src="IIT%20logo.png" alt="IIT logo" loading="lazy" onerror="this.remove()" /></div>
           <div>
             <div class="prem-title">IIT Executive Certifications</div>
             <div class="prem-subtitle">Tech, AI, Data Science &amp; FinTech</div>
@@ -1840,7 +1888,7 @@
     <div class="premier-card" id="spjimr-executive-pgdm">
       <div>
         <div class="prem-header">
-          <div class="prem-logo-box"><img src="spjimr.png" alt="SPJIMR executive PGDM logo" loading="lazy" onerror="this.remove()" /></div>
+          <div class="prem-logo-box"><img src="SPJIMR%20logo.png" alt="SPJIMR logo" loading="lazy" onerror="this.remove()" /></div>
           <div>
             <div class="prem-title">SPJIMR Executive PGDM</div>
             <div class="prem-subtitle">Top-5 Indian Business School</div>
@@ -2099,7 +2147,7 @@
             <option value="IIM Executive Program">IIM Executive Tracks (MMS / SMP)</option>
             <option value="IIT Executive Certificate">IIT AI &amp; Tech Certificates</option>
             <option value="SPJIMR Blended PGDM">SPJIMR Executive PGDM</option>
-            <option value="IMT CDL PGDM">IMT CDL PGDM</option>
+            <option value="IMT Ghaziabad PGDM">IMT Ghaziabad PGDM</option>
             <option value="B.Tech for Working Professionals">B.Tech for Working Professionals</option>
           </select>
         </div>
@@ -2117,6 +2165,20 @@
 </section>
 
 <!-- BROCHURE INSTANT MODAL -->
+<div class="modal-overlay ai-shortlist-modal" id="aiShortlistModal" role="dialog" aria-modal="true" aria-labelledby="aiShortlistTitle" aria-describedby="aiShortlistDescription" aria-hidden="true">
+  <div class="modal-card">
+    <button type="button" class="modal-close" id="closeAiShortlist" aria-label="Close Ask Gemini shortlist helper">&times;</button>
+    <div style="font-size:11px; font-weight:800; color:var(--brand-blue); text-transform:uppercase; margin-bottom:4px;">AI-assisted planning</div>
+    <h3 id="aiShortlistTitle" style="font-size:19px; font-weight:800; color:var(--primary-navy); margin-bottom:6px;">Ask Gemini to help build your shortlist</h3>
+    <p id="aiShortlistDescription" style="font-size:12.5px; color:var(--text-muted);">Copy this guided prompt into Gemini for a comparison of top-notch universities, courses and premier institutions. Confirm current details with official sources.</p>
+    <textarea class="ai-shortlist-prompt" id="aiShortlistPrompt" aria-label="Pre-filled university shortlist prompt" readonly>I’m choosing a university or executive course in India. Help me shortlist top-notch universities, courses and premier institutions based on my goals, budget, work experience, preferred study mode and location. Compare recognition for the specific program and delivery mode, verified fees, eligibility, duration, deadlines, and any scholarship or cashback terms. Separate verified facts from details I should confirm with the official institution.</textarea>
+    <div class="tp-actions">
+      <button type="button" class="tp-btn-primary" id="copyAiShortlistPrompt">Copy prompt</button>
+      <a href="#tools-roi" class="tp-btn-secondary" id="aiCompareLink" data-tool-target="compare">Compare universities</a>
+    </div>
+    <p class="ai-shortlist-status" id="aiShortlistStatus" role="status" aria-live="polite"></p>
+  </div>
+</div>
 <div class="modal-overlay" id="brochureModal" role="dialog" aria-modal="true" aria-labelledby="modalCourseTitle" aria-hidden="true">
   <div class="modal-card">
     <button type="button" class="modal-close" aria-label="Close brochure request" onclick="closeBrochureModal()">&times;</button>
@@ -2434,6 +2496,84 @@
 <script src="universities.js"></script>
 <script src="university-mega-menu.js"></script>
 <script src="university-directory-tools.js"></script>
+<script>
+  (() => {
+    const announcement = document.getElementById("scholarshipAnnouncement");
+    const pauseAnnouncement = document.getElementById("scholarshipPause");
+    const shortlistModal = document.getElementById("aiShortlistModal");
+    const shortlistPrompt = document.getElementById("aiShortlistPrompt");
+    const shortlistStatus = document.getElementById("aiShortlistStatus");
+    const closeShortlist = document.getElementById("closeAiShortlist");
+    const copyPrompt = document.getElementById("copyAiShortlistPrompt");
+    const compareLink = document.getElementById("aiCompareLink");
+    let lastShortlistTrigger = null;
+
+    pauseAnnouncement.addEventListener("click", () => {
+      const paused = announcement.classList.toggle("is-paused");
+      pauseAnnouncement.setAttribute("aria-pressed", String(paused));
+      pauseAnnouncement.textContent = paused ? "Resume" : "Pause";
+      pauseAnnouncement.setAttribute("aria-label", `${paused ? "Resume" : "Pause"} scholarship announcement`);
+    });
+
+    function openShortlist(event) {
+      lastShortlistTrigger = event.currentTarget;
+      shortlistModal.classList.add("open");
+      shortlistModal.setAttribute("aria-hidden", "false");
+      shortlistStatus.textContent = "";
+      shortlistPrompt.focus();
+      shortlistPrompt.select();
+    }
+
+    function closeShortlistModal() {
+      shortlistModal.classList.remove("open");
+      shortlistModal.setAttribute("aria-hidden", "true");
+      if (lastShortlistTrigger) lastShortlistTrigger.focus();
+    }
+
+    document.querySelectorAll(".ai-shortlist-open").forEach((button) => {
+      button.addEventListener("click", openShortlist);
+    });
+    closeShortlist.addEventListener("click", closeShortlistModal);
+    shortlistModal.addEventListener("click", (event) => {
+      if (event.target === shortlistModal) closeShortlistModal();
+    });
+    document.addEventListener("keydown", (event) => {
+      if (!shortlistModal.classList.contains("open")) return;
+      if (event.key === "Escape") {
+        closeShortlistModal();
+        return;
+      }
+      if (event.key !== "Tab") return;
+      const focusable = Array.from(shortlistModal.querySelectorAll("button, textarea, a[href]"));
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    });
+    compareLink.addEventListener("click", closeShortlistModal);
+    copyPrompt.addEventListener("click", async () => {
+      if (!navigator.clipboard || !navigator.clipboard.writeText) {
+        shortlistPrompt.focus();
+        shortlistPrompt.select();
+        shortlistStatus.textContent = "Clipboard access is unavailable. The prompt is selected; copy it with Ctrl+C or Command+C.";
+        return;
+      }
+      try {
+        await navigator.clipboard.writeText(shortlistPrompt.value);
+        shortlistStatus.textContent = "Prompt copied. Paste it into Gemini to start your shortlist.";
+      } catch {
+        shortlistPrompt.focus();
+        shortlistPrompt.select();
+        shortlistStatus.textContent = "Could not access the clipboard. The prompt is selected; copy it with Ctrl+C or Command+C.";
+      }
+    });
+  })();
+</script>
 </body>
 </html>
 Processed and analyzed in code
