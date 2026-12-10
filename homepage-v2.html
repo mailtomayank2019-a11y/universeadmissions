@@ -80,7 +80,7 @@
       "name": "Which universities do you work with?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Universe Admissions works with 50+ UGC-DEB approved universities including NMIMS Global, Amity Online, Manipal University, LPU Online, Symbiosis, Jain University, IGNOU, Chandigarh University and more."
+        "text": "Universe Admissions helps learners compare Tier 1, Tier 2 and Tier 3 university options and premier executive programs. Recognition varies by program and mode; confirm current details with official sources."
       }
     },
     {
@@ -106,10 +106,10 @@
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   :root {
-    --navy: #1a6b3a; --navy-deep: #1a5c32; --gold: #D4A84B;
-    --gold-light: #F0C97A; --gold-pale: #FDF5E4; --cream: #FAF8F4;
+    --navy: #0a2540; --navy-deep: #051626; --gold: #7c3aed;
+    --gold-light: #c4b5fd; --gold-pale: #f3e8ff; --cream: #f8fafc;
     --white: #FFFFFF; --text: #1C2B3A; --text-muted: #5A6A7A;
-    --border: #E4DDD2; --accent: #1A6B5A;
+    --border: #ddd6fe; --accent: #5b21b6;
   }
   html { scroll-behavior: smooth; }
   body { font-family: 'DM Sans', sans-serif; color: var(--text); background: var(--cream); overflow-x: hidden; }
@@ -126,24 +126,24 @@
   .logo-text { font-family: 'Playfair Display', serif; font-size: 18px; color: var(--navy); letter-spacing: 0.3px; }
   .logo-text span { color: var(--gold); }
   nav ul { list-style: none; display: flex; gap: 32px; }
-  nav ul a { text-decoration: none; color: #1a5c32; font-size: 14px; font-weight: 400; letter-spacing: 0.5px; transition: color 0.2s; }
+  nav ul a { text-decoration: none; color: #0a2540; font-size: 14px; font-weight: 400; letter-spacing: 0.5px; transition: color 0.2s; }
   nav ul a:hover { color: var(--navy); }
   .nav-cta { background: var(--gold); color: var(--navy-deep) !important; padding: 8px 20px; border-radius: 4px; font-weight: 600 !important; font-size: 13px !important; transition: background 0.2s !important; }
   .nav-cta:hover { background: var(--gold-light) !important; color: var(--navy-deep) !important; }
 
   /* HERO */
   .hero { min-height: 100vh; background: var(--navy-deep); display: flex; align-items: center; padding: 116px 5% 60px; position: relative; overflow: hidden; }
-  .hero::before { content: ''; position: absolute; top: -100px; right: -100px; width: 600px; height: 600px; border-radius: 50%; border: 1px solid rgba(212,168,75,0.08); pointer-events: none; }
-  .hero::after { content: ''; position: absolute; top: 50px; right: 50px; width: 320px; height: 320px; border-radius: 50%; border: 1px solid rgba(212,168,75,0.12); pointer-events: none; }
+  .hero::before { content: ''; position: absolute; top: -100px; right: -100px; width: 600px; height: 600px; border-radius: 50%; border: 1px solid rgba(124,58,237,0.08); pointer-events: none; }
+  .hero::after { content: ''; position: absolute; top: 50px; right: 50px; width: 320px; height: 320px; border-radius: 50%; border: 1px solid rgba(124,58,237,0.12); pointer-events: none; }
   .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; max-width: 1200px; margin: 0 auto; width: 100%; }
-  .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(212,168,75,0.12); border: 1px solid rgba(212,168,75,0.3); border-radius: 30px; padding: 6px 16px; font-size: 12px; color: var(--gold-light); letter-spacing: 1px; text-transform: uppercase; font-weight: 500; margin-bottom: 28px; }
+  .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(124,58,237,0.12); border: 1px solid rgba(124,58,237,0.3); border-radius: 30px; padding: 6px 16px; font-size: 12px; color: var(--gold-light); letter-spacing: 1px; text-transform: uppercase; font-weight: 500; margin-bottom: 28px; }
   .hero-badge::before { content: '★'; font-size: 10px; }
   h1 { font-family: 'Playfair Display', serif; font-size: clamp(38px,5vw,62px); color: #ffffff; line-height: 1.15; margin-bottom: 24px; font-weight: 700; }
   h1 em { color: #ffffff; font-style: normal; }
   .hero-sub { font-size: 17px; color: rgba(255,255,255,0.62); line-height: 1.75; margin-bottom: 36px; font-weight: 300; max-width: 480px; }
   .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
-  .btn-primary { background: var(--gold); color: var(--navy-deep); padding: 16px 32px; border-radius: 4px; font-size: 15px; font-weight: 700; text-decoration: none; display: inline-block; transition: background 0.2s, transform 0.15s, box-shadow 0.2s; letter-spacing: 0.2px; box-shadow: 0 4px 18px rgba(212,168,75,0.35); }
-  .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(212,168,75,0.5); }
+  .btn-primary { background: var(--gold); color: var(--navy-deep); padding: 16px 32px; border-radius: 4px; font-size: 15px; font-weight: 700; text-decoration: none; display: inline-block; transition: background 0.2s, transform 0.15s, box-shadow 0.2s; letter-spacing: 0.2px; box-shadow: 0 4px 18px rgba(124,58,237,0.35); }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(124,58,237,0.5); }
   .btn-outline { border: 1px solid rgba(255,255,255,0.25); color: rgba(255,255,255,0.85); padding: 14px 28px; border-radius: 4px; font-size: 15px; font-weight: 400; text-decoration: none; display: inline-block; transition: border-color 0.2s, color 0.2s; }
   .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
   .hero-stats { display: flex; gap: 32px; margin-top: 48px; padding-top: 40px; border-top: 1px solid rgba(255,255,255,0.08); }
@@ -151,7 +151,7 @@
   .stat-label { font-size: 12px; color: rgba(255,255,255,0.45); margin-top: 4px; letter-spacing: 0.5px; text-transform: uppercase; }
 
   /* Hero card */
-  .hero-card { background: rgba(255,255,255,0.05); border: 1px solid rgba(212,168,75,0.2); border-radius: 16px; padding: 32px; backdrop-filter: blur(8px); position: relative; }
+  .hero-card { background: rgba(255,255,255,0.05); border: 1px solid rgba(124,58,237,0.2); border-radius: 16px; padding: 32px; backdrop-filter: blur(8px); position: relative; }
   .hero-card-title { font-family: 'Playfair Display', serif; color: var(--gold-light); font-size: 17px; margin-bottom: 24px; font-weight: 600; }
   .uni-list { list-style: none; display: flex; flex-direction: column; gap: 14px; }
   .uni-scroll-viewport { max-height: 268px; overflow-y: hidden; position: relative; -webkit-mask-image: linear-gradient(to bottom, transparent, black 12px, black calc(100% - 12px), transparent); mask-image: linear-gradient(to bottom, transparent, black 12px, black calc(100% - 12px), transparent); }
@@ -166,8 +166,8 @@
   .floating-pill { position: absolute; top: -16px; right: -16px; background: var(--accent); color: white; font-size: 13px; font-weight: 500; padding: 10px 18px; border-radius: 30px; box-shadow: 0 8px 32px rgba(26,107,90,0.4); }
 
   /* Eligibility CTA pill (floating, bottom-left, above WhatsApp) */
-  .eligibility-float { position: fixed; bottom: 28px; left: 28px; z-index: 200; background: var(--gold); color: var(--navy-deep); font-weight: 700; font-size: 14px; padding: 12px 22px; border-radius: 30px; text-decoration: none; box-shadow: 0 6px 20px rgba(212,168,75,0.45); transition: transform 0.2s, box-shadow 0.2s; }
-  .eligibility-float:hover { transform: translateY(-2px); box-shadow: 0 8px 26px rgba(212,168,75,0.6); }
+  .eligibility-float { position: fixed; bottom: 28px; left: 28px; z-index: 200; background: var(--gold); color: var(--navy-deep); font-weight: 700; font-size: 14px; padding: 12px 22px; border-radius: 30px; text-decoration: none; box-shadow: 0 6px 20px rgba(124,58,237,0.45); transition: transform 0.2s, box-shadow 0.2s; }
+  .eligibility-float:hover { transform: translateY(-2px); box-shadow: 0 8px 26px rgba(124,58,237,0.6); }
   @media (max-width: 600px) { .eligibility-float { left: 16px; bottom: 16px; padding: 10px 16px; font-size: 13px; } }
 
   /* SECTIONS */
@@ -202,14 +202,14 @@
   .universities { background: var(--white); }
   .uni-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); gap: 20px; max-width: 1100px; }
   .uni-card { display: block; text-decoration: none; color: inherit; cursor: pointer; border: 1px solid var(--border); border-radius: 12px; padding: 28px 20px; text-align: center; transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s; background: var(--white); }
-  .uni-card:hover { border-color: var(--gold); box-shadow: 0 8px 30px rgba(212,168,75,0.12); transform: translateY(-3px); }
+  .uni-card:hover { border-color: var(--gold); box-shadow: 0 8px 30px rgba(124,58,237,0.12); transform: translateY(-3px); }
   .uni-card-link { margin-top: 10px; font-size: 12px; font-weight: 600; color: var(--gold); }
   .uni-card-logo { width: 90px; height: 68px; margin: 0 auto 16px; display: flex; align-items: center; justify-content: center; background: var(--cream); border-radius: 10px; padding: 8px; overflow: hidden; }
   .uni-card-logo img { max-width: 100%; max-height: 100%; object-fit: contain; transition: transform 0.25s ease; }
   .uni-card:hover .uni-card-logo img { transform: scale(1.08); }
   .uni-card-name { font-size: 15px; font-weight: 600; color: var(--navy); margin-bottom: 6px; }
   .uni-card-type { font-size: 12px; color: var(--text-muted); margin-bottom: 12px; }
-  .uni-card-tag { display: inline-block; background: rgba(212,168,75,0.12); color: #8B6914; font-size: 11px; padding: 4px 12px; border-radius: 20px; font-weight: 500; }
+  .uni-card-tag { display: inline-block; background: rgba(124,58,237,0.12); color: #5B21B6; font-size: 11px; padding: 4px 12px; border-radius: 20px; font-weight: 500; }
 
   /* WHY US */
   .why { background: var(--navy-deep); }
@@ -218,8 +218,8 @@
   .why .section-sub { color: rgba(255,255,255,0.5); }
   .why-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; max-width: 1100px; }
   .why-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 14px; padding: 32px 28px; transition: background 0.2s, border-color 0.2s, transform 0.2s; }
-  .why-card:hover { background: rgba(255,255,255,0.07); border-color: rgba(212,168,75,0.25); transform: translateY(-4px); }
-  .why-icon { width: 48px; height: 48px; background: rgba(212,168,75,0.12); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: 20px; }
+  .why-card:hover { background: rgba(255,255,255,0.07); border-color: rgba(124,58,237,0.25); transform: translateY(-4px); }
+  .why-icon { width: 48px; height: 48px; background: rgba(124,58,237,0.12); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: 20px; }
   .why-title { font-size: 17px; font-weight: 600; color: var(--white); margin-bottom: 10px; }
   .why-desc { font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.7; }
 
@@ -249,7 +249,7 @@
 
   /* CTA */
   .cta-section { background: var(--navy); text-align: center; padding: 90px 5%; position: relative; overflow: hidden; }
-  .cta-section::before { content: ''; position: absolute; top: -80px; left: 50%; transform: translateX(-50%); width: 500px; height: 500px; border-radius: 50%; border: 1px solid rgba(212,168,75,0.1); pointer-events: none; }
+  .cta-section::before { content: ''; position: absolute; top: -80px; left: 50%; transform: translateX(-50%); width: 500px; height: 500px; border-radius: 50%; border: 1px solid rgba(124,58,237,0.1); pointer-events: none; }
   .cta-section h2 { color: var(--white); max-width: 600px; margin: 0 auto 16px; }
   .cta-section .section-label { color: var(--gold); }
   .cta-section p { color: rgba(255,255,255,0.55); font-size: 17px; font-weight: 300; margin-bottom: 36px; line-height: 1.65; }
@@ -288,7 +288,7 @@
   .social-icon { display: inline-flex; align-items: center; vertical-align: middle; }
   
   /* FOOTER */
-  footer { background: var(--navy-deep); padding: 60px 5% 30px; border-top: 1px solid rgba(212,168,75,0.1); }
+  footer { background: var(--navy-deep); padding: 60px 5% 30px; border-top: 1px solid rgba(124,58,237,0.1); }
   .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 48px; max-width: 1200px; }
   .footer-brand p { color: rgba(255,255,255,0.45); font-size: 14px; line-height: 1.7; margin-top: 14px; font-weight: 300; }
   .footer-logo img { height: 52px; width: auto; object-fit: contain; }
@@ -298,7 +298,7 @@
   .footer-col ul a:hover { color: var(--gold); }
   .footer-social { display: flex; gap: 12px; margin-top: 18px; }
   .footer-social a { width: 36px; height: 36px; border-radius: 8px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; font-size: 16px; text-decoration: none; transition: background 0.2s, border-color 0.2s; }
-  .footer-social a:hover { background: rgba(212,168,75,0.15); border-color: var(--gold); }
+  .footer-social a:hover { background: rgba(124,58,237,0.15); border-color: var(--gold); }
   .footer-bottom { border-top: 1px solid rgba(255,255,255,0.07); padding-top: 24px; display: flex; justify-content: space-between; align-items: center; max-width: 1200px; }
   .footer-bottom p { font-size: 13px; color: rgba(255,255,255,0.25); }
 
@@ -346,7 +346,7 @@
 .blog-section .section-title {
   font-size: 32px;
   font-weight: 800;
-  color: #1a6b3a;
+  color: #7c3aed;
   margin-bottom: 10px;
 }
 .blog-section .section-sub {
@@ -373,7 +373,7 @@
 .blog-tag {
   display: inline-block;
   background: #e8f0fe;
-  color: #1a6b3a;
+  color: #7c3aed;
   font-size: 11px;
   font-weight: 700;
   padding: 4px 10px;
@@ -385,7 +385,7 @@
 .blog-title {
   font-size: 17px;
   font-weight: 700;
-  color: #1a6b3a;
+  color: #7c3aed;
   margin-bottom: 10px;
   line-height: 1.4;
 }
@@ -401,7 +401,7 @@
   margin-bottom: 15px;
 }
 .blog-link {
-  color: #1a6b3a;
+  color: #7c3aed;
   font-size: 14px;
   font-weight: 600;
   text-decoration: none;
@@ -413,7 +413,7 @@
   margin-top: 40px;
 }
 .btn-blog {
-  background: #1a6b3a;
+  background: #7c3aed;
   color: white;
   padding: 14px 30px;
   border-radius: 8px;
@@ -422,7 +422,7 @@
   font-size: 15px;
 }
 .btn-blog:hover {
-  background: #1a6b3a;
+  background: #7c3aed;
 }
  /* ABOUT SECTION */
 .how-subsection { max-width: 1100px; margin: 70px auto 0; padding-top: 56px; border-top: 1px solid var(--border); }
@@ -470,7 +470,7 @@
 .about-value h3 {
   font-size: 15px;
   font-weight: 700;
-  color: #1a6b3a;
+  color: #7c3aed;
   margin-bottom: 2px;
 }
 .about-value p {
@@ -480,7 +480,7 @@
 }
 .btn-about {
   display: inline-block;
-  background: #1a6b3a;
+  background: #7c3aed;
   color: white;
   padding: 14px 28px;
   border-radius: 8px;
@@ -508,7 +508,7 @@
 .about-stat h3 {
   font-size: 32px;
   font-weight: 800;
-  color: #1a6b3a;
+  color: #7c3aed;
   margin-bottom: 6px;
 }
 .about-stat p {
@@ -571,7 +571,7 @@
 .faq-question span {
   font-size: 20px;
   font-weight: 400;
-  color: #1a6b3a;
+  color: #7c3aed;
 }
 .faq-answer {
   display: none;
@@ -635,7 +635,7 @@
         <a href="#universities" class="btn-outline">Explore Universities</a>
       </div>
       <div class="hero-stats">
-        <div class="stat-item"><div class="stat-num">50+</div><div class="stat-label">Universities</div></div>
+        <div class="stat-item"><div class="stat-num">1–3</div><div class="stat-label">University tiers</div></div>
         <div class="stat-item"><div class="stat-num">10K+</div><div class="stat-label">Students Enrolled</div></div>
         <div class="stat-item"><div class="stat-num">100%</div><div class="stat-label">UGC Approved</div></div>
       </div>
@@ -695,7 +695,7 @@
 
 <section style="padding:90px 5%;">
   <div style="max-width:1200px; margin:auto;">
-<h2 style="text-align:center; color:#1a6b3a; margin-bottom:15px;">
+<h2 style="text-align:center; color:#7c3aed; margin-bottom:15px;">
   Popular Admission Guides
 </h2>
 
@@ -707,7 +707,7 @@
 
   <a href="amity-online-mba-fees-2026.html" style="text-decoration:none;">
     <div class="guide-card" style="background:white;padding:25px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,0.08);height:170px;">
-      <h3 style="color:#1a6b3a;">Amity Online MBA Fees 2026</h3>
+      <h3 style="color:#7c3aed;">Amity Online MBA Fees 2026</h3>
       <p style="color:#666;">Eligibility, fees, duration and admission process.</p>
       <strong style="color:#755500;">Read Guide →</strong>
     </div>
@@ -715,7 +715,7 @@
 
   <a href="lpu-online-mba-admission-process-2026.html" style="text-decoration:none;">
     <div class="guide-card" style="background:white;padding:25px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,0.08);height:170px;">
-      <h3 style="color:#1a6b3a;">LPU Online MBA Admission Process 2026</h3>
+      <h3 style="color:#7c3aed;">LPU Online MBA Admission Process 2026</h3>
       <p style="color:#666;">Admission steps, eligibility and course details.</p>
       <strong style="color:#755500;">Read Guide →</strong>
     </div>
@@ -723,28 +723,28 @@
 
   <a href="jain-online-mba-eligibility-2026.html" style="text-decoration:none;">
     <div class="guide-card" style="background:white;padding:25px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,0.08);height:170px;">
-      <h3 style="color:#1a6b3a;">Jain Online MBA Eligibility 2026</h3>
+      <h3 style="color:#7c3aed;">Jain Online MBA Eligibility 2026</h3>
       <p style="color:#666;">Eligibility, admission process and specializations.</p>
       <strong style="color:#755500;">Read Guide →</strong>
     </div>
   </a>
 <a href="nmims-online-mba-fees-2026.html" style="text-decoration:none;">
   <div class="guide-card" style="background:white;padding:25px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,0.08);height:170px;">
-    <h3 style="color:#1a6b3a;">NMIMS Online MBA Fees 2026</h3>
+    <h3 style="color:#7c3aed;">NMIMS Online MBA Fees 2026</h3>
     <p style="color:#666;">Fees, eligibility, duration and admission process.</p>
     <strong style="color:#755500;">Read Guide →</strong>
   </div>
 </a>
 <a href="online-mba-admission-2026.html" style="text-decoration:none;">
   <div class="guide-card" style="background:white;padding:25px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,0.08);height:170px;">
-    <h3 style="color:#1a6b3a;">Online MBA Admission 2026</h3>
+    <h3 style="color:#7c3aed;">Online MBA Admission 2026</h3>
     <p style="color:#666;">Complete guide covering eligibility, fees and top universities.</p>
     <strong style="color:#755500;">Read Guide →</strong>
   </div>
 </a>
     <a href="online-mba-university-comparison-2026.html" style="text-decoration:none;">
   <div class="guide-card" style="background:white;padding:25px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,0.08);height:170px;">
-    <h3 style="color:#1a6b3a;">Online MBA University Comparison 2026</h3>
+    <h3 style="color:#7c3aed;">Online MBA University Comparison 2026</h3>
     <p style="color:#666;">Compare NMIMS, Amity, LPU, Jain, IGNOU and more.</p>
     <strong style="color:#755500;">Read Guide →</strong>
   </div>
@@ -792,8 +792,8 @@
     <div class="about-right">
       <div class="about-stats-grid">
         <div class="about-stat">
-          <h3>50+</h3>
-          <p>Partner Universities</p>
+          <h3>3</h3>
+          <p>Directory Tiers</p>
         </div>
         <div class="about-stat">
           <h3>10K+</h3>
@@ -1025,7 +1025,7 @@
           Which universities do you work with? <span>+</span>
         </div>
         <div class="faq-answer">
-          We work with 50+ UGC-DEB approved universities including NMIMS Global, Amity Online, Manipal University, LPU Online, Symbiosis, Jain University, IGNOU, Chandigarh University and many more.
+          Explore Tier 1, Tier 2 and Tier 3 university options alongside premier executive programs. Directory tiers are editorial groupings, not official rankings; verify recognition for the specific program, mode and intake.
         </div>
       </div>
 
@@ -1327,7 +1327,7 @@ document.getElementById('counsellingForm').addEventListener('submit', function(e
   display: block;
   width: 25px;
   height: 2px;
-  background: #1a6b3a;
+  background: #7c3aed;
   border-radius: 2px;
   transition: 0.3s;
 }
@@ -1355,7 +1355,7 @@ document.getElementById('counsellingForm').addEventListener('submit', function(e
     border-bottom: 1px solid #f0f0f0;
   }
   #navMenu li a {
-    color: #1a6b3a !important;
+    color: #7c3aed !important;
     font-size: 15px !important;
   }
 }

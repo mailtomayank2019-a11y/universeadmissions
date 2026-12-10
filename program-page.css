@@ -9,7 +9,7 @@
 }
 
 .program-topbar a {
-  color: #ffa366;
+  color: #c4b5fd;
   font-weight: 700;
   text-decoration: none;
 }
@@ -52,7 +52,9 @@
 }
 
 .program-nav-links a:hover {
-  color: #b54708;
+  color: #6d28d9;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 .program-nav-links .program-nav-cta,
@@ -65,7 +67,7 @@
   border: 0;
   border-radius: 6px;
   color: #fff;
-  background: #b54708;
+  background: #7c3aed;
   font-weight: 700;
   text-align: center;
   text-decoration: none;
@@ -74,7 +76,7 @@
 .program-nav-links .program-nav-cta:hover,
 .program-cta:hover {
   color: #fff;
-  background: #923c00;
+  background: #6d28d9;
 }
 
 .program-page {
@@ -121,7 +123,7 @@
 
 .program-eyebrow {
   margin: 0 0 0.35rem;
-  color: #0056b3;
+  color: #5b21b6;
   font-size: 0.8rem;
   font-weight: 800;
   letter-spacing: 0.08em;
@@ -271,7 +273,7 @@
 }
 
 .program-footer a {
-  color: #ffa366;
+  color: #c4b5fd;
   font-weight: 700;
   text-decoration: none;
 }

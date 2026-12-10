@@ -59,26 +59,25 @@
       --primary-navy: #0A2540;
       --navy-deep: #051626;
       --navy-light: #1A365D;
-      --brand-blue: #0056B3;
-      --brand-blue-soft: #EBF4FE;
+      --brand-blue: #5B21B6;
+      --brand-blue-soft: #F3E8FF;
 
-      /* Muted, high-converting warm tangerine */
-      --accent-warm: #B54708;
-      --accent-warm-hover: #923C00;
-      --accent-light: #FFF5EE;
-      --accent-border: #FFDCC4;
+      --accent-warm: #7C3AED;
+      --accent-warm-hover: #6D28D9;
+      --accent-light: #F3E8FF;
+      --accent-border: #DDD6FE;
 
       --text-main: #1E293B;
       --text-muted: #64748B;
       --bg-white: #FFFFFF;
       --bg-cream: #F8FAFC;
       --bg-surface: #F1F5F9;
-      --border-color: #E2E8F0;
+      --border-color: #DDD6FE;
 
-      --status-open-bg: #E8F7ED;
-      --status-open-text: #0B6A37;
-      --status-soon-bg: #FFF3E5;
-      --status-soon-text: #9A4300;
+      --status-open-bg: #F3E8FF;
+      --status-open-text: #5B21B6;
+      --status-soon-bg: #F3E8FF;
+      --status-soon-text: #6D28D9;
       --status-trend-bg: #EAF2FD;
       --status-trend-text: #1967D2;
       --status-popular-bg: #F4EBFD;
@@ -111,7 +110,7 @@
       align-items: center;
       font-weight: 500;
     }
-    .top-bar a { color: #FFA366; text-decoration: none; font-weight: 700; margin-left: 6px; }
+    .top-bar a { color: #C4B5FD; text-decoration: none; font-weight: 700; margin-left: 6px; }
     .top-pill { background: var(--accent-warm); color: #fff; padding: 2px 8px; border-radius: 4px; font-weight: 700; font-size: 10px; margin-right: 8px; }
 
     /* NAVBAR */
@@ -129,21 +128,97 @@
       padding: 0 5%;
     }
     .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-    .nav-brand img { height: 46px; width: auto; object-fit: contain; }
+    .nav-brand img { height: 48px; width: auto; object-fit: contain; }
     .nav-links { list-style: none; display: flex; align-items: center; gap: 20px; }
     .nav-links a { text-decoration: none; font-size: 13.5px; font-weight: 600; color: var(--primary-navy); transition: color 0.2s; }
-    .nav-links a:hover { color: var(--accent-warm); }
+    .nav-links a:hover { color: var(--accent-warm-hover); text-decoration: underline; text-underline-offset: 3px; }
+    .nav-links a.nav-btn:hover { text-decoration: none; }
     .nav-btn {
       background: var(--accent-warm);
       color: #fff !important;
       padding: 9px 18px;
       border-radius: 6px;
+      background: var(--accent-warm);
       font-weight: 700 !important;
       font-size: 13px !important;
       transition: background 0.2s, transform 0.15s;
     }
     .nav-btn:hover { background: var(--accent-warm-hover); transform: translateY(-1px); }
     .menu-toggle { display: none; }
+    .nav-universities { position: relative; }
+    @media (min-width: 1101px) {
+      .nav-universities::after { position: absolute; top: 100%; right: 0; left: 0; z-index: 1099; height: 15px; content: ""; }
+    }
+    @media (min-width: 1101px) and (max-width: 1400px) {
+      .nav-links { gap: 12px; }
+      .nav-links a, .universities-trigger { font-size: 12px; }
+    }
+    .universities-trigger {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 0;
+      border: 0;
+      background: transparent;
+      color: var(--primary-navy);
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .universities-trigger:hover,
+    .universities-trigger[aria-expanded="true"] { color: #6D28D9; }
+    .universities-chevron { transition: transform 160ms ease; }
+    .universities-trigger[aria-expanded="true"] .universities-chevron { transform: rotate(180deg); }
+    .university-mega-menu {
+      position: absolute;
+      top: calc(100% + 15px);
+      left: 50%;
+      z-index: 1100;
+      width: min(1050px, calc(100vw - 48px));
+      max-height: min(690px, calc(100vh - 110px));
+      overflow: auto;
+      transform: translateX(-50%);
+      border: 1px solid #dce5ef;
+      border-radius: 14px;
+      background: #fff;
+      box-shadow: 0 20px 55px rgba(10, 37, 64, .16);
+      color: var(--site-text);
+    }
+    .university-mega-menu[hidden] { display: none; }
+    .university-menu-head { padding: 20px 22px 16px; border-bottom: 1px solid #e8eef5; }
+    .university-menu-topline { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-bottom: 14px; }
+    .university-menu-title { margin: 0; color: #0a2540; font-size: 18px; font-weight: 800; }
+    .university-partner-count { flex: 0 0 auto; border-radius: 999px; background: #F3E8FF; padding: 6px 11px; color: #5B21B6; font-size: 12px; font-weight: 700; }
+    .university-menu-search { position: relative; }
+    .university-menu-search input { width: 100%; min-height: 44px; border: 1px solid #cbd8e6; border-radius: 8px; padding: 9px 13px 9px 38px; color: #1e293b; }
+    .university-menu-search input:focus { border-color: #4285c5; outline: 3px solid rgba(66,133,197,.18); outline-offset: 1px; }
+    .university-search-icon { position: absolute; top: 50%; left: 13px; transform: translateY(-50%); color: #687a8e; pointer-events: none; }
+    .university-filter-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .university-filter-chip { min-height: 32px; border: 1px solid #d8e2ed; border-radius: 999px; background: white; padding: 5px 12px; color: #42566d; font-size: 12px; font-weight: 650; cursor: pointer; }
+    .university-filter-chip[aria-pressed="true"] { border-color: #DDD6FE; background: #F3E8FF; color: #5B21B6; }
+    .university-menu-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; padding: 16px 20px 20px; }
+    .university-menu-card { position: relative; min-width: 0; }
+    .university-card-link { display: flex; min-height: 116px; height: 100%; flex-direction: column; border: 1px solid #e4eaf1; border-radius: 10px; padding: 13px; color: inherit; text-decoration: none; transition: border-color 150ms ease, box-shadow 150ms ease, transform 150ms ease; }
+    .university-card-link:hover,
+    .university-card-link:focus-visible { transform: translateY(-2px); border-color: #A78BFA; box-shadow: 0 8px 20px rgba(10, 37, 64, .08); text-decoration: none; }
+    .university-card-heading { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .university-logo { display: grid; width: 40px; height: 40px; flex: 0 0 40px; place-items: center; overflow: hidden; border: 1px solid #DDD6FE; border-radius: 8px; background: #fff; color: #5B21B6; font-size: 12px; font-weight: 800; }
+    .university-logo img { display: block; width: 100%; height: 100%; padding: 4px; object-fit: contain; }
+    .university-name { overflow: hidden; color: #142b45; font-size: 13px; font-weight: 750; line-height: 1.35; text-overflow: ellipsis; }
+    .university-status { display: inline-flex; align-items: center; align-self: flex-start; margin: 10px 0 0 50px; border-radius: 999px; background: #eef6ff; padding: 3px 8px; color: #285d91; font-size: 10px; font-weight: 700; line-height: 1.5; }
+    .university-status.is-closing { background: #F3E8FF; color: #6D28D9; }
+    .university-program-count { display: inline-flex; align-self: flex-start; margin: auto 0 0 50px; border-radius: 999px; background: #f2f6fa; padding: 4px 8px; color: #526174; font-size: 10px; font-weight: 700; }
+    .university-tier-badge { display: inline-flex; align-self: flex-start; margin: 8px 0 0 50px; border: 1px solid #DDD6FE; border-radius: 999px; background: #FBF8FF; padding: 2px 7px; color: #5B21B6; font-size: 9px; font-weight: 750; }
+    .university-card-brochure { position: absolute; top: 68px; right: 12px; min-height: 30px; border: 0; border-radius: 6px; background: #F3E8FF; padding: 5px 8px; color: #5B21B6; font-size: 10px; font-weight: 750; cursor: pointer; opacity: 0; transition: opacity 150ms ease; }
+    .university-menu-card:hover .university-card-brochure,
+    .university-menu-card:focus-within .university-card-brochure { opacity: 1; }
+    .university-menu-empty { grid-column: 1 / -1; padding: 30px 12px; color: #687a8e; text-align: center; }
+    .university-menu-results { min-height: 18px; padding: 0 22px 11px; color: #687a8e; font-size: 11px; }
+    .university-menu-footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; border-top: 1px solid #e8eef5; background: #f8fbff; padding: 14px 20px; }
+    .university-compare-link { display: inline-flex; align-items: center; gap: 7px; color: #5B21B6; font-size: 13px; font-weight: 750; text-decoration: none; }
+    .university-compare-link:hover { color: #6D28D9; text-decoration: underline; }
+    .university-all-link { color: #526174; font-size: 12px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+    .university-all-link:hover { color: #5B21B6; text-decoration: underline; }
 
     /* HERO */
     .hero-section {
@@ -214,7 +289,8 @@
       text-decoration: none;
       transition: all 0.2s;
     }
-    .btn-secondary:hover { border-color: var(--brand-blue); color: var(--brand-blue); background: var(--brand-blue-soft); }
+    .btn-secondary:hover { border-color: var(--brand-blue); color: var(--brand-blue); background: var(--brand-blue-soft); text-decoration: none; }
+    .btn-main:hover { text-decoration: none; }
 
     .hero-metrics {
       display: flex;
@@ -243,7 +319,7 @@
       border-bottom: 1px solid var(--border-color);
     }
     .tcc-title { font-size: 15px; font-weight: 800; color: var(--primary-navy); }
-    .tcc-badge { background: #E8F7ED; color: #0D8244; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 4px; }
+    .tcc-badge { background: #F3E8FF; color: #5B21B6; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 4px; }
     .feature-strip { display: flex; flex-direction: column; gap: 10px; }
     .feature-row {
       display: flex;
@@ -272,12 +348,23 @@
     /* SECTION 1: DEDICATED DISTINCT LOGOS (NO DUPLICATES/NO OVERLAP) */
     .uni-showcase-grid {
       display: grid;
+      align-items: stretch;
       grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
       gap: 18px;
       max-width: 1240px;
       margin: 0 auto;
     }
+    .uni-directory-controls { max-width: 1240px; margin: 0 auto 18px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .uni-directory-results { max-width: 1240px; margin: -8px auto 12px; color: #625779; font-size: 12px; }
+    .uni-directory-filters { display: flex; flex-wrap: wrap; gap: 8px; }
+    .uni-directory-filter { min-height: 36px; border: 1px solid #DDD6FE; border-radius: 999px; background: #fff; padding: 6px 12px; color: #42566d; font-size: 12px; font-weight: 700; cursor: pointer; }
+    .uni-directory-filter[aria-pressed="true"] { border-color: #7C3AED; background: #7C3AED; color: #fff; }
+    .uni-directory-search { flex: 0 1 270px; }
+    .uni-directory-search input { width: 100%; min-height: 40px; border: 1px solid #DDD6FE; border-radius: 8px; padding: 8px 12px; color: #1e293b; }
+    .uni-directory-search input:focus { border-color: #7C3AED; outline: 3px solid rgba(124,58,237,.18); outline-offset: 1px; }
+    .uni-directory-empty { grid-column: 1 / -1; padding: 32px; border: 1px dashed #DDD6FE; border-radius: 12px; color: #526174; text-align: center; }
     .uni-showcase-card {
+      height: 100%;
       background: #FFFFFF;
       border: 1.5px solid var(--border-color);
       border-radius: var(--radius-md);
@@ -286,7 +373,6 @@
       text-decoration: none;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
       transition: all 0.2s ease;
       box-shadow: var(--shadow-subtle);
     }
@@ -294,6 +380,7 @@
       border-color: var(--brand-blue);
       box-shadow: var(--shadow-hover);
       transform: translateY(-4px);
+      text-decoration: none;
     }
     .status-badge {
       display: inline-block;
@@ -310,6 +397,7 @@
     .status-soon { background: var(--status-soon-bg); color: var(--status-soon-text); }
     .status-trending { background: var(--status-trend-bg); color: var(--status-trend-text); }
     .status-popular { background: var(--status-popular-bg); color: var(--status-popular-text); }
+    .uni-directory-tier { display: inline-flex; align-self: center; margin: 0 auto 8px; border: 1px solid #DDD6FE; border-radius: 999px; background: #F3E8FF; padding: 3px 8px; color: #5B21B6; font-size: 10px; font-weight: 750; }
 
     /* Custom Distinct Logo Badges */
     .uni-logo-box {
@@ -330,7 +418,7 @@
       font-family: 'Space Grotesk', sans-serif;
       font-size: 13px;
       font-weight: 800;
-      color: #FFFFFF;
+      color: #5B21B6;
       letter-spacing: 0.5px;
       display: flex;
       align-items: center;
@@ -343,14 +431,22 @@
     .uni-card-name { font-size: 14px; font-weight: 700; color: var(--primary-navy); margin-bottom: 3px; line-height: 1.3; }
     .uni-card-loc { font-size: 11px; color: var(--text-muted); margin-bottom: 12px; }
     .uni-card-btn {
+      margin-top: auto;
       font-size: 12px;
       font-weight: 700;
       color: var(--brand-blue);
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      min-height: 42px;
       gap: 4px;
+      width: 100%;
+      border-radius: 6px;
+      background: var(--accent-warm);
+      color: #fff;
+      text-decoration: none;
     }
+    .uni-showcase-card:hover .uni-card-btn { background: var(--accent-warm-hover); }
 
     /* SECTION 2: TIMESPRO-STYLE COURSES & CATEGORIES (EXPANDED TO 20+ COURSES) */
     .timespro-section { background: var(--bg-cream); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); }
@@ -395,21 +491,23 @@
 
     .tp-grid {
       display: grid;
+      align-items: stretch;
       grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
       gap: 18px;
     }
     .tp-card {
+      height: 100%;
       background: #FFFFFF;
       border: 1px solid var(--border-color);
       border-radius: var(--radius-md);
       padding: 20px;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
       transition: all 0.2s ease;
       box-shadow: var(--shadow-subtle);
     }
     .tp-card:hover { border-color: var(--brand-blue); box-shadow: var(--shadow-hover); transform: translateY(-3px); }
+    .tp-card > div:first-child { flex: 1; }
     .tp-card-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; }
     .tp-inst-badge { font-size: 11px; font-weight: 800; color: var(--brand-blue); background: var(--brand-blue-soft); padding: 3px 8px; border-radius: 4px; }
     .tp-dur { font-size: 11.5px; color: var(--text-muted); font-weight: 600; }
@@ -426,8 +524,11 @@
     }
     .tp-meta div { display: flex; justify-content: space-between; margin-bottom: 3px; }
     .tp-meta div:last-child { margin-bottom: 0; }
-    .tp-actions { display: flex; gap: 8px; }
+    .tp-actions { display: flex; gap: 8px; margin-top: auto; }
     .tp-btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       flex: 1;
       text-align: center;
       background: var(--accent-warm);
@@ -458,16 +559,47 @@
     }
     .tp-btn-secondary:hover { border-color: var(--brand-blue); color: var(--brand-blue); background: var(--brand-blue-soft); }
 
+    /* INTERACTIVE DIRECTORY TOOLS */
+    .tools-section { background: linear-gradient(180deg, #F8F5FF 0%, #FFFFFF 100%); border-top: 1px solid #DDD6FE; border-bottom: 1px solid #DDD6FE; }
+    .tools-section .sec-header { margin-bottom: 24px; }
+    .tools-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; max-width: 1240px; margin: 0 auto; }
+    .tool-tab { min-height: 48px; border: 1px solid #DDD6FE; border-radius: 9px 9px 0 0; background: #fff; padding: 10px 12px; color: #4c3b66; font-size: 13px; font-weight: 750; cursor: pointer; }
+    .tool-tab[aria-selected="true"] { border-color: #7C3AED; background: #7C3AED; color: #fff; }
+    .tool-panel { max-width: 1240px; margin: 0 auto; border: 1px solid #DDD6FE; border-radius: 0 0 14px 14px; background: #fff; padding: clamp(18px, 3vw, 30px); box-shadow: 0 12px 30px rgba(49, 26, 89, .08); }
+    .tool-panel[hidden] { display: none; }
+    .tool-panel h3 { margin: 0 0 6px; color: #24143d; font-size: 18px; }
+    .tool-intro, .tool-disclaimer { color: #526174; font-size: 13px; }
+    .tool-intro { margin-bottom: 20px; }
+    .tool-disclaimer { margin-top: 16px; }
+    .tool-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 18px; }
+    .tool-field label { display: block; margin-bottom: 5px; color: #302048; font-size: 12px; font-weight: 750; }
+    .tool-field input, .tool-field select { width: 100%; min-height: 44px; border: 1px solid #C4B5FD; border-radius: 7px; background: #fff; padding: 9px 11px; color: #1e293b; }
+    .tool-field input:focus, .tool-field select:focus { border-color: #7C3AED; outline: 3px solid rgba(124,58,237,.18); outline-offset: 1px; }
+    .tool-results { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin-top: 20px; }
+    .tool-result { border: 1px solid #DDD6FE; border-radius: 9px; background: #FBF8FF; padding: 13px; }
+    .tool-result-label { display: block; margin-bottom: 5px; color: #625779; font-size: 11px; font-weight: 700; }
+    .tool-result-value { color: #4C1D95; font-size: 18px; font-weight: 800; }
+    .tool-verification { margin-top: 18px; border: 1px solid #DDD6FE; border-radius: 10px; background: #FBF8FF; padding: 18px; color: #35204e; }
+    .tool-verification[data-state="listed"] { border-color: #A78BFA; background: #F3E8FF; }
+    .tool-verification[data-state="missing"] { border-color: #CBD5E1; background: #F8FAFC; }
+    .tool-comparison-wrap { width: 100%; overflow-x: auto; margin-top: 18px; border: 1px solid #DDD6FE; border-radius: 10px; }
+    .tool-comparison { width: 100%; min-width: 560px; border-collapse: collapse; }
+    .tool-comparison th, .tool-comparison td { padding: 11px 13px; border-bottom: 1px solid #E9E2F8; text-align: left; vertical-align: top; font-size: 12px; }
+    .tool-comparison th { background: #F3E8FF; color: #4C1D95; font-weight: 800; }
+    .tool-comparison tr:last-child td { border-bottom: 0; }
+
     /* SECTION 3: PREMIER INSTITUTES (IIMs, IITs, SPJIMR) */
     .premier-section { background: #FFFFFF; border-bottom: 1px solid var(--border-color); }
     .premier-grid {
       display: grid;
+      align-items: stretch;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 20px;
       max-width: 1240px;
       margin: 0 auto;
     }
     .premier-card {
+      height: 100%;
       border: 1.5px solid var(--border-color);
       border-radius: var(--radius-md);
       padding: 22px;
@@ -476,29 +608,33 @@
       transition: all 0.2s;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
     }
+    .premier-card > div:first-child { flex: 1; }
+    .premier-card > .tp-btn-primary { flex: 0 0 auto; width: 100%; margin-top: auto; }
     .premier-card:hover { border-color: var(--brand-blue); transform: translateY(-3px); box-shadow: var(--shadow-hover); }
     .prem-header { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
     .prem-logo-box {
+      position: relative;
+      overflow: hidden;
       width: 48px;
       height: 48px;
       border-radius: 8px;
-      background: var(--navy-deep);
+      background: var(--brand-blue-soft);
       border: 1px solid var(--border-color);
       display: flex;
       align-items: center;
       justify-content: center;
       font-weight: 800;
-      color: #FFFFFF;
+      color: var(--brand-blue);
       font-size: 13px;
       flex-shrink: 0;
       font-family: 'Space Grotesk', sans-serif;
     }
     .premier-card[href] { color: inherit; text-decoration: none; }
-    .prem-logo-box img { display: block; width: 100%; height: 100%; object-fit: contain; }
+    .prem-logo-box img { position: relative; z-index: 1; display: block; width: 100%; height: 100%; object-fit: contain; }
+    .prem-fallback { position: absolute; inset: 0; display: grid; place-items: center; color: #5B21B6; }
     .institution-title-link { color: inherit; text-decoration: none; }
-    .institution-title-link:hover { color: var(--brand-blue); text-decoration: underline; }
+    .institution-title-link:hover { color: var(--brand-blue); text-decoration: underline; text-underline-offset: 2px; }
     .prem-title { font-size: 16px; font-weight: 800; color: var(--primary-navy); }
     .prem-subtitle { font-size: 11.5px; color: var(--text-muted); font-weight: 600; }
     .prem-desc { font-size: 13px; color: var(--text-muted); line-height: 1.6; margin-bottom: 14px; }
@@ -538,7 +674,7 @@
     .rev-name { font-size: 13.5px; font-weight: 700; color: var(--primary-navy); }
     .rev-role { font-size: 11px; color: var(--text-muted); }
     .rev-badge { font-size: 11px; color: #0A66C2; font-weight: 700; }
-    .rev-stars { color: #F59E0B; font-size: 13px; margin-bottom: 6px; }
+    .rev-stars { color: #7C3AED; font-size: 13px; margin-bottom: 6px; }
     .rev-text { font-size: 12.5px; color: var(--text-main); line-height: 1.55; }
 
     /* SECTION 5: EXPANDED NEWS & EVENTS (6+ ARTICLES) */
@@ -666,7 +802,7 @@
       max-width: 1240px;
       margin: 0 auto 40px;
       display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr 1fr 1fr;
+      grid-template-columns: 1.25fr repeat(5, 1fr);
       gap: 28px;
     }
     .footer-brand-logo {
@@ -693,10 +829,10 @@
       font-family: 'Space Grotesk', sans-serif;
       letter-spacing: -0.3px;
     }
-    .f-col h3 { font-size: 13px; font-weight: 800; color: #FFA366; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 14px; }
+    .f-col h3 { font-size: 13px; font-weight: 800; color: #C4B5FD; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 14px; }
     .f-col ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
     .f-col ul a { color: #CBD5E1; text-decoration: none; font-size: 13px; transition: color 0.2s; }
-    .f-col ul a:hover { color: #FFA366; }
+    .f-col ul a:hover { color: #DDD6FE; text-decoration: underline; text-underline-offset: 2px; }
     .footer-bottom {
       max-width: 1240px;
       margin: 0 auto;
@@ -736,7 +872,7 @@
       padding: 10px 18px;
       border-radius: 30px;
       text-decoration: none;
-      box-shadow: 0 4px 14px rgba(230,106,31,0.35);
+      box-shadow: 0 4px 14px rgba(124,58,237,0.28);
       z-index: 1000;
     }
 
@@ -746,9 +882,10 @@
       .counselling-grid { grid-template-columns: 1fr; }
       .footer-grid { grid-template-columns: 1fr 1fr; }
     }
-    @media (max-width: 600px) {
+    @media (max-width: 1100px) {
       .top-bar { display: none; }
       nav { position: sticky; }
+      .nav-brand img { height: 38px; }
       .menu-toggle {
         display: inline-flex;
         align-items: center;
@@ -778,8 +915,36 @@
       .nav-links.is-open { display: flex; }
       .nav-links li { flex-shrink: 0; }
       .nav-links a { display: block; padding: 12px 8px; }
+      .nav-links.is-open { max-height: calc(100vh - 76px); overflow-y: auto; }
+      .nav-universities { width: 100%; }
+      .universities-trigger { display: flex; width: 100%; justify-content: space-between; padding: 12px 8px; text-align: left; }
+      .university-mega-menu { position: static; width: auto; max-height: 55vh; margin: 0 4px 10px; overflow-y: auto; transform: none; border-radius: 10px; box-shadow: none; }
+      .university-menu-head { padding: 13px; }
+      .university-menu-topline { margin-bottom: 10px; }
+      .university-menu-title { font-size: 15px; }
+      .university-partner-count { padding: 5px 8px; font-size: 10px; }
+      .university-filter-chips { gap: 6px; }
+      .university-filter-chip { min-height: 30px; padding: 4px 9px; font-size: 11px; }
+      .university-menu-grid { grid-template-columns: 1fr; gap: 7px; padding: 10px; }
+      .university-card-link { min-height: 90px; }
+      .nav-links .university-card-link { display: flex; padding: 13px; }
+      .university-card-brochure { top: 54px; opacity: 1; }
+      .university-menu-footer { align-items: flex-start; flex-direction: column; gap: 7px; padding: 12px; }
+      .uni-directory-controls { align-items: stretch; flex-direction: column; }
+      .uni-directory-search { flex-basis: auto; }
+      .tools-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .footer-grid { grid-template-columns: 1fr; }
       .footer-bottom { flex-direction: column; gap: 8px; text-align: center; }
+    }
+    @media (min-width: 1101px) and (max-width: 1300px) {
+      .university-menu-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 600px) {
+      .tools-tabs { grid-template-columns: 1fr 1fr; }
+      .tool-tab { min-height: 54px; padding: 8px; font-size: 11px; }
+      .tool-form-grid { grid-template-columns: 1fr; }
+      .uni-directory-filters { gap: 6px; }
+      .uni-directory-filter { padding: 6px 9px; font-size: 11px; }
     }
   </style>
   <link rel="canonical" href="https://universeadmissions.com/">
@@ -818,11 +983,49 @@
     <span class="menu-label">Menu</span>
   </button>
   <ul class="nav-links" id="mainNavLinks">
-    <li><a href="#universities">Universities</a></li>
+    <li class="nav-universities" id="universityNavItem">
+      <button type="button" class="universities-trigger" id="universitiesTrigger" aria-expanded="false" aria-controls="universityMegaMenu">
+        <span>Universities</span>
+        <span class="universities-chevron" aria-hidden="true">⌄</span>
+      </button>
+      <section class="university-mega-menu" id="universityMegaMenu" aria-labelledby="universitiesMenuTitle" hidden>
+        <div class="university-menu-head">
+          <div class="university-menu-topline">
+            <h2 class="university-menu-title" id="universitiesMenuTitle">Find your university</h2>
+            <span class="university-partner-count" id="universityPartnerCount">Featured partners</span>
+          </div>
+          <label class="university-menu-search">
+            <span class="university-search-icon" aria-hidden="true">⌕</span>
+            <input id="universitySearch" type="search" placeholder="Search universities" autocomplete="off" aria-label="Search universities" />
+          </label>
+          <div class="university-filter-chips" role="group" aria-label="Filter universities by study mode">
+            <button type="button" class="university-filter-chip university-mode-chip" data-mode="All" aria-pressed="true">All</button>
+            <button type="button" class="university-filter-chip university-mode-chip" data-mode="Online" aria-pressed="false">Online Degrees</button>
+            <button type="button" class="university-filter-chip university-mode-chip" data-mode="Executive" aria-pressed="false">Executive / IIM-IIT</button>
+            <button type="button" class="university-filter-chip university-mode-chip" data-mode="ODL" aria-pressed="false">ODL</button>
+          </div>
+          <div class="university-filter-chips" role="group" aria-label="Filter universities by directory tier">
+            <button type="button" class="university-filter-chip university-tier-chip" data-tier="All" aria-pressed="true">All Tiers</button>
+            <button type="button" class="university-filter-chip university-tier-chip" data-tier="Tier 1" aria-pressed="false">Tier 1</button>
+            <button type="button" class="university-filter-chip university-tier-chip" data-tier="Tier 2" aria-pressed="false">Tier 2</button>
+            <button type="button" class="university-filter-chip university-tier-chip" data-tier="Tier 3" aria-pressed="false">Tier 3</button>
+          </div>
+        </div>
+        <div class="university-menu-grid" id="universityMenuGrid" aria-label="Partner universities"></div>
+        <div class="university-menu-results" id="universityMenuResults" role="status" aria-live="polite"></div>
+        <div class="university-menu-footer">
+          <a class="university-compare-link" href="online-mba-university-comparison-2026.html">Compare fees, approvals &amp; courses <span aria-hidden="true">→</span></a>
+          <a class="university-all-link" href="#universities">View All Universities</a>
+        </div>
+      </section>
+    </li>
     <li><a href="#courses-hub">Course Hub</a></li>
     <li><a href="#premier-institutes">IIMs &amp; IITs</a></li>
     <li><a href="#news">News &amp; Events</a></li>
     <li><a href="./calculator.html">Eligibility</a></li>
+    <li><a href="#tools-roi" data-tool-target="compare">Compare Unis</a></li>
+    <li><a href="#tools-roi" data-tool-target="roi">Tools &amp; ROI</a></li>
+    <li><a href="#career-placements">Career &amp; Placements</a></li>
     <li><a href="#counselling" class="nav-btn">Free Counselling</a></li>
   </ul>
 </nav>
@@ -831,17 +1034,17 @@
 <section class="hero-section" id="home">
   <div class="hero-container">
     <div>
-      <div class="hero-badge">⚡ UGC-DEB Entitled &amp; Premier Institute Portals</div>
+      <div class="hero-badge">UGC-DEB Online &amp; ODL · IIM / IIT Executive Tracks</div>
       <h1 class="hero-title">Compare Universities &amp; <span>Premier Executive</span> Courses.</h1>
-      <p class="hero-desc">Independent, unbiased counselling across India’s leading online universities (NMIMS, Amity, Manipal, Jain, LPU) and executive certificates, diplomas, and master's tracks from IIMs and IITs.</p>
+      <p class="hero-desc">Independent, unbiased counselling across leading Tier 1, Tier 2 and Tier 3 university options, plus executive certificates and diplomas from IIMs, IITs and SPJIMR. Check recognition at the program and delivery-mode level.</p>
       <div class="hero-actions">
         <a href="#courses-hub" class="btn-main">Browse Courses Hub →</a>
-        <a href="#universities" class="btn-secondary">Explore 50+ Universities</a>
+        <a href="#universities" class="btn-secondary">Explore Tier 1–3 Directory</a>
       </div>
       <div class="hero-metrics">
         <div>
-          <div class="metric-val">50<span>+</span></div>
-          <div class="metric-lbl">Partner Universities</div>
+          <div class="metric-val">Tier 1–3</div>
+          <div class="metric-lbl">University Coverage</div>
         </div>
         <div>
           <div class="metric-val">100<span>%</span></div>
@@ -858,35 +1061,35 @@
     <div class="tools-carousel-card">
       <div class="tcc-header">
         <div class="tcc-title">Tools, Truth &amp; Transparency</div>
-        <span class="tcc-badge">Interactive Tools</span>
+        <span class="tcc-badge">4 Working Tools</span>
       </div>
       <div class="feature-strip">
-        <a href="#courses-hub" class="feature-row">
-          <div class="f-icon">🔍</div>
+        <a href="#tools-roi" class="feature-row" data-tool-target="fees">
+          <div class="f-icon">₹</div>
           <div>
-            <div class="f-title">College &amp; Course Finder</div>
-            <div class="f-sub">Discover programs matching career &amp; budget</div>
+            <div class="f-title">Fee &amp; Hidden-Cost Breakdown</div>
+            <div class="f-sub">Build a course cost estimate from your inputs</div>
           </div>
         </a>
-        <a href="#counselling" class="feature-row">
-          <div class="f-icon">🎥</div>
+        <a href="#tools-roi" class="feature-row" data-tool-target="approvals">
+          <div class="f-icon">✓</div>
           <div>
-            <div class="f-title">1-on-1 Video Counselling</div>
-            <div class="f-sub">Connect with academic mentors from home</div>
+            <div class="f-title">UGC / NAAC / NIRF Verifier</div>
+            <div class="f-sub">Inspect what this directory does and does not record</div>
           </div>
         </a>
-        <a href="online-mba-university-comparison-2026.html" class="feature-row">
+        <a href="#tools-roi" class="feature-row" data-tool-target="compare">
           <div class="f-icon">⚖️</div>
           <div>
-            <div class="f-title">Compare Universities Side-by-Side</div>
-            <div class="f-sub">Compare approvals, fees, LMS and exams</div>
+            <div class="f-title">Side-by-Side Comparison</div>
+            <div class="f-sub">Compare listed tiers, modes, approvals and known data</div>
           </div>
         </a>
-        <a href="./calculator.html" class="feature-row">
+        <a href="#tools-roi" class="feature-row" data-tool-target="roi">
           <div class="f-icon">📊</div>
           <div>
-            <div class="f-title">Eligibility &amp; EMI Estimator</div>
-            <div class="f-sub">Calculate monthly instalments &amp; waivers</div>
+            <div class="f-title">EMI &amp; ROI Calculator</div>
+            <div class="f-sub">Explore estimates with editable assumptions</div>
           </div>
         </a>
       </div>
@@ -898,11 +1101,23 @@
 <section class="section-wrap" id="universities">
   <div class="sec-header">
     <span class="sec-tag">Accredited Network</span>
-    <h2 class="sec-title">Leading Online &amp; Distance Universities</h2>
-    <p class="sec-desc">Recognized under UGC-DEB regulations with active admission cycles and NAAC ratings.</p>
+    <h2 class="sec-title">Tier 1, Tier 2 &amp; Tier 3 Universities</h2>
+    <p class="sec-desc">Explore leading private/deemed, state and regional options alongside premier executive programs. Directory tiers are editorial groupings, not official rankings; verify recognition for the specific program, mode and intake.</p>
   </div>
 
-  <div class="uni-showcase-grid">
+  <div class="uni-directory-controls">
+    <div class="uni-directory-filters" role="group" aria-label="Filter directory by tier">
+      <button type="button" class="uni-directory-filter" data-directory-tier="All" aria-pressed="true">All Tiers</button>
+      <button type="button" class="uni-directory-filter" data-directory-tier="Tier 1" aria-pressed="false">Tier 1</button>
+      <button type="button" class="uni-directory-filter" data-directory-tier="Tier 2" aria-pressed="false">Tier 2</button>
+      <button type="button" class="uni-directory-filter" data-directory-tier="Tier 3" aria-pressed="false">Tier 3</button>
+    </div>
+    <label class="uni-directory-search">
+      <input id="directorySearch" type="search" placeholder="Search the university directory" aria-label="Search the university directory" />
+    </label>
+  </div>
+  <div class="uni-directory-results" id="directoryResults" role="status" aria-live="polite"></div>
+  <div class="uni-showcase-grid" id="universityDirectoryGrid" aria-label="University directory">
     <!-- NMIMS -->
     <a href="nmims-online-university.html" class="uni-showcase-card">
       <span class="status-badge status-open">Admission Open</span>
@@ -1012,6 +1227,84 @@
       <div class="uni-card-loc">Noida · NAAC A+</div>
       <div class="uni-card-btn">View Programs →</div>
     </a>
+  </div>
+</section>
+
+<section class="section-wrap tools-section" id="tools-roi">
+  <div class="sec-header" id="truth-transparency">
+    <span class="sec-tag">Truth &amp; Transparency</span>
+    <h2 class="sec-title">Make an informed comparison</h2>
+    <p class="sec-desc">Explore estimates and directory records before you enquire. Unknown or unverified values are shown clearly rather than guessed.</p>
+  </div>
+  <div class="tools-tabs" role="tablist" aria-label="University decision tools">
+    <button class="tool-tab" id="tool-tab-fees" type="button" role="tab" aria-selected="true" aria-controls="tool-panel-fees" data-tool-tab="fees">Fee &amp; Hidden-Cost Breakdown</button>
+    <button class="tool-tab" id="tool-tab-approvals" type="button" role="tab" aria-selected="false" aria-controls="tool-panel-approvals" data-tool-tab="approvals" tabindex="-1">Approval Verifier</button>
+    <button class="tool-tab" id="tool-tab-roi" type="button" role="tab" aria-selected="false" aria-controls="tool-panel-roi" data-tool-tab="roi" tabindex="-1">EMI &amp; ROI Calculator</button>
+    <button class="tool-tab" id="tool-tab-compare" type="button" role="tab" aria-selected="false" aria-controls="tool-panel-compare" data-tool-tab="compare" tabindex="-1">Compare Universities</button>
+  </div>
+
+  <div class="tool-panel" id="tool-panel-fees" role="tabpanel" aria-labelledby="tool-tab-fees" data-tool-panel="fees">
+    <h3>Fee &amp; hidden-cost breakdown</h3>
+    <p class="tool-intro">Enter the current quote you received. Estimates update immediately and are not an official university fee quote.</p>
+    <div class="tool-form-grid">
+      <div class="tool-field"><label for="feeUniversity">University</label><select id="feeUniversity"></select></div>
+      <div class="tool-field"><label for="feeTuition">Course tuition total (₹)</label><input id="feeTuition" type="number" min="0" step="500" inputmode="numeric" placeholder="Enter quoted tuition"></div>
+      <div class="tool-field"><label for="feeAdmission">Admission / registration charges (₹)</label><input id="feeAdmission" type="number" min="0" step="100" inputmode="numeric" placeholder="0 if none quoted"></div>
+      <div class="tool-field"><label for="feeExams">Examination / materials (₹)</label><input id="feeExams" type="number" min="0" step="100" inputmode="numeric" placeholder="Enter additional charges"></div>
+      <div class="tool-field"><label for="feeOther">Other one-time charges (₹)</label><input id="feeOther" type="number" min="0" step="100" inputmode="numeric" placeholder="0 if none quoted"></div>
+      <div class="tool-field"><label for="feeDuration">Payment period (months)</label><input id="feeDuration" type="number" min="1" step="1" value="24" inputmode="numeric"></div>
+    </div>
+    <div class="tool-results" aria-live="polite">
+      <div class="tool-result"><span class="tool-result-label">Estimated total</span><strong class="tool-result-value" id="feeTotalResult">Add fee values</strong></div>
+      <div class="tool-result"><span class="tool-result-label">Estimated monthly equivalent</span><strong class="tool-result-value" id="feeMonthlyResult">—</strong></div>
+      <div class="tool-result"><span class="tool-result-label">Directory fee data</span><strong class="tool-result-value" id="feeDirectoryResult">—</strong></div>
+    </div>
+    <p class="tool-disclaimer" id="feeDisclaimer">Add tuition and any additional costs from the latest official fee schedule. EMI, scholarships and taxes are not included.</p>
+  </div>
+
+  <div class="tool-panel" id="tool-panel-approvals" role="tabpanel" aria-labelledby="tool-tab-approvals" data-tool-panel="approvals" hidden>
+    <h3>UGC / NAAC / NIRF approval verifier</h3>
+    <p class="tool-intro">This checks directory records only. Confirm recognition, campus, mode and the exact intake on the relevant official source.</p>
+    <div class="tool-form-grid">
+      <div class="tool-field"><label for="approvalUniversity">University / institute</label><select id="approvalUniversity"></select></div>
+      <div class="tool-field"><label for="approvalType">Record to inspect</label><select id="approvalType"><option>UGC-DEB</option><option>AICTE</option><option>NAAC</option><option>NIRF</option></select></div>
+    </div>
+    <div class="tool-verification" id="approvalResult" role="status" aria-live="polite"></div>
+    <p class="tool-disclaimer">“Listed” means this site’s directory contains that label; it is not a live check or regulatory endorsement.</p>
+  </div>
+
+  <div class="tool-panel" id="tool-panel-roi" role="tabpanel" aria-labelledby="tool-tab-roi" data-tool-panel="roi" hidden>
+    <h3>EMI &amp; ROI calculator</h3>
+    <p class="tool-intro">Model a simple fee-equivalent EMI and salary-uplift scenario using your own assumptions.</p>
+    <div class="tool-form-grid">
+      <div class="tool-field"><label for="roiUniversity">University / institute</label><select id="roiUniversity"></select></div>
+      <div class="tool-field"><label for="roiFee">Total course investment (₹)</label><input id="roiFee" type="number" min="0" step="500" inputmode="numeric" placeholder="Enter a verified fee"></div>
+      <div class="tool-field"><label for="roiInterestRate">Annual loan interest rate (%)</label><input id="roiInterestRate" type="number" min="0" max="40" step="0.1" value="10" inputmode="decimal"></div>
+      <div class="tool-field"><label for="roiTenureMonths">Loan repayment tenure (months)</label><input id="roiTenureMonths" type="number" min="1" max="120" step="1" value="24" inputmode="numeric"></div>
+      <div class="tool-field"><label for="roiMonthlyUplift">Assumed monthly take-home increase (₹)</label><input id="roiMonthlyUplift" type="number" min="0" step="500" value="10000" inputmode="numeric"></div>
+      <div class="tool-field"><label for="roiYears">Evaluation period (years)</label><input id="roiYears" type="number" min="1" max="20" step="1" value="3" inputmode="numeric"></div>
+    </div>
+    <div class="tool-results" aria-live="polite">
+      <div class="tool-result"><span class="tool-result-label">Fee-equivalent monthly amount</span><strong class="tool-result-value" id="roiMonthlyResult">Add a course fee</strong></div>
+      <div class="tool-result"><span class="tool-result-label">Simple break-even estimate</span><strong class="tool-result-value" id="roiPaybackResult">—</strong></div>
+      <div class="tool-result"><span class="tool-result-label">Illustrative ROI over period</span><strong class="tool-result-value" id="roiPercentResult">—</strong></div>
+    </div>
+    <p class="tool-disclaimer">Illustrative arithmetic only. Employment, salary changes, financing, taxes and career outcomes are not guaranteed.</p>
+  </div>
+
+  <div class="tool-panel" id="tool-panel-compare" role="tabpanel" aria-labelledby="tool-tab-compare" data-tool-panel="compare" hidden>
+    <h3 id="university-comparison">Side-by-side university comparison</h3>
+    <p class="tool-intro">Compare the directory’s current entries. Missing values are marked as unverified, not treated as zero.</p>
+    <div class="tool-form-grid">
+      <div class="tool-field"><label for="compareUniversityA">First university</label><select id="compareUniversityA"></select></div>
+      <div class="tool-field"><label for="compareUniversityB">Second university</label><select id="compareUniversityB"></select></div>
+    </div>
+    <div class="tool-comparison-wrap">
+      <table class="tool-comparison">
+        <thead><tr><th scope="col">Directory detail</th><th scope="col" id="compareHeadingA">University A</th><th scope="col" id="compareHeadingB">University B</th></tr></thead>
+        <tbody id="compareRows"></tbody>
+      </table>
+    </div>
   </div>
 </section>
 
@@ -1469,7 +1762,7 @@
   <div class="sec-header">
     <span class="sec-tag">Executive Pedigree</span>
     <h2 class="sec-title">Premier Institute Tracks: IIM, IIT &amp; SPJIMR</h2>
-    <p class="sec-desc">Executive certifications, blended diplomas, and management master's degrees with genuine institutional badges.</p>
+    <p class="sec-desc">Explore institute profiles and current executive enquiries. Verify each program’s awarding institution, recognition and current cohort details.</p>
   </div>
 
   <div class="premier-grid">
@@ -1539,10 +1832,10 @@
       <span class="tp-btn-primary">View Programs →</span>
     </a>
 
-    <div class="premier-card">
+    <div class="premier-card" id="iit-executive-certifications">
       <div>
         <div class="prem-header">
-          <div class="prem-logo-box">IIT</div>
+          <div class="prem-logo-box"><span class="prem-fallback">IIT</span><img src="iit.png" alt="IIT executive certifications logo" loading="lazy" onerror="this.remove()" /></div>
           <div>
             <div class="prem-title">IIT Executive Certifications</div>
             <div class="prem-subtitle">Tech, AI, Data Science &amp; FinTech</div>
@@ -1558,10 +1851,10 @@
       <a href="#counselling" class="tp-btn-primary" style="display:block; text-align:center;" onclick="setCourseEnquiry('IIT Technical Certifications')">Enquire for Next Batch →</a>
     </div>
 
-    <div class="premier-card">
+    <div class="premier-card" id="spjimr-executive-pgdm">
       <div>
         <div class="prem-header">
-          <div class="prem-logo-box">SPJ</div>
+          <div class="prem-logo-box"><span class="prem-fallback">SPJ</span><img src="spjimr.png" alt="SPJIMR executive PGDM logo" loading="lazy" onerror="this.remove()" /></div>
           <div>
             <div class="prem-title">SPJIMR Executive PGDM</div>
             <div class="prem-subtitle">Top-5 Indian Business School</div>
@@ -1580,8 +1873,8 @@
 </section>
 
 <!-- SECTION 4: REAL STUDENT SUCCESS STORIES (RUNNING BANNER) -->
-<section class="reviews-section">
-  <div class="sec-header" style="margin-bottom:24px;">
+<section class="reviews-section" id="student-reviews">
+  <div class="sec-header" id="career-placements" style="margin-bottom:24px;">
     <span class="sec-tag">Proven Results &amp; Trust</span>
     <h2 class="sec-title">Real Student Success Stories</h2>
     <p class="sec-desc">Verified feedback from learners across online university and executive programs.</p>
@@ -1777,15 +2070,15 @@
       <p class="sec-desc">Get unbiased course shortlists, check eligibility criteria, and verify instalment plans before paying a single rupee.</p>
       <div style="margin-top:24px; display:flex; flex-direction:column; gap:12px;">
         <div style="display:flex; align-items:center; gap:10px;">
-          <span style="color:#0D8244; font-size:18px;">✓</span>
+          <span style="color:#5B21B6; font-size:18px;">✓</span>
           <span style="font-size:13.5px; font-weight:600;">Direct verification of UGC-DEB university accreditation</span>
         </div>
         <div style="display:flex; align-items:center; gap:10px;">
-          <span style="color:#0D8244; font-size:18px;">✓</span>
+          <span style="color:#5B21B6; font-size:18px;">✓</span>
           <span style="font-size:13.5px; font-weight:600;">Zero bias: we compare multiple universities &amp; premier institutes</span>
         </div>
         <div style="display:flex; align-items:center; gap:10px;">
-          <span style="color:#0D8244; font-size:18px;">✓</span>
+          <span style="color:#5B21B6; font-size:18px;">✓</span>
           <span style="font-size:13.5px; font-weight:600;">Free help with document upload &amp; scholarship checks</span>
         </div>
       </div>
@@ -1926,6 +2219,22 @@
         <li><a href="#premier-institutes">IIT AI &amp; ML Certificates</a></li>
         <li><a href="#premier-institutes">SPJIMR Blended PGDM</a></li>
         <li><a href="#premier-institutes">Executive MBA</a></li>
+      </ul>
+    </div>
+
+    <div class="f-col footer-page-links">
+      <h3>Explore This Page</h3>
+      <ul>
+        <li><a href="#universities">Universities Directory</a></li>
+        <li><a href="#courses-hub">Course Hub</a></li>
+        <li><a href="#premier-institutes">IIMs &amp; IITs</a></li>
+        <li><a href="#tools-roi" data-tool-target="compare">Compare Universities</a></li>
+        <li><a href="#tools-roi" data-tool-target="roi">Eligibility &amp; ROI Tools</a></li>
+        <li><a href="#truth-transparency">Truth &amp; Transparency</a></li>
+        <li><a href="#career-placements">Career &amp; Placements</a></li>
+        <li><a href="#student-reviews">Student Reviews</a></li>
+        <li><a href="#news">News &amp; Events</a></li>
+        <li><a href="#counselling">Free Counselling</a></li>
       </ul>
     </div>
   </div>
@@ -2080,7 +2389,7 @@
           event_label: formData.get('course') || 'General'
         });
         msg.style.display = 'block';
-        msg.style.color = '#0D8244';
+        msg.style.color = '#5B21B6';
         msg.textContent = 'Brochure request received! Redirecting...';
         setTimeout(() => {
           window.location.href = 'thank-you.html';
@@ -2136,6 +2445,9 @@
   });
 </script>
 
+<script src="universities.js"></script>
+<script src="university-mega-menu.js"></script>
+<script src="university-directory-tools.js"></script>
 </body>
 </html>
 Processed and analyzed in code
