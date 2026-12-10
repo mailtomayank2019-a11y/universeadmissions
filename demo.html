@@ -33,10 +33,10 @@
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   :root {
-    --navy: #1a6b3a; --navy-deep: #1a5c32; --gold: #D4A84B;
-    --gold-light: #F0C97A; --gold-pale: #FDF5E4; --cream: #FAF8F4;
+    --navy: #5b21b6; --navy-deep: #0a2540; --gold: #7c3aed;
+    --gold-light: #c4b5fd; --gold-pale: #f3e8ff; --cream: #f8fafc;
     --white: #FFFFFF; --text: #1C2B3A; --text-muted: #5A6A7A;
-    --border: #E4DDD2; --accent: #1A6B5A;
+    --border: #ddd6fe; --accent: #5b21b6;
   }
   html { scroll-behavior: smooth; }
   body { font-family: 'DM Sans', sans-serif; color: var(--text); background: var(--cream); overflow-x: hidden; }
@@ -46,31 +46,31 @@
     position: fixed; top: 0; left: 0; right: 0; z-index: 100;
     background: rgba(255,255,255,0.97); backdrop-filter: blur(12px);
     padding: 0 5%; display: flex; align-items: center; justify-content: space-between;
-    height: 92px; border-bottom: 1px solid rgba(26,107,58,0.2);
+    height: 92px; border-bottom: 1px solid rgba(124,58,237,0.16);
   }
   .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
   .logo img { height: 84px; width: auto; object-fit: contain; }
   .logo-text { font-family: 'Playfair Display', serif; font-size: 18px; color: var(--navy); letter-spacing: 0.3px; }
   .logo-text span { color: var(--gold); }
   nav ul { list-style: none; display: flex; gap: 32px; }
-  nav ul a { text-decoration: none; color: #1a5c32; font-size: 14px; font-weight: 400; letter-spacing: 0.5px; transition: color 0.2s; }
+  nav ul a { text-decoration: none; color: #0a2540; font-size: 14px; font-weight: 400; letter-spacing: 0.5px; transition: color 0.2s; }
   nav ul a:hover { color: var(--navy); }
-  .nav-cta { background: var(--gold); color: var(--navy-deep) !important; padding: 8px 20px; border-radius: 4px; font-weight: 600 !important; font-size: 13px !important; transition: background 0.2s !important; }
-  .nav-cta:hover { background: var(--gold-light) !important; color: var(--navy-deep) !important; }
+  .nav-cta { background: var(--gold); color: #fff !important; padding: 8px 20px; border-radius: 4px; font-weight: 600 !important; font-size: 13px !important; transition: background 0.2s !important; }
+  .nav-cta:hover { background: #6d28d9 !important; color: #fff !important; }
 
   /* HERO */
   .hero { min-height: 100vh; background: var(--navy-deep); display: flex; align-items: center; padding: 130px 5% 60px; position: relative; overflow: hidden; }
-  .hero::before { content: ''; position: absolute; top: -100px; right: -100px; width: 600px; height: 600px; border-radius: 50%; border: 1px solid rgba(212,168,75,0.08); pointer-events: none; }
-  .hero::after { content: ''; position: absolute; top: 50px; right: 50px; width: 320px; height: 320px; border-radius: 50%; border: 1px solid rgba(212,168,75,0.12); pointer-events: none; }
+  .hero::before { content: ''; position: absolute; top: -100px; right: -100px; width: 600px; height: 600px; border-radius: 50%; border: 1px solid rgba(124,58,237,0.08); pointer-events: none; }
+  .hero::after { content: ''; position: absolute; top: 50px; right: 50px; width: 320px; height: 320px; border-radius: 50%; border: 1px solid rgba(124,58,237,0.12); pointer-events: none; }
   .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; max-width: 1200px; margin: 0 auto; width: 100%; }
-  .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(212,168,75,0.12); border: 1px solid rgba(212,168,75,0.3); border-radius: 30px; padding: 6px 16px; font-size: 12px; color: var(--gold-light); letter-spacing: 1px; text-transform: uppercase; font-weight: 500; margin-bottom: 28px; }
+  .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(124,58,237,0.12); border: 1px solid rgba(124,58,237,0.3); border-radius: 30px; padding: 6px 16px; font-size: 12px; color: var(--gold-light); letter-spacing: 1px; text-transform: uppercase; font-weight: 500; margin-bottom: 28px; }
   .hero-badge::before { content: '★'; font-size: 10px; }
   h1 { font-family: 'Playfair Display', serif; font-size: clamp(38px,5vw,62px); color: #ffffff; line-height: 1.15; margin-bottom: 24px; font-weight: 700; }
   h1 em { color: #ffffff; font-style: normal; }
   .hero-sub { font-size: 17px; color: rgba(255,255,255,0.62); line-height: 1.75; margin-bottom: 36px; font-weight: 300; max-width: 480px; }
   .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
-  .btn-primary { background: var(--gold); color: var(--navy-deep); padding: 14px 28px; border-radius: 4px; font-size: 15px; font-weight: 600; text-decoration: none; display: inline-block; transition: background 0.2s, transform 0.15s; letter-spacing: 0.2px; }
-  .btn-primary:hover { background: var(--gold-light); transform: translateY(-1px); }
+  .btn-primary { background: var(--gold); color: #fff; padding: 14px 28px; border-radius: 4px; font-size: 15px; font-weight: 600; text-decoration: none; display: inline-block; transition: background 0.2s, transform 0.15s; letter-spacing: 0.2px; }
+  .btn-primary:hover { background: #6d28d9; transform: translateY(-1px); }
   .btn-outline { border: 1px solid rgba(255,255,255,0.25); color: rgba(255,255,255,0.85); padding: 14px 28px; border-radius: 4px; font-size: 15px; font-weight: 400; text-decoration: none; display: inline-block; transition: border-color 0.2s, color 0.2s; }
   .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
   .hero-stats { display: flex; gap: 32px; margin-top: 48px; padding-top: 40px; border-top: 1px solid rgba(255,255,255,0.08); }
@@ -78,7 +78,7 @@
   .stat-label { font-size: 12px; color: rgba(255,255,255,0.45); margin-top: 4px; letter-spacing: 0.5px; text-transform: uppercase; }
 
   /* Hero card */
-  .hero-card { background: rgba(255,255,255,0.05); border: 1px solid rgba(212,168,75,0.2); border-radius: 16px; padding: 32px; backdrop-filter: blur(8px); position: relative; }
+  .hero-card { background: rgba(255,255,255,0.05); border: 1px solid rgba(124,58,237,0.2); border-radius: 16px; padding: 32px; backdrop-filter: blur(8px); position: relative; }
   .hero-card-title { font-family: 'Playfair Display', serif; color: var(--gold-light); font-size: 17px; margin-bottom: 24px; font-weight: 600; }
   .uni-list { list-style: none; display: flex; flex-direction: column; gap: 14px; }
   .uni-item { display: flex; align-items: center; gap: 14px; padding: 12px 14px; background: rgba(255,255,255,0.04); border-radius: 10px; border: 1px solid rgba(255,255,255,0.07); transition: background 0.2s; }
@@ -112,12 +112,12 @@
   .universities { background: var(--white); }
   .uni-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); gap: 20px; max-width: 1100px; }
   .uni-card { border: 1px solid var(--border); border-radius: 12px; padding: 28px 20px; text-align: center; transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s; background: var(--white); }
-  .uni-card:hover { border-color: var(--gold); box-shadow: 0 8px 30px rgba(212,168,75,0.12); transform: translateY(-3px); }
+  .uni-card:hover { border-color: var(--gold); box-shadow: 0 8px 30px rgba(124,58,237,0.12); transform: translateY(-3px); }
   .uni-card-logo { width: 80px; height: 60px; margin: 0 auto 16px; display: flex; align-items: center; justify-content: center; }
   .uni-card-logo img { max-width: 100%; max-height: 100%; object-fit: contain; }
   .uni-card-name { font-size: 15px; font-weight: 600; color: var(--navy); margin-bottom: 6px; }
   .uni-card-type { font-size: 12px; color: var(--text-muted); margin-bottom: 12px; }
-  .uni-card-tag { display: inline-block; background: rgba(212,168,75,0.12); color: #8B6914; font-size: 11px; padding: 4px 12px; border-radius: 20px; font-weight: 500; }
+  .uni-card-tag { display: inline-block; background: rgba(124,58,237,0.12); color: #5b21b6; font-size: 11px; padding: 4px 12px; border-radius: 20px; font-weight: 500; }
   .uni-card-more { display: flex; flex-direction: column; align-items: center; justify-content: center; background: var(--gold-pale); border: 1px dashed var(--gold); }
   .uni-card-more-num { font-family: 'Playfair Display', serif; font-size: 30px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
   .uni-card-tag-link { text-decoration: none; cursor: pointer; border: none; }
@@ -130,8 +130,8 @@
   .why .section-sub { color: rgba(255,255,255,0.5); }
   .why-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; max-width: 1100px; }
   .why-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 14px; padding: 32px 28px; transition: background 0.2s,border-color 0.2s; }
-  .why-card:hover { background: rgba(255,255,255,0.07); border-color: rgba(212,168,75,0.25); }
-  .why-icon { width: 48px; height: 48px; background: rgba(212,168,75,0.12); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: 20px; }
+  .why-card:hover { background: rgba(255,255,255,0.07); border-color: rgba(124,58,237,0.25); }
+  .why-icon { width: 48px; height: 48px; background: rgba(124,58,237,0.12); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: 20px; }
   .why-title { font-size: 17px; font-weight: 600; color: var(--white); margin-bottom: 10px; }
   .why-desc { font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.7; }
 
@@ -148,7 +148,7 @@
 
   /* CTA */
   .cta-section { background: var(--navy); text-align: center; padding: 90px 5%; position: relative; overflow: hidden; }
-  .cta-section::before { content: ''; position: absolute; top: -80px; left: 50%; transform: translateX(-50%); width: 500px; height: 500px; border-radius: 50%; border: 1px solid rgba(212,168,75,0.1); pointer-events: none; }
+  .cta-section::before { content: ''; position: absolute; top: -80px; left: 50%; transform: translateX(-50%); width: 500px; height: 500px; border-radius: 50%; border: 1px solid rgba(124,58,237,0.1); pointer-events: none; }
   .cta-section h2 { color: var(--white); max-width: 600px; margin: 0 auto 16px; }
   .cta-section .section-label { color: var(--gold); }
   .cta-section p { color: rgba(255,255,255,0.55); font-size: 17px; font-weight: 300; margin-bottom: 36px; line-height: 1.65; }
@@ -173,7 +173,7 @@
   textarea { resize: vertical; min-height: 100px; }
   .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   .btn-form { width: 100%; background: var(--navy); color: var(--white); padding: 14px; border: none; border-radius: 6px; font-family: 'DM Sans',sans-serif; font-size: 15px; font-weight: 600; cursor: pointer; transition: background 0.2s; margin-top: 8px; letter-spacing: 0.3px; }
-  .btn-form:hover { background: var(--gold); color: var(--navy-deep); }
+  .btn-form:hover { background: var(--gold); color: #fff; }
 
   /* Social / Instagram QR */
   .social-links { display: flex; gap: 16px; align-items: center; margin-top: 32px; }
@@ -182,7 +182,7 @@
   .social-icon { font-size: 18px; }
   
   /* FOOTER */
-  footer { background: var(--navy-deep); padding: 60px 5% 30px; border-top: 1px solid rgba(212,168,75,0.1); }
+  footer { background: var(--navy-deep); padding: 60px 5% 30px; border-top: 1px solid rgba(124,58,237,0.1); }
   .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 48px; max-width: 1200px; }
   .footer-brand p { color: rgba(255,255,255,0.45); font-size: 14px; line-height: 1.7; margin-top: 14px; font-weight: 300; }
   .footer-logo img { height: 64px; width: auto; object-fit: contain; }
@@ -192,15 +192,15 @@
   .footer-col ul a:hover { color: var(--gold); }
   .footer-social { display: flex; gap: 12px; margin-top: 18px; }
   .footer-social a { width: 36px; height: 36px; border-radius: 8px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; font-size: 16px; text-decoration: none; transition: background 0.2s, border-color 0.2s; }
-  .footer-social a:hover { background: rgba(212,168,75,0.15); border-color: var(--gold); }
+  .footer-social a:hover { background: rgba(124,58,237,0.15); border-color: var(--gold); }
   .footer-bottom { border-top: 1px solid rgba(255,255,255,0.07); padding-top: 24px; display: flex; justify-content: space-between; align-items: center; max-width: 1200px; }
   .footer-bottom p { font-size: 13px; color: rgba(255,255,255,0.25); }
 
   /* WhatsApp float */
   .whatsapp-float { position: fixed; bottom: 28px; right: 28px; z-index: 200; width: 54px; height: 54px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(37,211,102,0.4); text-decoration: none; font-size: 26px; transition: transform 0.2s, box-shadow 0.2s; }
   .whatsapp-float:hover { transform: scale(1.08); box-shadow: 0 8px 28px rgba(37,211,102,0.55); }
-  .eligibility-float { position: fixed; bottom: 28px; left: 28px; z-index: 200; background: var(--gold); color: var(--navy-deep); font-weight: 700; font-size: 14px; padding: 14px 22px; border-radius: 30px; text-decoration: none; box-shadow: 0 6px 20px rgba(212,168,75,0.45); transition: transform 0.2s, box-shadow 0.2s, background 0.2s; display: inline-flex; align-items: center; gap: 8px; }
-  .eligibility-float:hover { background: var(--gold-light); transform: scale(1.04); box-shadow: 0 8px 28px rgba(212,168,75,0.6); }
+  .eligibility-float { position: fixed; bottom: 28px; left: 28px; z-index: 200; background: var(--gold); color: #fff; font-weight: 700; font-size: 14px; padding: 14px 22px; border-radius: 30px; text-decoration: none; box-shadow: 0 6px 20px rgba(124,58,237,0.45); transition: transform 0.2s, box-shadow 0.2s, background 0.2s; display: inline-flex; align-items: center; gap: 8px; }
+  .eligibility-float:hover { background: #6d28d9; color: #fff; transform: scale(1.04); box-shadow: 0 8px 28px rgba(124,58,237,0.6); }
   @media (max-width: 600px) { .eligibility-float { font-size: 12px; padding: 11px 16px; left: 16px; bottom: 90px; } .whatsapp-float { bottom: 16px; right: 16px; } }
 
   /* Animations */
@@ -237,7 +237,7 @@
   margin: 0 auto;
 }
 .section-label {
-  color: #1a6b3a;
+  color: #5b21b6;
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 2px;
@@ -247,7 +247,7 @@
 .section-title {
   font-size: 32px;
   font-weight: 800;
-  color: #1a6b3a;
+  color: #5b21b6;
   margin-bottom: 10px;
 }
 .section-sub {
@@ -274,7 +274,7 @@
 .blog-tag {
   display: inline-block;
   background: #e8f0fe;
-  color: #1a6b3a;
+  color: #5b21b6;
   font-size: 11px;
   font-weight: 700;
   padding: 4px 10px;
@@ -286,7 +286,7 @@
 .blog-title {
   font-size: 17px;
   font-weight: 700;
-  color: #1a6b3a;
+  color: #5b21b6;
   margin-bottom: 10px;
   line-height: 1.4;
 }
@@ -302,7 +302,7 @@
   margin-bottom: 15px;
 }
 .blog-link {
-  color: #1a6b3a;
+  color: #5b21b6;
   font-size: 14px;
   font-weight: 600;
   text-decoration: none;
@@ -314,7 +314,7 @@
   margin-top: 40px;
 }
 .btn-blog {
-  background: #1a6b3a;
+  background: #5b21b6;
   color: white;
   padding: 14px 30px;
   border-radius: 8px;
@@ -323,7 +323,7 @@
   font-size: 15px;
 }
 .btn-blog:hover {
-  background: #1a6b3a;
+  background: #5b21b6;
 }
  /* ABOUT SECTION */
 .about-section {
@@ -369,7 +369,7 @@
 .about-value h3 {
   font-size: 15px;
   font-weight: 700;
-  color: #1a6b3a;
+  color: #5b21b6;
   margin-bottom: 2px;
 }
 .about-value p {
@@ -379,7 +379,7 @@
 }
 .btn-about {
   display: inline-block;
-  background: #1a6b3a;
+  background: #5b21b6;
   color: white;
   padding: 14px 28px;
   border-radius: 8px;
@@ -407,7 +407,7 @@
 .about-stat h3 {
   font-size: 32px;
   font-weight: 800;
-  color: #1a6b3a;
+  color: #5b21b6;
   margin-bottom: 6px;
 }
 .about-stat p {
@@ -470,7 +470,7 @@
 .faq-question span {
   font-size: 20px;
   font-weight: 400;
-  color: #1a6b3a;
+  color: #5b21b6;
 }
 .faq-answer {
   display: none;
@@ -565,7 +565,7 @@
 </section>
    <section style="padding:70px 5%; background:#f8f8f8;">
   <div style="max-width:1200px; margin:auto; text-align:center;">
-<h2 style="color:#1a6b3a; margin-bottom:15px;">
+<h2 style="color:#5b21b6; margin-bottom:15px;">
   Why Students Choose Universe Admissions
 </h2>
 
@@ -607,7 +607,7 @@
 
 <div style="max-width:1200px; margin:auto;">
 
-<h2 style="text-align:center; color:#1a6b3a; margin-bottom:15px;">
+<h2 style="text-align:center; color:#5b21b6; margin-bottom:15px;">
 Featured Universities
 </h2>
 
@@ -698,7 +698,7 @@ Explore leading online universities and programs across India.
 <section style="padding:70px 5%;">
 
   <div style="max-width:1200px; margin:auto;">
-<h2 style="text-align:center; color:#1a6b3a; margin-bottom:15px;">
+<h2 style="text-align:center; color:#5b21b6; margin-bottom:15px;">
   Popular Admission Guides
 </h2>
 
@@ -710,7 +710,7 @@ Explore leading online universities and programs across India.
 
   <a href="amity-online-mba-fees-2026.html" style="text-decoration:none;">
     <div style="background:white;padding:25px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,0.08);height:170px;">
-      <h3 style="color:#1a6b3a;">Amity Online MBA Fees 2026</h3>
+      <h3 style="color:#5b21b6;">Amity Online MBA Fees 2026</h3>
       <p style="color:#666;">Eligibility, fees, duration and admission process.</p>
       <strong style="color:#755500;">Read Guide →</strong>
     </div>
@@ -718,7 +718,7 @@ Explore leading online universities and programs across India.
 
   <a href="lpu-online-mba-admission-process-2026.html" style="text-decoration:none;">
     <div style="background:white;padding:25px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,0.08);height:170px;">
-      <h3 style="color:#1a6b3a;">LPU Online MBA Admission Process 2026</h3>
+      <h3 style="color:#5b21b6;">LPU Online MBA Admission Process 2026</h3>
       <p style="color:#666;">Admission steps, eligibility and course details.</p>
       <strong style="color:#755500;">Read Guide →</strong>
     </div>
@@ -726,28 +726,28 @@ Explore leading online universities and programs across India.
 
   <a href="jain-online-mba-eligibility-2026.html" style="text-decoration:none;">
     <div style="background:white;padding:25px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,0.08);height:170px;">
-      <h3 style="color:#1a6b3a;">Jain Online MBA Eligibility 2026</h3>
+      <h3 style="color:#5b21b6;">Jain Online MBA Eligibility 2026</h3>
       <p style="color:#666;">Eligibility, admission process and specializations.</p>
       <strong style="color:#755500;">Read Guide →</strong>
     </div>
   </a>
 <a href="nmims-online-mba-fees-2026.html" style="text-decoration:none;">
   <div style="background:white;padding:25px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,0.08);height:170px;">
-    <h3 style="color:#1a6b3a;">NMIMS Online MBA Fees 2026</h3>
+    <h3 style="color:#5b21b6;">NMIMS Online MBA Fees 2026</h3>
     <p style="color:#666;">Fees, eligibility, duration and admission process.</p>
     <strong style="color:#755500;">Read Guide →</strong>
   </div>
 </a>
 <a href="online-mba-admission-2026.html" style="text-decoration:none;">
   <div style="background:white;padding:25px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,0.08);height:170px;">
-    <h3 style="color:#1a6b3a;">Online MBA Admission 2026</h3>
+    <h3 style="color:#5b21b6;">Online MBA Admission 2026</h3>
     <p style="color:#666;">Complete guide covering eligibility, fees and top universities.</p>
     <strong style="color:#755500;">Read Guide →</strong>
   </div>
 </a>
     <a href="online-mba-university-comparison-2026.html" style="text-decoration:none;">
   <div style="background:white;padding:25px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,0.08);height:170px;">
-    <h3 style="color:#1a6b3a;">Online MBA University Comparison 2026</h3>
+    <h3 style="color:#5b21b6;">Online MBA University Comparison 2026</h3>
     <p style="color:#666;">Compare NMIMS, Amity, LPU, Jain, IGNOU and more.</p>
     <strong style="color:#755500;">Read Guide →</strong>
   </div>
@@ -1287,7 +1287,7 @@ document.getElementById('counsellingForm').addEventListener('submit', function(e
   display: block;
   width: 25px;
   height: 2px;
-  background: #1a6b3a;
+  background: #5b21b6;
   border-radius: 2px;
   transition: 0.3s;
 }
@@ -1315,7 +1315,7 @@ document.getElementById('counsellingForm').addEventListener('submit', function(e
     border-bottom: 1px solid #f0f0f0;
   }
   #navMenu li a {
-    color: #1a6b3a !important;
+    color: #5b21b6 !important;
     font-size: 15px !important;
   }
 }

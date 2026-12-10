@@ -20,14 +20,6 @@
   let suppressFocusOpen = false;
   let openedByHover = false;
 
-  function initials(university) {
-    const acronym = university.shortName.match(/\b[A-Z]{2,5}\b/);
-    if (acronym) return acronym[0];
-    const words = university.shortName.replace(/[^a-zA-Z0-9 ]/g, "").split(/\s+/).filter(Boolean);
-    if (words.length > 1) return `${words[0][0]}${words[1][0]}`.toUpperCase();
-    return university.shortName.slice(0, 2).toUpperCase();
-  }
-
   function render() {
     const query = search.value.trim().toLocaleLowerCase();
     const visibleUniversities = universities.filter((university) => {
@@ -61,7 +53,6 @@
         const logo = document.createElement("span");
         logo.className = "university-logo";
         logo.setAttribute("aria-hidden", "true");
-        logo.textContent = initials(university);
 
         if (university.logoUrl) {
           const image = document.createElement("img");
@@ -73,8 +64,8 @@
 
         const name = document.createElement("span");
         name.className = "university-name";
-        name.textContent = university.shortName;
-        heading.append(logo, name);
+        name.textContent = university.name;
+        heading.append(logo);
 
         const status = document.createElement("span");
         status.className = `university-status${university.admissionStatus === "Closing Soon" ? " is-closing" : ""}`;
@@ -90,9 +81,9 @@
         programCount.className = "university-program-count";
         programCount.textContent = Number.isInteger(university.programCount)
           ? `${university.programCount} Programs`
-          : "Program count unverified";
+          : "See program details";
 
-        link.append(heading, status, tier, programCount);
+        link.append(heading, name, status, tier, programCount);
 
         const brochure = document.createElement("button");
         brochure.type = "button";
@@ -114,12 +105,14 @@
   function openMenu() {
     menu.hidden = false;
     trigger.setAttribute("aria-expanded", "true");
+    document.body.classList.add("university-menu-open");
   }
 
   function closeMenu(returnFocus) {
     menu.hidden = true;
     trigger.setAttribute("aria-expanded", "false");
     openedByHover = false;
+    document.body.classList.remove("university-menu-open");
     if (returnFocus) {
       suppressFocusOpen = true;
       trigger.focus();
@@ -134,6 +127,13 @@
     if (menu.hidden) openMenu();
     else if (openedByHover) openedByHover = false;
     else closeMenu(false);
+  });
+
+  const mobileMenuToggle = document.querySelector(".menu-toggle");
+  mobileMenuToggle.addEventListener("click", () => {
+    if (!desktopQuery.matches && mobileMenuToggle.getAttribute("aria-expanded") === "false") {
+      closeMenu(false);
+    }
   });
 
   trigger.addEventListener("pointerdown", () => {

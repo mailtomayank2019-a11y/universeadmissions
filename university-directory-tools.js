@@ -12,15 +12,6 @@
   const panels = Array.from(document.querySelectorAll("[data-tool-panel]"));
   let activeTier = "All";
 
-  function initials(university) {
-    const acronym = university.shortName.match(/\b[A-Z]{2,5}\b/);
-    if (acronym) return acronym[0];
-    const words = university.shortName.replace(/[^a-zA-Z0-9 ]/g, "").split(/\s+/).filter(Boolean);
-    return words.length > 1
-      ? `${words[0][0]}${words[1][0]}`.toUpperCase()
-      : university.shortName.slice(0, 2).toUpperCase();
-  }
-
   function currency(value) {
     return new Intl.NumberFormat("en-IN", {
       style: "currency",
@@ -95,10 +86,6 @@
 
       const logoBox = document.createElement("span");
       logoBox.className = "uni-logo-box";
-      const fallback = document.createElement("span");
-      fallback.className = "uni-badge-text";
-      fallback.textContent = initials(university);
-      logoBox.append(fallback);
 
       if (university.logoUrl) {
         const image = document.createElement("img");
@@ -115,7 +102,7 @@
 
       const name = document.createElement("span");
       name.className = "uni-card-name";
-      name.textContent = university.shortName;
+      name.textContent = university.name;
 
       const details = document.createElement("span");
       details.className = "uni-card-loc";
@@ -128,7 +115,7 @@
       programCount.className = "uni-card-loc";
       programCount.textContent = Number.isInteger(university.programCount)
         ? `${university.programCount} listed programs`
-        : "Program count unverified";
+        : "See program details";
 
       const action = document.createElement("span");
       action.className = "uni-card-btn";

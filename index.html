@@ -201,14 +201,14 @@
     .university-card-link { display: flex; min-height: 116px; height: 100%; flex-direction: column; border: 1px solid #e4eaf1; border-radius: 10px; padding: 13px; color: inherit; text-decoration: none; transition: border-color 150ms ease, box-shadow 150ms ease, transform 150ms ease; }
     .university-card-link:hover,
     .university-card-link:focus-visible { transform: translateY(-2px); border-color: #A78BFA; box-shadow: 0 8px 20px rgba(10, 37, 64, .08); text-decoration: none; }
-    .university-card-heading { display: flex; align-items: center; gap: 10px; min-width: 0; }
-    .university-logo { display: grid; width: 40px; height: 40px; flex: 0 0 40px; place-items: center; overflow: hidden; border: 1px solid #DDD6FE; border-radius: 8px; background: #fff; color: #5B21B6; font-size: 12px; font-weight: 800; }
+    .university-card-heading { display: flex; align-items: center; justify-content: center; min-width: 0; }
+    .university-logo { display: grid; width: 40px; height: 40px; flex: 0 0 40px; place-items: center; overflow: hidden; border: 1px solid #DDD6FE; border-radius: 8px; background: #F8FAFC; }
     .university-logo img { display: block; width: 100%; height: 100%; padding: 4px; object-fit: contain; }
-    .university-name { overflow: hidden; color: #142b45; font-size: 13px; font-weight: 750; line-height: 1.35; text-overflow: ellipsis; }
-    .university-status { display: inline-flex; align-items: center; align-self: flex-start; margin: 10px 0 0 50px; border-radius: 999px; background: #eef6ff; padding: 3px 8px; color: #285d91; font-size: 10px; font-weight: 700; line-height: 1.5; }
+    .university-name { display: block; margin-top: 9px; color: #142b45; font-size: 13px; font-weight: 750; line-height: 1.35; text-align: center; }
+    .university-status { display: inline-flex; align-items: center; align-self: center; margin: 10px 0 0; border-radius: 999px; background: #eef6ff; padding: 3px 8px; color: #285d91; font-size: 10px; font-weight: 700; line-height: 1.5; }
     .university-status.is-closing { background: #F3E8FF; color: #6D28D9; }
-    .university-program-count { display: inline-flex; align-self: flex-start; margin: auto 0 0 50px; border-radius: 999px; background: #f2f6fa; padding: 4px 8px; color: #526174; font-size: 10px; font-weight: 700; }
-    .university-tier-badge { display: inline-flex; align-self: flex-start; margin: 8px 0 0 50px; border: 1px solid #DDD6FE; border-radius: 999px; background: #FBF8FF; padding: 2px 7px; color: #5B21B6; font-size: 9px; font-weight: 750; }
+    .university-program-count { display: inline-flex; align-self: center; margin: auto 0 0; border-radius: 999px; background: #f2f6fa; padding: 4px 8px; color: #526174; font-size: 10px; font-weight: 700; }
+    .university-tier-badge { display: inline-flex; align-self: center; margin: 8px 0 0; border: 1px solid #DDD6FE; border-radius: 999px; background: #FBF8FF; padding: 2px 7px; color: #5B21B6; font-size: 9px; font-weight: 750; }
     .university-card-brochure { position: absolute; top: 68px; right: 12px; min-height: 30px; border: 0; border-radius: 6px; background: #F3E8FF; padding: 5px 8px; color: #5B21B6; font-size: 10px; font-weight: 750; cursor: pointer; opacity: 0; transition: opacity 150ms ease; }
     .university-menu-card:hover .university-card-brochure,
     .university-menu-card:focus-within .university-card-brochure { opacity: 1; }
@@ -409,24 +409,11 @@
       justify-content: center;
       border-radius: 8px;
       padding: 4px;
-      background: #FAFBFC;
+      background: #F8FAFC;
       border: 1px solid var(--border-color);
       overflow: hidden;
     }
     .uni-logo-box img { display: block; width: 100%; height: 100%; max-width: 100%; max-height: 100%; object-fit: contain; }
-    .uni-logo-box .uni-badge-text {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 13px;
-      font-weight: 800;
-      color: #5B21B6;
-      letter-spacing: 0.5px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 100%;
-      height: 100%;
-      border-radius: 6px;
-    }
 
     .uni-card-name { font-size: 14px; font-weight: 700; color: var(--primary-navy); margin-bottom: 3px; line-height: 1.3; }
     .uni-card-loc { font-size: 11px; color: var(--text-muted); margin-bottom: 12px; }
@@ -619,20 +606,15 @@
       width: 48px;
       height: 48px;
       border-radius: 8px;
-      background: var(--brand-blue-soft);
+      background: #F8FAFC;
       border: 1px solid var(--border-color);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-weight: 800;
-      color: var(--brand-blue);
-      font-size: 13px;
       flex-shrink: 0;
-      font-family: 'Space Grotesk', sans-serif;
     }
     .premier-card[href] { color: inherit; text-decoration: none; }
     .prem-logo-box img { position: relative; z-index: 1; display: block; width: 100%; height: 100%; object-fit: contain; }
-    .prem-fallback { position: absolute; inset: 0; display: grid; place-items: center; color: #5B21B6; }
     .institution-title-link { color: inherit; text-decoration: none; }
     .institution-title-link:hover { color: var(--brand-blue); text-decoration: underline; text-underline-offset: 2px; }
     .prem-title { font-size: 16px; font-weight: 800; color: var(--primary-navy); }
@@ -874,6 +856,10 @@
       text-decoration: none;
       box-shadow: 0 4px 14px rgba(124,58,237,0.28);
       z-index: 1000;
+    }
+    body.university-menu-open .fl-eligibility {
+      visibility: hidden;
+      pointer-events: none;
     }
 
     @media (max-width: 992px) {
@@ -1835,7 +1821,7 @@
     <div class="premier-card" id="iit-executive-certifications">
       <div>
         <div class="prem-header">
-          <div class="prem-logo-box"><span class="prem-fallback">IIT</span><img src="iit.png" alt="IIT executive certifications logo" loading="lazy" onerror="this.remove()" /></div>
+          <div class="prem-logo-box"><img src="iit.png" alt="IIT executive certifications logo" loading="lazy" onerror="this.remove()" /></div>
           <div>
             <div class="prem-title">IIT Executive Certifications</div>
             <div class="prem-subtitle">Tech, AI, Data Science &amp; FinTech</div>
@@ -1854,7 +1840,7 @@
     <div class="premier-card" id="spjimr-executive-pgdm">
       <div>
         <div class="prem-header">
-          <div class="prem-logo-box"><span class="prem-fallback">SPJ</span><img src="spjimr.png" alt="SPJIMR executive PGDM logo" loading="lazy" onerror="this.remove()" /></div>
+          <div class="prem-logo-box"><img src="spjimr.png" alt="SPJIMR executive PGDM logo" loading="lazy" onerror="this.remove()" /></div>
           <div>
             <div class="prem-title">SPJIMR Executive PGDM</div>
             <div class="prem-subtitle">Top-5 Indian Business School</div>
