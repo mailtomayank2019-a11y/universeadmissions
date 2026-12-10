@@ -37,10 +37,10 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "EducationalOrganization",
+    "@type": ["EducationalOrganization", "Organization"],
     "name": "Universe Admissions",
-    "url": "https://universeadmissions.com",
-    "logo": "https://universeadmissions.com/logo.png",
+    "url": "https://www.universeadmissions.com",
+    "logo": "https://www.universeadmissions.com/logo.png",
     "description": "Free counselling for online degrees and premier executive education programs across India.",
     "telephone": "+91-8595462696",
     "email": "connect@universeadmissions.com"
@@ -50,7 +50,7 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -78,8 +78,8 @@
       --status-open-text: #5B21B6;
       --status-soon-bg: #F3E8FF;
       --status-soon-text: #6D28D9;
-      --status-trend-bg: #EAF2FD;
-      --status-trend-text: #1967D2;
+      --status-trend-bg: #F3E8FF;
+      --status-trend-text: #5B21B6;
       --status-popular-bg: #F4EBFD;
       --status-popular-text: #7E22CE;
 
@@ -264,7 +264,7 @@
       margin-bottom: 16px;
     }
     .hero-title {
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: 'Plus Jakarta Sans', sans-serif;
       font-size: clamp(32px, 3.8vw, 48px);
       color: var(--primary-navy);
       line-height: 1.18;
@@ -314,7 +314,7 @@
       padding-top: 20px;
       border-top: 1px solid var(--border-color);
     }
-    .metric-val { font-size: 24px; font-weight: 800; color: var(--primary-navy); font-family: 'Space Grotesk', sans-serif; font-variant-numeric: tabular-nums; }
+    .metric-val { font-size: 24px; font-weight: 800; color: var(--primary-navy); font-family: 'Plus Jakarta Sans', sans-serif; font-variant-numeric: tabular-nums; }
     .metric-val span { color: var(--accent-warm); }
     .metric-lbl { font-size: 11.5px; color: var(--text-muted); font-weight: 600; text-transform: uppercase; margin-top: 2px; }
 
@@ -358,7 +358,7 @@
     .section-wrap { padding: 60px 5%; }
     .sec-header { text-align: center; max-width: 720px; margin: 0 auto 36px; }
     .sec-tag { font-size: 11.5px; font-weight: 800; text-transform: uppercase; color: var(--brand-blue); letter-spacing: 1px; margin-bottom: 6px; display: block; }
-    .sec-title { font-family: 'Space Grotesk', sans-serif; font-size: clamp(24px, 2.8vw, 34px); color: var(--primary-navy); font-weight: 700; margin-bottom: 8px; }
+    .sec-title { font-family: 'Plus Jakarta Sans', sans-serif; font-size: clamp(24px, 2.8vw, 34px); color: var(--primary-navy); font-weight: 700; margin-bottom: 8px; }
     .sec-desc { font-size: 14.5px; color: var(--text-muted); }
 
     /* SECTION 1: DEDICATED DISTINCT LOGOS (NO DUPLICATES/NO OVERLAP) */
@@ -647,23 +647,19 @@
       border-bottom: 1px solid var(--border-color);
     }
     .reviews-wrap {
-      display: flex;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 20px;
-      width: max-content;
-      animation: scrollReviews 36s linear infinite;
-    }
-    .reviews-wrap:hover { animation-play-state: paused; }
-    @keyframes scrollReviews {
-      0% { transform: translateX(0); }
-      100% { transform: translateX(-50%); }
+      width: min(1240px, 100%);
+      margin: 0 auto;
+      padding: 0 20px;
     }
     .rev-card {
       background: #FFFFFF;
       border: 1px solid var(--border-color);
       border-radius: var(--radius-md);
       padding: 18px 20px;
-      width: 330px;
-      flex-shrink: 0;
+      min-width: 0;
       box-shadow: var(--shadow-subtle);
     }
     .rev-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
@@ -728,7 +724,7 @@
       padding: 32px;
       box-shadow: var(--shadow-subtle);
     }
-    .cs-title { font-size: 20px; font-weight: 800; color: var(--primary-navy); margin-bottom: 4px; font-family: 'Space Grotesk', sans-serif; }
+    .cs-title { font-size: 20px; font-weight: 800; color: var(--primary-navy); margin-bottom: 4px; font-family: 'Plus Jakarta Sans', sans-serif; }
     .cs-sub { font-size: 13px; color: var(--text-muted); margin-bottom: 20px; }
     .cs-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
     .cs-group { margin-bottom: 12px; }
@@ -824,7 +820,7 @@
       color: #FFFFFF;
       font-size: 15px;
       font-weight: 800;
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: 'Plus Jakarta Sans', sans-serif;
       letter-spacing: -0.3px;
     }
     .f-col h3 { font-size: 13px; font-weight: 800; color: #C4B5FD; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 14px; }
@@ -951,18 +947,18 @@
       .uni-directory-filter { padding: 6px 9px; font-size: 11px; }
     }
   </style>
-  <link rel="canonical" href="https://universeadmissions.com/">
+  <link rel="canonical" href="https://www.universeadmissions.com/">
   <meta property="og:title" content="Universe Admissions — Premium Universities &amp; Premier Institutions">
   <meta property="og:description" content="Compare top-notch universities, courses and premier institutions in India, including UGC-DEB online degrees and executive education from IIMs, IITs, SPJIMR and leading universities.">
-  <meta property="og:url" content="https://universeadmissions.com/">
+  <meta property="og:url" content="https://www.universeadmissions.com/">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://universeadmissions.com/logo.png">
+  <meta property="og:image" content="https://www.universeadmissions.com/logo.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Universe Admissions — Premium Universities &amp; Premier Institutions">
   <meta name="twitter:description" content="Compare top-notch universities, courses and premier institutions in India, including UGC-DEB online degrees and executive education from IIMs, IITs, SPJIMR and leading universities.">
-  <meta name="twitter:image" content="https://universeadmissions.com/logo.png">
+  <meta name="twitter:image" content="https://www.universeadmissions.com/logo.png">
   <link rel="stylesheet" href="site.css">
-  <script type="application/ld+json">{"isPartOf":{"url":"https://universeadmissions.com/","name":"Universe Admissions","@type":"WebSite"},"name":"Universe Admissions — Premium Universities \u0026 Premier Institutions","@context":"https://schema.org","description":"Compare top-notch universities, courses and premier institutions in India, including UGC-DEB online degrees and executive education from IIMs, IITs, SPJIMR and leading universities.","@type":"WebPage","url":"https://universeadmissions.com/"}</script>
+  <script type="application/ld+json">{"isPartOf":{"url":"https://www.universeadmissions.com/","name":"Universe Admissions","@type":"WebSite"},"name":"Universe Admissions — Premium Universities \u0026 Premier Institutions","@context":"https://schema.org","description":"Compare top-notch universities, courses and premier institutions in India, including UGC-DEB online degrees and executive education from IIMs, IITs, SPJIMR and leading universities.","@type":"WebPage","url":"https://www.universeadmissions.com/"}</script>
 </head>
 <body>
 
@@ -1781,9 +1777,9 @@
       <div>
         <div class="prem-header">
           <div class="prem-logo-box"><img src="iim-ahmedabad.jpg" alt="IIM Ahmedabad logo" loading="lazy" /></div>
-          <div><div class="prem-title">IIM Ahmedabad</div><div class="prem-subtitle">Executive &amp; online program enquiries</div></div>
+          <div><div class="prem-title">IIM Ahmedabad</div><div class="prem-subtitle">3TP Senior Leaders Programme · IIMA campus</div></div>
         </div>
-        <p class="prem-desc">View the institute-specific program enquiry page and confirm current executive offerings.</p>
+        <p class="prem-desc">A 23-day senior-leadership programme delivered in two in-person modules at IIMA; the listed 2027 application deadline is 21 December 2026.</p>
       </div>
       <span class="tp-btn-primary">View Programs →</span>
     </a>
@@ -1792,9 +1788,9 @@
       <div>
         <div class="prem-header">
           <div class="prem-logo-box"><img src="iim-indore.png" alt="IIM Indore logo" loading="lazy" /></div>
-          <div><div class="prem-title">IIM Indore</div><div class="prem-subtitle">Master of Management Studies</div></div>
+          <div><div class="prem-title">IIM Indore</div><div class="prem-subtitle">PGPMX · 25th batch</div></div>
         </div>
-        <p class="prem-desc">MMS for working professionals. The site currently lists a two-year blended cohort.</p>
+        <p class="prem-desc">The two-year PGPMX lists alternate-weekend classes at the Powai, Mumbai campus, with an Indore campus module and international immersion; February 2027 start.</p>
       </div>
       <span class="tp-btn-primary">View Programs →</span>
     </a>
@@ -1803,9 +1799,9 @@
       <div>
         <div class="prem-header">
           <div class="prem-logo-box"><img src="iim-kozhikode.png" alt="IIM Kozhikode logo" loading="lazy" /></div>
-          <div><div class="prem-title">IIM Kozhikode</div><div class="prem-subtitle">Senior Management Programme</div></div>
+          <div><div class="prem-title">IIM Kozhikode</div><div class="prem-subtitle">EPGP · Kochi Campus · Batch 14</div></div>
         </div>
-        <p class="prem-desc">SMP details, delivery format, and current cohort information.</p>
+        <p class="prem-desc">A two-year, approximately 740-hour programme with weekday/weekend classes and campus immersions; the page lists Phase I and II deadlines in January and March 2027.</p>
       </div>
       <span class="tp-btn-primary">View Programs →</span>
     </a>
@@ -1814,9 +1810,9 @@
       <div>
         <div class="prem-header">
           <div class="prem-logo-box"><img src="iim-lucknow.jpg" alt="IIM Lucknow logo" loading="lazy" /></div>
-          <div><div class="prem-title">IIM Lucknow</div><div class="prem-subtitle">Executive Sales &amp; Marketing</div></div>
+          <div><div class="prem-title">IIM Lucknow</div><div class="prem-subtitle">PGPWE · 2027–29 · Noida campus</div></div>
         </div>
-        <p class="prem-desc">Executive programme information and current application details.</p>
+        <p class="prem-desc">The working-executives programme lists weekend classes at the Noida campus; Phase 2 dates remain tentative and fees are not published in the cited source.</p>
       </div>
       <span class="tp-btn-primary">View Programs →</span>
     </a>
@@ -1825,9 +1821,9 @@
       <div>
         <div class="prem-header">
           <div class="prem-logo-box"><img src="iim-raipur.jpg" alt="IIM Raipur logo" loading="lazy" /></div>
-          <div><div class="prem-title">IIM Raipur</div><div class="prem-subtitle">Executive MBA</div></div>
+          <div><div class="prem-title">IIM Raipur</div><div class="prem-subtitle">Executive MBA · Batch 06</div></div>
         </div>
-        <p class="prem-desc">Executive MBA information for working professionals and current cohorts.</p>
+        <p class="prem-desc">The 24-month listing describes weekend direct-to-device classes, two residential campus immersions, and a published fee of ₹14,95,000.</p>
       </div>
       <span class="tp-btn-primary">View Programs →</span>
     </a>
@@ -1836,9 +1832,9 @@
       <div>
         <div class="prem-header">
           <div class="prem-logo-box"><img src="iim-visakhapatnam.png" alt="IIM Visakhapatnam logo" loading="lazy" /></div>
-          <div><div class="prem-title">IIM Visakhapatnam</div><div class="prem-subtitle">Executive &amp; online program enquiries</div></div>
+          <div><div class="prem-title">IIM Visakhapatnam</div><div class="prem-subtitle">EMBA · Batch 04</div></div>
         </div>
-        <p class="prem-desc">View institute-specific enquiries and confirm current executive offerings.</p>
+        <p class="prem-desc">The two-year blended EMBA lists weekend learning and campus modules; the institute and partner pages show conflicting cohort dates, so confirm the intake directly.</p>
       </div>
       <span class="tp-btn-primary">View Programs →</span>
     </a>
@@ -1952,21 +1948,6 @@
       <p class="rev-text">"Super responsive team. They guided me through 0% interest monthly EMI options for my degree so I didn't have to burden my parents."</p>
     </div>
 
-    <!-- Duplicate loop for smooth infinite marquee -->
-    <div class="rev-card">
-      <div class="rev-top">
-        <div class="rev-user">
-          <div class="rev-avatar">MS</div>
-          <div>
-            <div class="rev-name">Maitree Sharma</div>
-            <div class="rev-role">Finance Professional</div>
-          </div>
-        </div>
-        <span class="rev-badge">LinkedIn Verified</span>
-      </div>
-      <div class="rev-stars">★★★★★</div>
-      <p class="rev-text">"Enrolled in the executive management course. Universe Admissions verified the university UGC-DEB status and handled documentation without hassle."</p>
-    </div>
   </div>
 </section>
 
@@ -2472,6 +2453,7 @@
     });
   })();
 </script>
+<nav class="site-policy-links" aria-label="Company information"><a href="about.html">About Us</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="verification-methodology.html">Verification Methodology</a></nav>
 </body>
 </html>
 Processed and analyzed in code
