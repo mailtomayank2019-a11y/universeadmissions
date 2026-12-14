@@ -68,10 +68,10 @@
         heading.append(logo);
 
         const status = document.createElement("span");
-        status.className = `university-status${university.admissionStatus === "Closing Soon" ? " is-closing" : ""}`;
+        status.className = `university-status${university.admissionStatus === "Closing Soon" ? " is-closing" : ""}${university.admissionStatus ? "" : " is-unverified"}`;
         status.textContent = university.admissionStatus === "Open"
           ? "Admissions Open"
-          : university.admissionStatus || "Check admission status";
+          : university.admissionStatus || "Status unverified";
 
         const coverage = document.createElement("span");
         coverage.className = "university-coverage-badge";
@@ -81,7 +81,7 @@
         programCount.className = "university-program-count";
         programCount.textContent = Number.isInteger(university.programCount)
           ? `${university.programCount} Programs`
-          : "See program details";
+          : "Program total not published";
 
         link.append(heading, name, status, coverage, programCount);
 

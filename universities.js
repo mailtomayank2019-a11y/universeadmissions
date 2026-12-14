@@ -38,7 +38,7 @@ window.universityDirectory = [
     programCount: null,
     startingFee: null,
     batchCode: null,
-    admissionStatus: "Open",
+    admissionStatus: null,
     brochureUrl: null,
     pageUrl: "nmims-online-university.html"
   },
@@ -86,7 +86,7 @@ window.universityDirectory = [
     programCount: 3,
     startingFee: null,
     batchCode: null,
-    admissionStatus: "Open",
+    admissionStatus: null,
     brochureUrl: null,
     pageUrl: "muj-online-university.html"
   },
@@ -102,7 +102,7 @@ window.universityDirectory = [
     programCount: null,
     startingFee: null,
     batchCode: null,
-    admissionStatus: "Closing Soon",
+    admissionStatus: null,
     brochureUrl: null,
     pageUrl: "upes-online-university.html"
   },
@@ -134,7 +134,7 @@ window.universityDirectory = [
     programCount: 3,
     startingFee: null,
     batchCode: null,
-    admissionStatus: "Open",
+    admissionStatus: null,
     brochureUrl: null,
     pageUrl: "dy-patil-online-university.html"
   },
@@ -166,7 +166,7 @@ window.universityDirectory = [
     programCount: 6,
     startingFee: null,
     batchCode: null,
-    admissionStatus: "Open",
+    admissionStatus: null,
     brochureUrl: null,
     pageUrl: "chandigarh-university-online.html"
   },
@@ -198,7 +198,7 @@ window.universityDirectory = [
     programCount: null,
     startingFee: null,
     batchCode: null,
-    admissionStatus: "Closing Soon",
+    admissionStatus: null,
     brochureUrl: null,
     pageUrl: "uttaranchal-university-online.html"
   },
@@ -214,7 +214,7 @@ window.universityDirectory = [
     programCount: 3,
     startingFee: null,
     batchCode: null,
-    admissionStatus: "Open",
+    admissionStatus: null,
     brochureUrl: null,
     pageUrl: "amity-online-university.html"
   },

@@ -39,8 +39,8 @@
     "@context": "https://schema.org",
     "@type": ["EducationalOrganization", "Organization"],
     "name": "Universe Admissions",
-    "url": "https://www.universeadmissions.com",
-    "logo": "https://www.universeadmissions.com/logo.png",
+    "url": "https://universeadmissions.com",
+    "logo": "https://universeadmissions.com/logo.png",
     "description": "Free counselling for online degrees and premier executive education programs across India.",
     "telephone": "+91-8595462696",
     "email": "connect@universeadmissions.com"
@@ -98,6 +98,10 @@
       line-height: 1.6;
       overflow-x: hidden;
     }
+    button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 3px solid #7C3AED;
+      outline-offset: 2px;
+    }
 
     /* TOP BAR */
     .top-bar {
@@ -119,7 +123,7 @@
     .scholarship-banner:hover .scholarship-track,
     .scholarship-banner:focus-within .scholarship-track,
     .scholarship-banner.is-paused .scholarship-track { animation-play-state: paused; }
-    .scholarship-pause { position: absolute; top: 50%; right: 12px; z-index: 1; min-height: 32px; transform: translateY(-50%); border: 1px solid #C4B5FD; border-radius: 999px; background: #fff; padding: 4px 10px; color: #4C1D95; font-size: 11px; font-weight: 750; cursor: pointer; }
+    .scholarship-pause { position: absolute; top: 50%; right: 12px; z-index: 1; min-width: 44px; min-height: 44px; transform: translateY(-50%); border: 1px solid #C4B5FD; border-radius: 999px; background: #fff; padding: 4px 10px; color: #4C1D95; font-size: 11px; font-weight: 750; cursor: pointer; }
     .scholarship-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
     @keyframes scholarship-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
     @media (max-width: 600px) {
@@ -210,7 +214,7 @@
     .university-menu-search input:focus { border-color: #4285c5; outline: 3px solid rgba(66,133,197,.18); outline-offset: 1px; }
     .university-search-icon { position: absolute; top: 50%; left: 13px; transform: translateY(-50%); color: #687a8e; pointer-events: none; }
     .university-filter-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-    .university-filter-chip { min-height: 32px; border: 1px solid #d8e2ed; border-radius: 999px; background: white; padding: 5px 12px; color: #42566d; font-size: 12px; font-weight: 650; cursor: pointer; }
+    .university-filter-chip { min-height: 44px; border: 1px solid #d8e2ed; border-radius: 999px; background: white; padding: 5px 12px; color: #42566d; font-size: 12px; font-weight: 650; cursor: pointer; }
     .university-filter-chip[aria-pressed="true"] { border-color: #DDD6FE; background: #F3E8FF; color: #5B21B6; }
     .university-menu-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; padding: 16px 20px 20px; }
     .university-menu-card { position: relative; min-width: 0; }
@@ -223,17 +227,18 @@
     .university-name { display: block; margin-top: 9px; color: #142b45; font-size: 13px; font-weight: 750; line-height: 1.35; text-align: center; }
     .university-status { display: inline-flex; align-items: center; align-self: center; margin: 10px 0 0; border-radius: 999px; background: #eef6ff; padding: 3px 8px; color: #285d91; font-size: 10px; font-weight: 700; line-height: 1.5; }
     .university-status.is-closing { background: #F3E8FF; color: #6D28D9; }
+    .university-status.is-unverified { border: 1px solid #DDD6FE; background: #F8FAFC; color: #526174; }
     .university-program-count { display: inline-flex; align-self: center; margin: auto 0 0; border-radius: 999px; background: #f2f6fa; padding: 4px 8px; color: #526174; font-size: 10px; font-weight: 700; }
     .university-coverage-badge { display: inline-flex; align-self: center; margin: 8px 0 0; border: 1px solid #DDD6FE; border-radius: 999px; background: #FBF8FF; padding: 3px 7px; color: #5B21B6; font-size: 9px; font-weight: 750; text-align: center; }
-    .university-card-brochure { position: absolute; top: 68px; right: 12px; min-height: 30px; border: 0; border-radius: 6px; background: #F3E8FF; padding: 5px 8px; color: #5B21B6; font-size: 10px; font-weight: 750; cursor: pointer; opacity: 0; transition: opacity 150ms ease; }
+    .university-card-brochure { position: absolute; top: 68px; right: 12px; min-width: 44px; min-height: 44px; border: 0; border-radius: 6px; background: #F3E8FF; padding: 5px 8px; color: #5B21B6; font-size: 10px; font-weight: 750; cursor: pointer; opacity: 0; transition: opacity 150ms ease; }
     .university-menu-card:hover .university-card-brochure,
     .university-menu-card:focus-within .university-card-brochure { opacity: 1; }
     .university-menu-empty { grid-column: 1 / -1; padding: 30px 12px; color: #687a8e; text-align: center; }
     .university-menu-results { min-height: 18px; padding: 0 22px 11px; color: #687a8e; font-size: 11px; }
     .university-menu-footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; border-top: 1px solid #e8eef5; background: #f8fbff; padding: 14px 20px; }
-    .university-compare-link { display: inline-flex; align-items: center; gap: 7px; color: #5B21B6; font-size: 13px; font-weight: 750; text-decoration: none; }
+    .university-compare-link { display: inline-flex; min-height: 44px; align-items: center; gap: 7px; color: #5B21B6; font-size: 13px; font-weight: 750; text-decoration: none; }
     .university-compare-link:hover { color: #6D28D9; text-decoration: underline; }
-    .university-all-link { color: #526174; font-size: 12px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+    .university-all-link { display: inline-flex; min-height: 44px; align-items: center; color: #526174; font-size: 12px; font-weight: 700; text-decoration: none; white-space: nowrap; }
     .university-all-link:hover { color: #5B21B6; text-decoration: underline; }
 
     /* HERO */
@@ -373,10 +378,10 @@
     .uni-directory-controls { max-width: 1240px; margin: 0 auto 18px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
     .uni-directory-results { max-width: 1240px; margin: -8px auto 12px; color: #625779; font-size: 12px; }
     .uni-directory-filters { display: flex; flex-wrap: wrap; gap: 8px; }
-    .uni-directory-filter { min-height: 36px; border: 1px solid #DDD6FE; border-radius: 999px; background: #fff; padding: 6px 12px; color: #42566d; font-size: 12px; font-weight: 700; cursor: pointer; }
+    .uni-directory-filter { min-height: 44px; border: 1px solid #DDD6FE; border-radius: 999px; background: #fff; padding: 6px 12px; color: #42566d; font-size: 12px; font-weight: 700; cursor: pointer; }
     .uni-directory-filter[aria-pressed="true"] { border-color: #7C3AED; background: #7C3AED; color: #fff; }
     .uni-directory-search { flex: 0 1 270px; }
-    .uni-directory-search input { width: 100%; min-height: 40px; border: 1px solid #DDD6FE; border-radius: 8px; padding: 8px 12px; color: #1e293b; }
+    .uni-directory-search input { width: 100%; min-height: 44px; border: 1px solid #DDD6FE; border-radius: 8px; padding: 8px 12px; color: #1e293b; }
     .uni-directory-search input:focus { border-color: #7C3AED; outline: 3px solid rgba(124,58,237,.18); outline-offset: 1px; }
     .uni-directory-empty { grid-column: 1 / -1; padding: 32px; border: 1px dashed #DDD6FE; border-radius: 12px; color: #526174; text-align: center; }
     .uni-showcase-card {
@@ -413,6 +418,7 @@
     .status-soon { background: var(--status-soon-bg); color: var(--status-soon-text); }
     .status-trending { background: var(--status-trend-bg); color: var(--status-trend-text); }
     .status-popular { background: var(--status-popular-bg); color: var(--status-popular-text); }
+    .status-unverified { background: #F8FAFC; color: #526174; }
     .uni-directory-coverage { display: inline-flex; align-self: center; margin: 0 auto 8px; border: 1px solid #DDD6FE; border-radius: 999px; background: #F3E8FF; padding: 3px 8px; color: #5B21B6; font-size: 10px; font-weight: 750; text-align: center; }
 
     /* Custom Distinct Logo Badges */
@@ -441,7 +447,7 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-height: 42px;
+      min-height: 44px;
       gap: 4px;
       width: 100%;
       border-radius: 6px;
@@ -460,6 +466,7 @@
       grid-template-columns: 260px 1fr;
       gap: 28px;
     }
+    .tp-course-results { grid-column: 2; color: var(--text-muted); font-size: 12px; }
     .tp-sidebar {
       background: #FFFFFF;
       border: 1px solid var(--border-color);
@@ -476,6 +483,7 @@
       text-align: left;
       background: transparent;
       border: none;
+      min-height: 44px;
       padding: 10px 12px;
       border-radius: 6px;
       font-size: 13.5px;
@@ -777,8 +785,13 @@
     }
     .modal-close {
       position: absolute;
-      top: 14px;
-      right: 18px;
+      top: 10px;
+      right: 10px;
+      display: inline-flex;
+      min-width: 44px;
+      min-height: 44px;
+      align-items: center;
+      justify-content: center;
       font-size: 22px;
       background: none;
       border: none;
@@ -877,6 +890,7 @@
     @media (max-width: 992px) {
       .hero-container { grid-template-columns: 1fr; }
       .timespro-layout { grid-template-columns: 1fr; }
+      .tp-course-results { grid-column: 1; }
       .counselling-grid { grid-template-columns: 1fr; }
       .footer-grid { grid-template-columns: 1fr 1fr; }
     }
@@ -887,6 +901,8 @@
       .nav-brand img { height: 48px; }
       .menu-toggle {
         display: inline-flex;
+        min-width: 44px;
+        min-height: 44px;
         align-items: center;
         gap: 8px;
         padding: 8px 12px;
@@ -923,7 +939,7 @@
       .university-menu-title { font-size: 15px; }
       .university-partner-count { padding: 5px 8px; font-size: 10px; }
       .university-filter-chips { gap: 6px; }
-      .university-filter-chip { min-height: 30px; padding: 4px 9px; font-size: 11px; }
+      .university-filter-chip { min-height: 44px; padding: 4px 9px; font-size: 11px; }
       .university-menu-grid { grid-template-columns: 1fr; gap: 7px; padding: 10px; }
       .university-card-link { min-height: 90px; }
       .nav-links .university-card-link { display: flex; padding: 13px; }
@@ -947,18 +963,18 @@
       .uni-directory-filter { padding: 6px 9px; font-size: 11px; }
     }
   </style>
-  <link rel="canonical" href="https://www.universeadmissions.com/">
+  <link rel="canonical" href="https://universeadmissions.com/">
   <meta property="og:title" content="Universe Admissions — Premium Universities &amp; Premier Institutions">
   <meta property="og:description" content="Compare top-notch universities, courses and premier institutions in India, including UGC-DEB online degrees and executive education from IIMs, IITs, SPJIMR and leading universities.">
-  <meta property="og:url" content="https://www.universeadmissions.com/">
+  <meta property="og:url" content="https://universeadmissions.com/">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://www.universeadmissions.com/logo.png">
+  <meta property="og:image" content="https://universeadmissions.com/logo.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Universe Admissions — Premium Universities &amp; Premier Institutions">
   <meta name="twitter:description" content="Compare top-notch universities, courses and premier institutions in India, including UGC-DEB online degrees and executive education from IIMs, IITs, SPJIMR and leading universities.">
-  <meta name="twitter:image" content="https://www.universeadmissions.com/logo.png">
+  <meta name="twitter:image" content="https://universeadmissions.com/logo.png">
   <link rel="stylesheet" href="site.css">
-  <script type="application/ld+json">{"isPartOf":{"url":"https://www.universeadmissions.com/","name":"Universe Admissions","@type":"WebSite"},"name":"Universe Admissions — Premium Universities \u0026 Premier Institutions","@context":"https://schema.org","description":"Compare top-notch universities, courses and premier institutions in India, including UGC-DEB online degrees and executive education from IIMs, IITs, SPJIMR and leading universities.","@type":"WebPage","url":"https://www.universeadmissions.com/"}</script>
+  <script type="application/ld+json">{"isPartOf":{"url":"https://universeadmissions.com/","name":"Universe Admissions","@type":"WebSite"},"name":"Universe Admissions — Premium Universities \u0026 Premier Institutions","@context":"https://schema.org","description":"Compare top-notch universities, courses and premier institutions in India, including UGC-DEB online degrees and executive education from IIMs, IITs, SPJIMR and leading universities.","@type":"WebPage","url":"https://universeadmissions.com/"}</script>
 </head>
 <body>
 
@@ -1127,7 +1143,7 @@
   <div class="uni-showcase-grid" id="universityDirectoryGrid" aria-label="University directory">
     <!-- NMIMS -->
     <a href="nmims-online-university.html" class="uni-showcase-card">
-      <span class="status-badge status-open">Admission Open</span>
+      <span class="status-badge status-unverified">Status unverified</span>
       <div class="uni-logo-box"><img src="nmims.png" alt="NMIMS Online logo" loading="lazy" /></div>
       <div class="uni-card-name">NMIMS NCDOE</div>
       <div class="uni-card-loc">Mumbai · NAAC A+</div>
@@ -1136,7 +1152,7 @@
 
     <!-- Amrita -->
     <a href="amrita-online-university.html" class="uni-showcase-card">
-      <span class="status-badge status-trending">Trending</span>
+      <span class="status-badge status-unverified">Status unverified</span>
       <div class="uni-logo-box">
         <img src="Amrita%20logo.png" alt="Amrita Vishwa Vidyapeetham logo" loading="lazy" />
       </div>
@@ -1147,7 +1163,7 @@
 
     <!-- IMT Ghaziabad -->
     <a href="imt-ghaziabad-online-university.html" class="uni-showcase-card">
-      <span class="status-badge status-popular">Popular</span>
+      <span class="status-badge status-unverified">Status unverified</span>
       <div class="uni-logo-box"><img src="imt-ghaziabad.jpg" alt="IMT Ghaziabad logo" loading="lazy" /></div>
       <div class="uni-card-name">IMT Ghaziabad</div>
       <div class="uni-card-loc">Ghaziabad · Top Distance B-School</div>
@@ -1156,7 +1172,7 @@
 
     <!-- Manipal Online -->
     <a href="muj-online-university.html" class="uni-showcase-card">
-      <span class="status-badge status-open">Admission Open</span>
+      <span class="status-badge status-unverified">Status unverified</span>
       <div class="uni-logo-box"><img src="muj-logo.png" alt="Manipal University Jaipur logo" loading="lazy" /></div>
       <div class="uni-card-name">Online Manipal (MUJ)</div>
       <div class="uni-card-loc">Jaipur · NAAC A+</div>
@@ -1165,7 +1181,7 @@
 
     <!-- UPES Online -->
     <a href="upes-online-university.html" class="uni-showcase-card">
-      <span class="status-badge status-soon">Closing Soon</span>
+      <span class="status-badge status-unverified">Status unverified</span>
       <div class="uni-logo-box"><img src="upes.jpg" alt="UPES logo" loading="lazy" /></div>
       <div class="uni-card-name">UPES Online</div>
       <div class="uni-card-loc">Dehradun · NAAC A</div>
@@ -1174,7 +1190,7 @@
 
     <!-- VIT Online -->
     <a href="vit-online-university.html" class="uni-showcase-card">
-      <span class="status-badge status-trending">Top Ranked</span>
+      <span class="status-badge status-unverified">Status unverified</span>
       <div class="uni-logo-box"><img src="vit.jpg" alt="Vellore Institute of Technology logo" loading="lazy" /></div>
       <div class="uni-card-name">VIT Online</div>
       <div class="uni-card-loc">Vellore · NAAC A++</div>
@@ -1183,7 +1199,7 @@
 
     <!-- DY Patil -->
     <a href="dy-patil-online-university.html" class="uni-showcase-card">
-      <span class="status-badge status-open">Admission Open</span>
+      <span class="status-badge status-unverified">Status unverified</span>
       <div class="uni-logo-box"><img src="dy-patil.png" alt="Dr. D. Y. Patil University logo" loading="lazy" /></div>
       <div class="uni-card-name">DY Patil University</div>
       <div class="uni-card-loc">Navi Mumbai · NAAC A++</div>
@@ -1192,7 +1208,7 @@
 
     <!-- Shoolini -->
     <a href="shoolini-online-university.html" class="uni-showcase-card">
-      <span class="status-badge status-popular">Popular</span>
+      <span class="status-badge status-unverified">Status unverified</span>
       <div class="uni-logo-box"><img src="shoolini.jpg" alt="Shoolini University logo" loading="lazy" /></div>
       <div class="uni-card-name">Shoolini University</div>
       <div class="uni-card-loc">Solan · NAAC A+</div>
@@ -1201,7 +1217,7 @@
 
     <!-- Chandigarh University -->
     <a href="chandigarh-university-online.html" class="uni-showcase-card">
-      <span class="status-badge status-open">Admission Open</span>
+      <span class="status-badge status-unverified">Status unverified</span>
       <div class="uni-logo-box"><img src="cu-logo.png" alt="Chandigarh University logo" loading="lazy" /></div>
       <div class="uni-card-name">Chandigarh University</div>
       <div class="uni-card-loc">Mohali · NAAC A+</div>
@@ -1210,7 +1226,7 @@
 
     <!-- Jain University -->
     <a href="jain-online-university.html" class="uni-showcase-card">
-      <span class="status-badge status-trending">Trending</span>
+      <span class="status-badge status-unverified">Status unverified</span>
       <div class="uni-logo-box"><img src="jain.jpg" alt="Jain University logo" loading="lazy" /></div>
       <div class="uni-card-name">Jain University</div>
       <div class="uni-card-loc">Bangalore · NAAC A++</div>
@@ -1219,7 +1235,7 @@
 
     <!-- Uttaranchal University -->
     <a href="uttaranchal-university-online.html" class="uni-showcase-card">
-      <span class="status-badge status-soon">Closing Soon</span>
+      <span class="status-badge status-unverified">Status unverified</span>
       <div class="uni-logo-box"><img src="uttaranchal-university.jpg" alt="Uttaranchal University logo" loading="lazy" /></div>
       <div class="uni-card-name">Online UU (Uttaranchal)</div>
       <div class="uni-card-loc">Dehradun · NAAC A+</div>
@@ -1228,7 +1244,7 @@
 
     <!-- Amity Online -->
     <a href="amity-online-university.html" class="uni-showcase-card">
-      <span class="status-badge status-open">Admission Open</span>
+      <span class="status-badge status-unverified">Status unverified</span>
       <div class="uni-logo-box"><img src="amity.png" alt="Amity University Online logo" loading="lazy" /></div>
       <div class="uni-card-name">Amity Online</div>
       <div class="uni-card-loc">Noida · NAAC A+</div>
@@ -1328,16 +1344,17 @@
     <aside class="tp-sidebar">
       <h3>Course Categories</h3>
       <ul class="tp-cat-list">
-        <li><button class="tp-cat-btn active" onclick="switchCategory('all', this)">All Programs <span>21</span></button></li>
-        <li><button class="tp-cat-btn" onclick="switchCategory('management', this)">Management &amp; MBA <span>6</span></button></li>
-        <li><button class="tp-cat-btn" onclick="switchCategory('tech', this)">IT, Cloud &amp; MCA <span>4</span></button></li>
-        <li><button class="tp-cat-btn" onclick="switchCategory('ai', this)">AI, GenAI &amp; Analytics <span>4</span></button></li>
-        <li><button class="tp-cat-btn" onclick="switchCategory('diploma', this)">Executive Diplomas &amp; IIMs <span>4</span></button></li>
-        <li><button class="tp-cat-btn" onclick="switchCategory('ug', this)">UG Degrees (BBA/BCA) <span>3</span></button></li>
+        <li><button type="button" class="tp-cat-btn active" data-course-category="all" aria-pressed="true" onclick="switchCategory('all', this)">All Programs <span>21</span></button></li>
+        <li><button type="button" class="tp-cat-btn" data-course-category="management" aria-pressed="false" onclick="switchCategory('management', this)">Management &amp; MBA <span>6</span></button></li>
+        <li><button type="button" class="tp-cat-btn" data-course-category="tech" aria-pressed="false" onclick="switchCategory('tech', this)">IT, Cloud &amp; MCA <span>4</span></button></li>
+        <li><button type="button" class="tp-cat-btn" data-course-category="ai" aria-pressed="false" onclick="switchCategory('ai', this)">AI, GenAI &amp; Analytics <span>4</span></button></li>
+        <li><button type="button" class="tp-cat-btn" data-course-category="diploma" aria-pressed="false" onclick="switchCategory('diploma', this)">Executive Diplomas &amp; IIMs <span>4</span></button></li>
+        <li><button type="button" class="tp-cat-btn" data-course-category="ug" aria-pressed="false" onclick="switchCategory('ug', this)">UG Degrees (BBA/BCA) <span>3</span></button></li>
       </ul>
     </aside>
 
     <!-- Right Course Grid (21 Courses) -->
+    <div class="tp-course-results" id="courseFilterResults" role="status" aria-live="polite"></div>
     <div class="tp-grid" id="tpCourseGrid">
       
       <!-- 1 -->
@@ -1651,7 +1668,7 @@
           <div class="tp-partner">NMIMS · Amity · Jain · MUJ</div>
           <div class="tp-meta">
             <div><span>Eligibility:</span> <strong>10+2 Any Stream (Commerce/Science/Arts)</strong></div>
-            <div><span>Instalment:</span> <strong>From ₹2,800/mo</strong></div>
+            <div><span>Installment:</span> <strong>From ₹2,800/mo</strong></div>
           </div>
         </div>
         <div class="tp-actions">
@@ -2059,7 +2076,7 @@
     <div>
       <span class="sec-tag">1-on-1 Mentorship</span>
       <h2 class="sec-title">Book Your 100% Free Guidance Session</h2>
-      <p class="sec-desc">Get unbiased course shortlists, check eligibility criteria, and verify instalment plans before paying a single rupee.</p>
+      <p class="sec-desc">Get unbiased course shortlists, check eligibility criteria, and verify installment plans before paying a single rupee.</p>
       <div style="margin-top:24px; display:flex; flex-direction:column; gap:12px;">
         <div style="display:flex; align-items:center; gap:10px;">
           <span style="color:#5B21B6; font-size:18px;">✓</span>
@@ -2093,7 +2110,7 @@
 
         <div class="cs-group">
           <label for="phone">Mobile Number *</label>
-          <input type="tel" id="phone" name="phone" placeholder="9876543210" autocomplete="tel" inputmode="tel" required pattern="[6-9][0-9]{9}" />
+          <input type="tel" id="phone" name="phone" placeholder="9876543210" autocomplete="tel" inputmode="tel" required pattern="[6-9][0-9]{9}" title="Enter a valid 10-digit Indian mobile number" />
         </div>
 
         <div class="cs-group">
@@ -2138,7 +2155,7 @@
       </div>
       <div class="cs-group">
         <label for="brochurePhone">WhatsApp / Phone Number *</label>
-        <input type="tel" id="brochurePhone" name="phone" placeholder="9876543210" autocomplete="tel" inputmode="tel" required pattern="[6-9][0-9]{9}" />
+        <input type="tel" id="brochurePhone" name="phone" placeholder="9876543210" autocomplete="tel" inputmode="tel" required pattern="[6-9][0-9]{9}" title="Enter a valid 10-digit Indian mobile number" />
       </div>
       <div class="cs-group">
         <label for="brochureEmail">Email Address</label>
@@ -2276,20 +2293,35 @@
     }
   });
 
-  // TimesPro Category Filter
+  // Course category filters
   function switchCategory(cat, btn) {
-    document.querySelectorAll('.tp-cat-btn').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-
-    const cards = document.querySelectorAll('.tp-card');
-    cards.forEach(card => {
-      if (cat === 'all' || card.getAttribute('data-cat') === cat) {
-        card.style.display = 'flex';
-      } else {
-        card.style.display = 'none';
-      }
+    const buttons = Array.from(document.querySelectorAll('.tp-cat-btn'));
+    buttons.forEach(button => {
+      const selected = button === btn;
+      button.classList.toggle('active', selected);
+      button.setAttribute('aria-pressed', String(selected));
     });
+
+    const cards = Array.from(document.querySelectorAll('.tp-card'));
+    let visibleCount = 0;
+    cards.forEach(card => {
+      const visible = cat === 'all' || card.dataset.cat === cat;
+      card.hidden = !visible;
+      if (visible) visibleCount++;
+    });
+
+    buttons.forEach(button => {
+      const category = button.dataset.courseCategory;
+      const count = category === 'all'
+        ? cards.length
+        : cards.filter(card => card.dataset.cat === category).length;
+      button.querySelector('span').textContent = String(count);
+    });
+    document.getElementById('courseFilterResults').textContent =
+      `Showing ${visibleCount} of ${cards.length} courses`;
   }
+
+  switchCategory('all', document.querySelector('[data-course-category="all"]'));
 
   // Pre-fill enquiry helper
   function setCourseEnquiry(courseName) {
@@ -2310,23 +2342,92 @@
   }
 
   let brochureTrigger = null;
+  let brochureRequestController = null;
+  let leadRequestController = null;
+  let brochureRedirectTimeout = null;
+  let leadRedirectTimeout = null;
+  let scrollPosition = 0;
+  let previousBodyStyles = null;
+  const brochureForm = document.getElementById('brochureForm');
+  const brochureMessage = document.getElementById('modalMsg');
+  const brochureButton = document.getElementById('modalSubmitBtn');
+
+  function normalizeIndianPhone(input) {
+    const digits = input.value.replace(/\D/g, '');
+    const normalized = digits.length === 12 && digits.startsWith('91')
+      ? digits.slice(2)
+      : digits;
+    if (/^[6-9]\d{9}$/.test(normalized)) input.value = normalized;
+  }
+
+  document.querySelectorAll('input[type="tel"]').forEach(input => {
+    input.addEventListener('blur', () => normalizeIndianPhone(input));
+  });
+  document.querySelectorAll('input[type="email"]').forEach(input => {
+    input.addEventListener('blur', () => {
+      input.value = input.value.trim();
+    });
+  });
+
+  function lockPageScroll() {
+    if (previousBodyStyles) return;
+    scrollPosition = window.scrollY;
+    previousBodyStyles = {
+      position: document.body.style.position,
+      top: document.body.style.top,
+      width: document.body.style.width,
+      overflow: document.body.style.overflow
+    };
+    document.body.style.position = 'fixed';
+    document.body.style.top = `-${scrollPosition}px`;
+    document.body.style.width = '100%';
+    document.body.style.overflow = 'hidden';
+  }
+
+  function unlockPageScroll() {
+    if (!previousBodyStyles) return;
+    document.body.style.position = previousBodyStyles.position;
+    document.body.style.top = previousBodyStyles.top;
+    document.body.style.width = previousBodyStyles.width;
+    document.body.style.overflow = previousBodyStyles.overflow;
+    previousBodyStyles = null;
+    window.scrollTo(0, scrollPosition);
+  }
+
+  function resetBrochureForm() {
+    brochureForm.reset();
+    brochureMessage.textContent = '';
+    brochureMessage.style.display = 'none';
+    brochureButton.disabled = false;
+    brochureButton.textContent = 'Instant Download & WhatsApp Brochure →';
+  }
 
   // Brochure Modal Functions
   function openBrochureModal(courseName, institute) {
     brochureTrigger = document.activeElement;
+    if (brochureRequestController) brochureRequestController.abort();
+    resetBrochureForm();
     document.getElementById('modalCourseTitle').textContent = `Download ${courseName} Brochure`;
     document.getElementById('modalCourseInput').value = `Brochure Request: ${courseName} (${institute})`;
     const modal = document.getElementById('brochureModal');
     modal.setAttribute('aria-hidden', 'false');
     modal.classList.add('open');
+    lockPageScroll();
     document.getElementById('brochureName').focus();
   }
 
   function closeBrochureModal() {
     const modal = document.getElementById('brochureModal');
+    if (!modal.classList.contains('open')) return;
     modal.classList.remove('open');
     modal.setAttribute('aria-hidden', 'true');
-    if (brochureTrigger) brochureTrigger.focus();
+    unlockPageScroll();
+    if (brochureRequestController) brochureRequestController.abort();
+    brochureRequestController = null;
+    window.clearTimeout(brochureRedirectTimeout);
+    brochureRedirectTimeout = null;
+    resetBrochureForm();
+    if (brochureTrigger && brochureTrigger.isConnected) brochureTrigger.focus();
   }
 
   // Close modal when clicking background
@@ -2348,7 +2449,10 @@
     const focusable = modal.querySelectorAll('button:not([disabled]), input:not([type="hidden"]):not([disabled]), select:not([disabled]), textarea:not([disabled]), a[href]');
     const first = focusable[0];
     const last = focusable[focusable.length - 1];
-    if (e.shiftKey && document.activeElement === first) {
+    if (!modal.contains(document.activeElement)) {
+      e.preventDefault();
+      first.focus();
+    } else if (e.shiftKey && document.activeElement === first) {
       e.preventDefault();
       last.focus();
     } else if (!e.shiftKey && document.activeElement === last) {
@@ -2357,83 +2461,125 @@
     }
   });
 
-  // Modal Form Submit
-  document.getElementById('brochureForm').addEventListener('submit', function(e) {
+  // Modal form submission
+  brochureForm.addEventListener('submit', async function(e) {
     e.preventDefault();
-    if (!this.reportValidity()) return;
-    const btn = document.getElementById('modalSubmitBtn');
-    const msg = document.getElementById('modalMsg');
-    
-    btn.disabled = true;
-    btn.textContent = 'Sending Brochure Details...';
-
-    const formData = new FormData(this);
-
-    fetch('https://formspree.io/f/mwvyanob', {
-      method: 'POST',
-      body: formData,
-      headers: { 'Accept': 'application/json' }
-    })
-    .then(res => {
-      if (res.ok) {
-        trackEvent('download_brochure_lead', {
-          event_category: 'Brochure',
-          event_label: formData.get('course') || 'General'
-        });
-        msg.style.display = 'block';
-        msg.style.color = '#5B21B6';
-        msg.textContent = 'Brochure request received! Redirecting...';
-        setTimeout(() => {
-          window.location.href = 'thank-you.html';
-        }, 1200);
-      } else {
-        throw new Error();
-      }
-    })
-    .catch(() => {
-      msg.style.display = 'block';
-      msg.style.color = '#DC2626';
-      msg.textContent = 'Error. Please chat on WhatsApp directly for the brochure.';
-      btn.disabled = false;
-      btn.textContent = 'Instant Download & WhatsApp Brochure →';
+    this.querySelectorAll('input[type="tel"]').forEach(normalizeIndianPhone);
+    this.querySelectorAll('input[type="email"]').forEach(input => {
+      input.value = input.value.trim();
     });
+    if (!this.reportValidity()) return;
+    const formData = new FormData(this);
+    const controller = new AbortController();
+    brochureRequestController = controller;
+    brochureButton.disabled = true;
+    brochureButton.textContent = 'Sending Brochure Details...';
+    brochureMessage.style.display = 'block';
+    brochureMessage.style.color = '#526174';
+    brochureMessage.textContent = 'Sending your request...';
+
+    try {
+      const response = await fetch('https://formspree.io/f/mwvyanob', {
+        method: 'POST',
+        body: formData,
+        headers: { Accept: 'application/json' },
+        signal: controller.signal
+      });
+      if (!response.ok) throw new Error(`Form submission failed with status ${response.status}`);
+      trackEvent('download_brochure_lead', {
+        event_category: 'Brochure',
+        event_label: formData.get('course') || 'General'
+      });
+      brochureMessage.style.color = '#5B21B6';
+      brochureMessage.textContent = 'Brochure request received. Redirecting...';
+      brochureRedirectTimeout = window.setTimeout(() => {
+        window.location.href = 'thank-you.html';
+      }, 1200);
+    } catch (error) {
+      if (error.name === 'AbortError') return;
+      console.error('Could not submit the brochure request.', error);
+      brochureMessage.style.color = '#B91C1C';
+      brochureMessage.textContent = 'We could not submit your request. Please try again or contact us on WhatsApp.';
+      brochureButton.disabled = false;
+      brochureButton.textContent = 'Instant Download & WhatsApp Brochure →';
+    } finally {
+      if (brochureRequestController === controller) brochureRequestController = null;
+    }
   });
 
-  // Main Lead Form submission handling
-  document.getElementById('leadForm').addEventListener('submit', function(e) {
+  // Callback form submission
+  document.getElementById('leadForm').addEventListener('submit', async function(e) {
     e.preventDefault();
+    this.querySelectorAll('input[type="tel"]').forEach(normalizeIndianPhone);
     if (!this.reportValidity()) return;
     const btn = document.getElementById('submitBtn');
     const msg = document.getElementById('formMsg');
-    
+    const originalText = btn.textContent;
     btn.disabled = true;
     btn.textContent = 'Submitting Details...';
-
     const formData = new FormData(this);
+    msg.style.display = 'block';
+    msg.style.color = '#526174';
+    msg.textContent = 'Submitting your request...';
+    const controller = new AbortController();
+    leadRequestController = controller;
 
-    fetch('https://formspree.io/f/mwvyanob', {
-      method: 'POST',
-      body: formData,
-      headers: { 'Accept': 'application/json' }
-    })
-    .then(res => {
-      if (res.ok) {
-        trackEvent('generate_lead', {
-          event_category: 'Lead',
-          event_label: formData.get('course') || 'General'
-        });
+    try {
+      const response = await fetch('https://formspree.io/f/mwvyanob', {
+        method: 'POST',
+        body: formData,
+        headers: { Accept: 'application/json' },
+        signal: controller.signal
+      });
+      if (!response.ok) throw new Error(`Form submission failed with status ${response.status}`);
+      trackEvent('generate_lead', {
+        event_category: 'Lead',
+        event_label: formData.get('course') || 'General'
+      });
+      this.reset();
+      msg.style.color = '#5B21B6';
+      msg.textContent = 'Your request was submitted successfully. Redirecting...';
+      leadRedirectTimeout = window.setTimeout(() => {
         window.location.href = 'thank-you.html';
-      } else {
-        throw new Error();
-      }
-    })
-    .catch(() => {
-      msg.style.display = 'block';
-      msg.style.color = '#DC2626';
-      msg.textContent = 'Error sending request. Please reach out via WhatsApp directly.';
+      }, 1200);
+    } catch (error) {
+      if (error.name === 'AbortError') return;
+      console.error('Could not submit the callback request.', error);
+      msg.style.color = '#B91C1C';
+      msg.textContent = 'We could not submit your request. Please try again or contact us on WhatsApp.';
       btn.disabled = false;
-      btn.textContent = 'Get Free Guidance & Shortlist →';
-    });
+      btn.textContent = originalText;
+    } finally {
+      if (leadRequestController === controller) leadRequestController = null;
+    }
+  });
+
+  function cleanupTransientUi() {
+    const modal = document.getElementById('brochureModal');
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    unlockPageScroll();
+    if (brochureRequestController) brochureRequestController.abort();
+    if (leadRequestController) leadRequestController.abort();
+    window.clearTimeout(brochureRedirectTimeout);
+    window.clearTimeout(leadRedirectTimeout);
+    brochureRequestController = null;
+    leadRequestController = null;
+    brochureRedirectTimeout = null;
+    leadRedirectTimeout = null;
+  }
+  window.addEventListener('pagehide', cleanupTransientUi);
+  window.addEventListener('pageshow', event => {
+    cleanupTransientUi();
+    if (event.persisted) {
+      resetBrochureForm();
+      const callbackMessage = document.getElementById('formMsg');
+      callbackMessage.textContent = '';
+      callbackMessage.style.display = 'none';
+      const callbackButton = document.getElementById('submitBtn');
+      callbackButton.disabled = false;
+      callbackButton.textContent = 'Get Free Guidance & Shortlist →';
+    }
   });
 </script>
 

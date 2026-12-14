@@ -78,11 +78,13 @@
         ? "status-open"
         : university.admissionStatus === "Closing Soon"
           ? "status-soon"
-          : "status-trending";
+          : university.admissionStatus === "Waitlist"
+            ? "status-trending"
+            : "status-unverified";
       status.className = `status-badge ${statusClass}`;
       status.textContent = university.admissionStatus === "Open"
         ? "Admissions Open"
-        : university.admissionStatus || "Check admission status";
+        : university.admissionStatus || "Status unverified";
 
       const logoBox = document.createElement("span");
       logoBox.className = "uni-logo-box";
@@ -115,7 +117,7 @@
       programCount.className = "uni-card-loc";
       programCount.textContent = Number.isInteger(university.programCount)
         ? `${university.programCount} listed programs`
-        : "See program details";
+        : "Program total not published";
 
       const action = document.createElement("span");
       action.className = "uni-card-btn";
@@ -257,7 +259,7 @@
       ["Coverage category", a.category, b.category],
       ["Study mode", a.mode, b.mode],
       ["Approvals recorded", a.approvals.join(", ") || "Not recorded", b.approvals.join(", ") || "Not recorded"],
-      ["Program count", a.programCount === null ? "Unverified" : `${a.programCount} listed`, b.programCount === null ? "Unverified" : `${b.programCount} listed`],
+      ["Program count", a.programCount === null ? "Not published here" : `${a.programCount} listed`, b.programCount === null ? "Not published here" : `${b.programCount} listed`],
       ["Starting fee", a.startingFee === null ? "Not published" : currency(a.startingFee), b.startingFee === null ? "Not published" : currency(b.startingFee)],
       ["Admission status", a.admissionStatus || "Not recorded", b.admissionStatus || "Not recorded"]
     ];
